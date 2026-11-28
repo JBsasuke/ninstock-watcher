@@ -119,13 +119,13 @@
    "posted": "2026-11-28T11:09:23+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-11-28T13:04:39+00:00",
-   "category_ok": true,
-   "real_price": 19.99,
-   "real_old": 29.99,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20426535&tid=20426535&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=44fa0b82eb2c11f1b1514ad808cbda1e&au=95fb3e8e58ec481bad6fc03ae0dab9d3&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-11-28T13:04:39+00:00",
+   "real_price": 19.99,
+   "real_old": 29.99,
+   "category_ok": true
   },
   {
    "id": "f767205f77d2",
@@ -2228,7 +2228,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20407476&tid=20407476&prop=diavail-true%7Cdincp-1%7Cdinpd-1%7Cdipgavail-true&pv=f80a6898e9c911f1893aa27f351ed2dc&au=25999e62060c416987cf6adec9c9ead2&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-11-28T07:04:43+00:00",
+   "checked_at": "2026-11-28T13:09:12+00:00",
    "real_price": 87.99,
    "real_old": 109.99,
    "category_ok": true
@@ -2249,7 +2249,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20407476&tid=20407476&prop=diavail-true%7Cdincp-1%7Cdinpd-1%7Cdipgavail-true&pv=f922d76ae9c911f1a129768b21fc55b0&au=1752370671c84b7793475c1106598b2d&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-11-28T07:04:45+00:00",
+   "checked_at": "2026-11-28T13:09:13+00:00",
    "real_price": 87.99,
    "real_old": 109.99,
    "category_ok": true
@@ -11207,6 +11207,24 @@
    "real_old": 998.75
   },
   {
+   "id": "t3a8cad61098",
+   "title": "Anker Nano Charger Neo 65W USB-C Charger Block w/ Foldable Plug (various) $16",
+   "price": 15.99,
+   "old_price": 25.99,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20426703-15-99-anker-nano-charger-neo-65w-usb-c-charger-block-w-foldable-plug-various-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/22661586.thumb",
+   "posted": "2026-11-28T13:06:10+00:00",
+   "cat": "net",
+   "cat_label": "Redes y accesorios",
+   "prio": 7,
+   "refurb": false,
+   "checked_at": "2026-11-28T13:10:06+00:00",
+   "real_price": 15.99,
+   "real_old": 25.99,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20426703&pno=1377132&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=07a0bbeaeb2d11f1a7660ee20f0c0e10&au=5c67a33f54b44f77ab1e2315b1e863a6&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "tdedda4329cd",
    "title": "2-Pack Amazon Echo Dot Speakers (5th Gen, Charcoal) $55 + Free S/H",
    "price": 54.99,
@@ -11219,10 +11237,10 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20425764&pno=1377129&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=641d53f2eb2c11f1ac754ad808cbda1e&au=38b5e790eb2f441f951c9b7975b98291&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-11-28T13:05:31+00:00",
    "real_price": 54.99,
-   "real_old": 159.98,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20425764&pno=1377129&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=641d53f2eb2c11f1ac754ad808cbda1e&au=38b5e790eb2f441f951c9b7975b98291&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_old": 159.98
   },
   {
    "id": "tec38a28079b",
@@ -12602,6 +12620,27 @@
    "real_old": 12.97
   },
   {
+   "id": "taf4ad291de3",
+   "title": "ACOZYKITTEN Small 2.4GHz Wireless Ergonomic Mouse w/ 6 Buttons & 2400 DPI (Grey) $7.49 + Free Shipping w/ Prime or on $35+",
+   "price": 7.49,
+   "old_price": 14.98,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20424342-acozykitten-small-2-4ghz-wireless-ergonomic-mouse-w-6-buttons-2400-dpi-grey-7-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/3/1/7/1/9/9/0/1/300x300/22656165.thumb",
+   "posted": "2026-11-28T03:42:17+00:00",
+   "cat": "net",
+   "cat_label": "Redes y accesorios",
+   "prio": 7,
+   "refurb": false,
+   "code": "3KRXN1OG",
+   "code_until": null,
+   "promo": null,
+   "checked_at": "2026-11-28T13:10:08+00:00",
+   "real_price": 7.49,
+   "real_old": 14.98,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20424342&tid=20424342&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=08caddaceb2d11f1aca32a1d1471e436&au=aac39a5a666a43248deabee464f45a0a&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "t32726cbac07",
    "title": "75\" Hisense U7 75U7SG ULED Mini-LED 4K UHD 165 Hz Smart Google TV $799.99 (2026) @ebay",
    "price": 799.99,
@@ -13283,8 +13322,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20423295&tid=20423295&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=656b743ceb2c11f1b80cdab28f741354&au=aa98744f8c0d4646a4949ded99c61e19&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-11-28T13:05:34+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20423295&tid=20423295&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=09faa270eb2d11f1ac5e9a2fa5b76bb6&au=c87a31ac1b054c178fe4370fa8b7c99a&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-11-28T13:10:10+00:00",
    "real_price": 4.2,
    "real_old": 11.49
   },
@@ -13735,6 +13774,24 @@
    "checked_at": "2026-11-27T23:49:45+00:00",
    "real_price": 599.0,
    "real_old": 749.0
+  },
+  {
+   "id": "t2435498b913",
+   "title": "Magic Keyboard (USB-C) with Touch ID and Magic Keyboard (USB-C) without Touch ID On Clearance $134.99",
+   "price": 134.99,
+   "old_price": 149.99,
+   "store": "Best Buy",
+   "url": "https://slickdeals.net/f/20422692-magic-keyboard-usb-c-with-touch-id-and-magic-keyboard-usb-c-without-touch-id-on-clearance-134-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://slickdeals.net/image-pool/products/deal-image-fallback-bb-1.png",
+   "posted": "2026-11-27T23:41:54+00:00",
+   "cat": "net",
+   "cat_label": "Redes y accesorios",
+   "prio": 7,
+   "refurb": false,
+   "checked_at": "2026-11-28T13:10:12+00:00",
+   "real_price": 134.99,
+   "real_old": 149.99,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20422692&tid=20422692&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=0b1e8c20eb2d11f19ecad2c2042ca25d&au=33d1c52282f44d3b95f945a5946db507&action_source=Deal+Details+-+Sticky+Bar+CTA"
   },
   {
    "id": "t4c12b9c6f79",
@@ -15581,66 +15638,6 @@
    "checked_at": "2026-11-27T23:35:32+00:00",
    "real_price": 549.0,
    "real_old": 899.0
-  },
-  {
-   "id": "t67fdde0be26",
-   "title": "10-Pk 1KG KINGROON 1.75mm PETG 3D Printer Filaments (Mix Color) $52.05 + Free S&H",
-   "price": 52.03,
-   "old_price": 79.0,
-   "store": "AliExpress",
-   "url": "https://slickdeals.net/f/20413527-kingroon-10kg-mixed-color-petg-1-75mm-3d-printer-filament-52-03-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/4/8/2/3/7/7/300x300/22645182.thumb",
-   "posted": "2026-11-27T17:52:49+00:00",
-   "cat": "net",
-   "cat_label": "Redes y accesorios",
-   "prio": 7,
-   "refurb": false,
-   "code": "JJX08G",
-   "code_until": null,
-   "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AliExpress&sdtid=20413527&pno=1376364&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=d642c49aea8b11f183a41645367a00b3&au=e770d269e8e34310a7d40ecf1884af7d&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-11-27T17:56:14+00:00",
-   "real_price": 52.03,
-   "real_old": 79.0
-  },
-  {
-   "id": "tc3d772779a7",
-   "title": "10Gbps SABRENT USB-C Enclosure for M.2 2230 PCIe NVMe SSDs $15 @ Amazon",
-   "price": 15.0,
-   "old_price": 22.99,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20419215-10gbps-sabrent-usb-c-enclosure-for-m-2-2230-pcie-nvme-ssds-15-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/9/5/3/2/3/300x300/22645119.thumb",
-   "posted": "2026-11-27T17:51:35+00:00",
-   "cat": "parts",
-   "cat_label": "Componentes",
-   "prio": 2,
-   "refurb": false,
-   "code": "JD7Z3PHT",
-   "code_until": null,
-   "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20419215&tid=20419215&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=5914bed8eac211f1b19be2cc6d3f1ef9&au=d7cb465243274c56b7049c36cb5d617e&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-11-28T00:26:27+00:00",
-   "real_price": 15.0,
-   "real_old": 22.99
-  },
-  {
-   "id": "t0340729feff",
-   "title": "21-Piece 2.5\" Hex Head Allen Wrench Drill Bit Set (SAE & Metric, S2 Steel) $6.63 - Amazon",
-   "price": 6.63,
-   "old_price": 7.99,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20419203-21-piece-2-5-hex-head-allen-wrench-drill-bit-set-sae-metric-s2-steel-6-63-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/3/4/1/4/5/2/0/2/300x300/22645080.thumb",
-   "posted": "2026-11-27T17:50:04+00:00",
-   "cat": "home",
-   "cat_label": "Hogar",
-   "prio": 20,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20419203&tid=20419203&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=21faeaf0eab611f1b3d42a6799079e4a&au=5d2d3fd80e19433191243f0281b62bf1&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-11-27T22:59:00+00:00",
-   "real_price": 6.63,
-   "real_old": 7.99
   }
  ],
  "tech": [
@@ -16644,6 +16641,33 @@
    ]
   },
   {
+   "id": "taf4ad291de3",
+   "title": "ACOZYKITTEN Small 2.4GHz Wireless Ergonomic Mouse",
+   "price": 7.49,
+   "old_price": 14.98,
+   "store": "Amazon",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20424342&tid=20424342&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=08caddaceb2d11f1aca32a1d1471e436&au=aac39a5a666a43248deabee464f45a0a&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20424342&tid=20424342&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=08caddaceb2d11f1aca32a1d1471e436&au=aac39a5a666a43248deabee464f45a0a&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/3/1/7/1/9/9/0/1/300x300/22656165.thumb",
+   "posted": "2026-11-28T03:42:17+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "net",
+   "cat_label": "Redes y accesorios",
+   "refurb": false,
+   "glitch": false,
+   "code": "3KRXN1OG",
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 7.49,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20424342&tid=20424342&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=08caddaceb2d11f1aca32a1d1471e436&au=aac39a5a666a43248deabee464f45a0a&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
+  {
    "id": "tb2764c2c2ac",
    "title": "Logitech MK270 Wireless Keyboard & Mouse Combo & 50% Back in Points + Free Pickup",
    "price": 19.99,
@@ -17129,8 +17153,8 @@
    "price": 4.2,
    "old_price": 11.49,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20423295&tid=20423295&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=656b743ceb2c11f1b80cdab28f741354&au=aa98744f8c0d4646a4949ded99c61e19&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20423295&tid=20423295&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=656b743ceb2c11f1b80cdab28f741354&au=aa98744f8c0d4646a4949ded99c61e19&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20423295&tid=20423295&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=09faa270eb2d11f1ac5e9a2fa5b76bb6&au=c87a31ac1b054c178fe4370fa8b7c99a&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20423295&tid=20423295&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=09faa270eb2d11f1ac5e9a2fa5b76bb6&au=c87a31ac1b054c178fe4370fa8b7c99a&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22653981.thumb",
    "posted": "2026-11-28T01:19:58+00:00",
    "kind": "tech",
@@ -17146,7 +17170,7 @@
     {
      "store": "Amazon",
      "price": 4.2,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20423295&tid=20423295&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=656b743ceb2c11f1b80cdab28f741354&au=aa98744f8c0d4646a4949ded99c61e19&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20423295&tid=20423295&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=09faa270eb2d11f1ac5e9a2fa5b76bb6&au=c87a31ac1b054c178fe4370fa8b7c99a&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18832,34 +18856,7 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20420424&tid=20420424&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=41d0c988ea9f11f1841426e4ce8b0a3a&au=edaf3da8cebc436a93a4323a4bd8c68b&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
-  },
-  {
-   "id": "tc57dcf1561b",
-   "title": "Lenovo Idea Tab Tablet: 11\" 2.5K IPS 90Hz Touch, Dimensity 6300, 8GB RAM, 128GB UFS",
-   "price": 152.99,
-   "old_price": 339.99,
-   "store": "Lenovo",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Lenovo&sdtid=20420262&tid=20420262&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=0619f7faea9c11f1931f62e1c387f476&au=189fd667da114ff49ff8613ee49e40f5&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Lenovo&sdtid=20420262&tid=20420262&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=0619f7faea9c11f1931f62e1c387f476&au=189fd667da114ff49ff8613ee49e40f5&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/22647522.thumb",
-   "posted": "2026-11-27T19:15:48+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "tablet",
-   "cat_label": "Tablets y teléfonos",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Lenovo",
-     "price": 152.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Lenovo&sdtid=20420262&tid=20420262&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=0619f7faea9c11f1931f62e1c387f476&au=189fd667da114ff49ff8613ee49e40f5&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
   }
  ],
- "updated": "2026-11-28T13:06:25+00:00"
+ "updated": "2026-11-28T13:10:57+00:00"
 }
