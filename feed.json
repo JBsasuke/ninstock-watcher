@@ -206,7 +206,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20425881&tid=20425881&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=9fc3c77eeb0411f1b9396afea91dca02&au=36733851bc1d42358441be4d0df99757&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-11-28T08:20:52+00:00",
+   "checked_at": "2026-11-28T14:23:08+00:00",
    "real_price": 8.99,
    "real_old": 14.99,
    "category_ok": false
@@ -227,7 +227,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20425881&tid=20425881&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=a0e84710eb0411f1bbd452d57212e344&au=c61098be178044a49f498b0da3eb9d7d&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-11-28T08:20:54+00:00",
+   "checked_at": "2026-11-28T14:23:10+00:00",
    "real_price": 8.99,
    "real_old": 14.99,
    "category_ok": false
@@ -550,7 +550,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+eBay&sdtid=20423538&tid=20423538&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=2db17128ead111f188fbdebec45f07fe&au=c3409f85fc6a44b3885848d26d2de0d6&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-11-28T12:19:00+00:00",
+   "checked_at": "2026-11-28T14:23:12+00:00",
    "real_price": 17.48,
    "real_old": 49.99,
    "category_ok": true
@@ -11207,6 +11207,42 @@
    "real_old": 998.75
   },
   {
+   "id": "t9f97a137308",
+   "title": "75\" Hisense E7 Cinema Series Hi-QLED MiniLED 144Hz 4K Smart Fire TV (2026 Model) $630 + Free S&H",
+   "price": 629.99,
+   "old_price": 800.0,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20425854-hisense-75-e7-cinema-series-hi-qled-mini-led-4k-uhd-smart-fire-tv-native-144hz-ai-picture-dolby-vision-iq-2026-629-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/8/6/6/3/0/300x300/22663242.thumb",
+   "posted": "2026-11-28T14:21:05+00:00",
+   "cat": "tv",
+   "cat_label": "Televisores",
+   "prio": 3,
+   "refurb": false,
+   "checked_at": "2026-11-28T14:24:11+00:00",
+   "real_price": 629.99,
+   "real_old": 800.0,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20425854&pno=1377174&prop=diavail-true%7Cdincp-0%7Cdinpd-11%7Cdipgavail-true&pv=6157a4e6eb3711f1ae512a1d1471e436&au=1521fda96357478b89e226d03b07744e&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
+   "id": "tda1bbb2e988",
+   "title": "[Resale] $38.99 | Apple Magic Mouse - White Multi-Touch Surface ​​​​​​​ (Used - Like New) at Amazon",
+   "price": 38.99,
+   "old_price": 79.0,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20427453-resale-38-99-apple-magic-mouse-white-multi-touch-surface-used-like-new-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/22663110.thumb",
+   "posted": "2026-11-28T14:09:28+00:00",
+   "cat": "net",
+   "cat_label": "Redes y accesorios",
+   "prio": 7,
+   "refurb": true,
+   "checked_at": "2026-11-28T14:24:14+00:00",
+   "real_price": 38.99,
+   "real_old": 79.0,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20427453&tid=20427453&prop=diavail-true%7Cdincp-0%7Cdinpd-17%7Cdipgavail-true&pv=62f8b7a4eb3711f1968b8a6b3744668c&au=2925046978a94de487253fb234dd65d9&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "tcfde582109d",
    "title": "65\" LG C5 OLED evo AI 4K UHD TV $1098 + Free S&H",
    "price": 1098.0,
@@ -11414,6 +11450,24 @@
    "checked_at": "2026-11-28T11:53:18+00:00",
    "real_price": 199.99,
    "real_old": 349.99
+  },
+  {
+   "id": "tcb188826f9e",
+   "title": "$1099.99* | Microsoft Surface 8: 13.8\" Touch, Snapdragon X2 Elite, 16GB LPDDR5, 512GB SSD + 10% Back w/ Prime Visa Card at Amazon",
+   "price": 1099.99,
+   "old_price": 1699.99,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20426661-1099-99-microsoft-surface-8-13-8-touch-snapdragon-x2-elite-16gb-lpddr5-512gb-ssd-10-back-w-prime-visa-card-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/22661490.thumb",
+   "posted": "2026-11-28T11:48:56+00:00",
+   "cat": "parts",
+   "cat_label": "Componentes",
+   "prio": 2,
+   "refurb": false,
+   "checked_at": "2026-11-28T14:24:16+00:00",
+   "real_price": 1099.99,
+   "real_old": 1699.99,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20426661&tid=20426661&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=6426864ceb3711f1b73246f4da7a5466&au=ee1d98a131ec4fa99184bf41c6c863e2&action_source=Deal+Details+-+Sticky+Bar+CTA"
   },
   {
    "id": "t8bad4855d32",
@@ -13511,6 +13565,9 @@
    "cat_label": "Computadoras",
    "prio": 1,
    "refurb": false,
+   "code": "LENOVOBIGHOLIDAY",
+   "code_until": null,
+   "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Lenovo&sdtid=20421759&pno=1376730&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=61dabb2aeacd11f1b1b1a266fecb381a&au=db0de72d557643869edbd5daa6438cce&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-11-28T01:45:26+00:00",
    "real_price": 666.89,
@@ -13547,8 +13604,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20423295&tid=20423295&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=b4b0b804eb3611f181bd06ce9df2f7cb&au=753e0b6db0404c6e91df20bc1c07554e&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-11-28T14:19:22+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20423295&tid=20423295&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=6579fe2aeb3711f1926512242dad9dbf&au=ea61fdb16cc04872a33fc76ad3a36fce&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-11-28T14:24:18+00:00",
    "real_price": 4.2,
    "real_old": 11.49
   },
@@ -15577,64 +15634,63 @@
    "checked_at": "2026-11-27T22:21:53+00:00",
    "real_price": 218.02,
    "real_old": 499.0
-  },
-  {
-   "id": "t29415436d17",
-   "title": "Paypal $100 off of $1k Samsung Orders, stackable",
-   "price": 57.0,
-   "old_price": null,
-   "store": "Facebook Marketplace",
-   "url": "https://slickdeals.net/f/20419989-paypal-100-off-of-1k-samsung-orders-stackable?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/1/6/6/6/1/8/300x300/22649727.thumb",
-   "posted": "2026-11-27T18:54:10+00:00",
-   "cat": "otros",
-   "cat_label": "Otros",
-   "prio": 15,
-   "refurb": false,
-   "code": "PAYPAL100",
-   "code_until": "2026-11-30",
-   "promo": null,
-   "checked_at": "2026-11-27T20:48:31+00:00",
-   "real_price": 57.0
-  },
-  {
-   "id": "tc95c825f2c2",
-   "title": "49\" Samsung Odyssey G93SC DQHD QD-OLED 240Hz Ultrawide Curved Monitor $855 + Free S&H",
-   "price": 854.98,
-   "old_price": 1599.99,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20358648-samsung-49-odyssey-g93sc-qd-oled-curved-gaming-monitor-854-98-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/1/8/6/3/2/3/2/300x300/22646928.thumb",
-   "posted": "2026-11-27T18:46:47+00:00",
-   "cat": "tv",
-   "cat_label": "Televisores",
-   "prio": 3,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20358648&pno=1376415&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=99ef75f8ea9311f1a69872d7dca52f8f&au=2694bdd515ea452c9fadd95f32c43ea0&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-11-27T18:51:49+00:00",
-   "real_price": 854.98,
-   "real_old": 1599.99
-  },
-  {
-   "id": "t12dc20ddc9b",
-   "title": "100-Count Finish Quantum Fresh Scent Dishwasher Pods $16.14 w/ S&S + Free Shipping w/ Prime or on $35+",
-   "price": 16.14,
-   "old_price": 21.75,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20419863-100-count-finish-quantum-fresh-scent-dishwasher-pods-16-14-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/3/7/4/7/9/3/300x300/22646796.thumb",
-   "posted": "2026-11-27T18:43:16+00:00",
-   "cat": "home",
-   "cat_label": "Hogar",
-   "prio": 20,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20419863&tid=20419863&prop=diavail-true%7Cdincp-0%7Cdinpd-11%7Cdipgavail-true&pv=6d2421b2ea9911f19cb0d28edf49862c&au=7184a01bc4a346f0b4e9bd603fe93532&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-11-27T19:33:31+00:00",
-   "real_price": 16.14,
-   "real_old": 21.75
   }
  ],
  "tech": [
+  {
+   "id": "t9f97a137308",
+   "title": "75\" Hisense E7 Cinema Series Hi-QLED MiniLED 144Hz 4K Smart Fire TV (2026 Model) + Free S&H",
+   "price": 629.99,
+   "old_price": 800.0,
+   "store": "Amazon",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20425854&pno=1377174&prop=diavail-true%7Cdincp-0%7Cdinpd-11%7Cdipgavail-true&pv=6157a4e6eb3711f1ae512a1d1471e436&au=1521fda96357478b89e226d03b07744e&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20425854&pno=1377174&prop=diavail-true%7Cdincp-0%7Cdinpd-11%7Cdipgavail-true&pv=6157a4e6eb3711f1ae512a1d1471e436&au=1521fda96357478b89e226d03b07744e&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/8/6/6/3/0/300x300/22663242.thumb",
+   "posted": "2026-11-28T14:21:05+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "tv",
+   "cat_label": "Televisores",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 629.99,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20425854&pno=1377174&prop=diavail-true%7Cdincp-0%7Cdinpd-11%7Cdipgavail-true&pv=6157a4e6eb3711f1ae512a1d1471e436&au=1521fda96357478b89e226d03b07744e&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
+  {
+   "id": "tda1bbb2e988",
+   "title": "[Resale] | Apple Magic Mouse - White Multi-Touch Surface ​​​​​​​ (Used - Like New)",
+   "price": 38.99,
+   "old_price": 79.0,
+   "store": "Amazon",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20427453&tid=20427453&prop=diavail-true%7Cdincp-0%7Cdinpd-17%7Cdipgavail-true&pv=62f8b7a4eb3711f1968b8a6b3744668c&au=2925046978a94de487253fb234dd65d9&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20427453&tid=20427453&prop=diavail-true%7Cdincp-0%7Cdinpd-17%7Cdipgavail-true&pv=62f8b7a4eb3711f1968b8a6b3744668c&au=2925046978a94de487253fb234dd65d9&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/22663110.thumb",
+   "posted": "2026-11-28T14:09:28+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "net",
+   "cat_label": "Redes y accesorios",
+   "refurb": true,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 38.99,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20427453&tid=20427453&prop=diavail-true%7Cdincp-0%7Cdinpd-17%7Cdipgavail-true&pv=62f8b7a4eb3711f1968b8a6b3744668c&au=2925046978a94de487253fb234dd65d9&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
   {
    "id": "tcfde582109d",
    "title": "65\" LG C5 OLED evo AI 4K UHD TV + Free S&H",
@@ -15740,6 +15796,33 @@
      "store": "Amazon",
      "price": 199.99,
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20405514&pno=1377108&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=4d5324e4eb2211f1a323ea9df42702a2&au=9d5bac63db054ea49225d4aa236a0130&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
+  {
+   "id": "tcb188826f9e",
+   "title": "Microsoft Surface 8: 13.8\" Touch, Snapdragon X2 Elite, 16GB LPDDR5, 512GB SSD + 10% Back",
+   "price": 1099.99,
+   "old_price": 1699.99,
+   "store": "Amazon",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20426661&tid=20426661&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=6426864ceb3711f1b73246f4da7a5466&au=ee1d98a131ec4fa99184bf41c6c863e2&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20426661&tid=20426661&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=6426864ceb3711f1b73246f4da7a5466&au=ee1d98a131ec4fa99184bf41c6c863e2&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/22661490.thumb",
+   "posted": "2026-11-28T11:48:56+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "parts",
+   "cat_label": "Componentes",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 1099.99,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20426661&tid=20426661&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=6426864ceb3711f1b73246f4da7a5466&au=ee1d98a131ec4fa99184bf41c6c863e2&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -17184,7 +17267,7 @@
    "cat_label": "Computadoras",
    "refurb": false,
    "glitch": false,
-   "code": null,
+   "code": "LENOVOBIGHOLIDAY",
    "code_until": null,
    "promo": null,
    "offers": [
@@ -17228,8 +17311,8 @@
    "price": 4.2,
    "old_price": 11.49,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20423295&tid=20423295&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=b4b0b804eb3611f181bd06ce9df2f7cb&au=753e0b6db0404c6e91df20bc1c07554e&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20423295&tid=20423295&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=b4b0b804eb3611f181bd06ce9df2f7cb&au=753e0b6db0404c6e91df20bc1c07554e&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20423295&tid=20423295&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=6579fe2aeb3711f1926512242dad9dbf&au=ea61fdb16cc04872a33fc76ad3a36fce&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20423295&tid=20423295&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=6579fe2aeb3711f1926512242dad9dbf&au=ea61fdb16cc04872a33fc76ad3a36fce&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22653981.thumb",
    "posted": "2026-11-28T01:19:58+00:00",
    "kind": "tech",
@@ -17245,7 +17328,7 @@
     {
      "store": "Amazon",
      "price": 4.2,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20423295&tid=20423295&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=b4b0b804eb3611f181bd06ce9df2f7cb&au=753e0b6db0404c6e91df20bc1c07554e&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20423295&tid=20423295&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=6579fe2aeb3711f1926512242dad9dbf&au=ea61fdb16cc04872a33fc76ad3a36fce&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18769,88 +18852,7 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Lenovo&sdtid=20420604&tid=20420604&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=f3a725a6eaa111f1bdf762d7d2e557c3&au=bd091d1a977a4fcb877e4106f31cb68a&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
-  },
-  {
-   "id": "td190246886b",
-   "title": "(Used - Like New) AMD Ryzen 7 7800X3D - Amazon",
-   "price": 236.79,
-   "old_price": 449.0,
-   "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20420601&tid=20420601&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=9d128012ea9e11f1a35896114f2a34da&au=9e93f88bc41241ee9be8f25248b01845&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20420601&tid=20420601&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=9d128012ea9e11f1a35896114f2a34da&au=9e93f88bc41241ee9be8f25248b01845&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/3/4/1/4/5/2/0/2/300x300/22648104.thumb",
-   "posted": "2026-11-27T19:50:59+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "parts",
-   "cat_label": "Componentes",
-   "refurb": true,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 236.79,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20420601&tid=20420601&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=9d128012ea9e11f1a35896114f2a34da&au=9e93f88bc41241ee9be8f25248b01845&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
-  },
-  {
-   "id": "t6a17cf31e40",
-   "title": "BAGSMART Women's 24L Gym Tote Bag",
-   "price": 14.68,
-   "old_price": 22.39,
-   "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20420568&tid=20420568&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=f1d52b12ea9f11f1b8a0e2c1622d0827&au=43f1a3c1b84b4d88a8accefc461b6034&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20420568&tid=20420568&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=f1d52b12ea9f11f1b8a0e2c1622d0827&au=43f1a3c1b84b4d88a8accefc461b6034&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/2/0/3/1/1/5/0/300x300/22648029.thumb",
-   "posted": "2026-11-27T19:45:57+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "pc",
-   "cat_label": "Computadoras",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 14.68,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20420568&tid=20420568&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=f1d52b12ea9f11f1b8a0e2c1622d0827&au=43f1a3c1b84b4d88a8accefc461b6034&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
-  },
-  {
-   "id": "t44b0bd7b240",
-   "title": "Alienware AW2725DF 27\" 1440p 360Hz QD-OLED Gaming Monitor",
-   "price": 379.99,
-   "old_price": 649.99,
-   "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20420538&tid=20420538&prop=diavail-true%7Cdincp-0%7Cdinpd-14%7Cdipgavail-true&pv=db808d22eaa711f1869e3af6ef4d9c92&au=80373346d68b4313948e74bdfa5f8820&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20420538&tid=20420538&prop=diavail-true%7Cdincp-0%7Cdinpd-14%7Cdipgavail-true&pv=db808d22eaa711f1869e3af6ef4d9c92&au=80373346d68b4313948e74bdfa5f8820&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/1/6/0/1/6/4/7/5/300x300/22647981.thumb",
-   "posted": "2026-11-27T19:42:34+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "pc",
-   "cat_label": "Computadoras",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 379.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20420538&tid=20420538&prop=diavail-true%7Cdincp-0%7Cdinpd-14%7Cdipgavail-true&pv=db808d22eaa711f1869e3af6ef4d9c92&au=80373346d68b4313948e74bdfa5f8820&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
   }
  ],
- "updated": "2026-11-28T14:20:19+00:00"
+ "updated": "2026-11-28T14:25:04+00:00"
 }
