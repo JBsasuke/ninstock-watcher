@@ -39,13 +39,13 @@
    "refurb": false,
    "code": "JJX65G",
    "code_until": null,
-   "checked_at": "2026-11-28T14:36:50+00:00",
-   "category_ok": true,
-   "real_price": 299.0,
-   "real_old": 429.0,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AliExpress&sdtid=20427582&tid=20427582&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=25873286eb3911f1bfa50ee20f0c0e10&au=08d5f410b3e747fe82a4e6430a84d9aa&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-11-28T14:36:50+00:00",
+   "real_price": 299.0,
+   "real_old": 429.0,
+   "category_ok": true
   },
   {
    "id": "73c6403909c4",
@@ -867,10 +867,11 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Retailer&sdtid=20421042&tid=20421042&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=cfd5d988eaa111f1a93c86c13d378fda&au=7472d48266f4430c9455848db235a959&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-11-28T08:39:18+00:00",
+   "checked_at": "2026-11-28T14:41:28+00:00",
    "real_price": 71.49,
    "real_old": 139.98,
-   "category_ok": true
+   "category_ok": true,
+   "expired": true
   },
   {
    "id": "7b1e36d13eee",
@@ -888,10 +889,11 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Retailer&sdtid=20421042&tid=20421042&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=d0fecc84eaa111f1907c76416eb272e4&au=343f2644bbd54fc79a789b809a0aff7d&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-11-28T08:39:20+00:00",
+   "checked_at": "2026-11-28T14:41:31+00:00",
    "real_price": 71.49,
    "real_old": 139.98,
-   "category_ok": true
+   "category_ok": true,
+   "expired": true
   },
   {
    "id": "b567d0dd9d24",
@@ -3556,7 +3558,7 @@
      "url": "https://www.costco.com/CatalogSearch?keyword=2x+The+Legend+of+Zelda%3A+Ocarina+of+Time+-+Nintendo+Switch+2"
     }
    ],
-   "image": "https://static.slickdealscdn.com/attachment/1/4/5/6/6/0/7/300x300/22648848.thumb",
+   "image": "https://static.slickdealscdn.com/attachment/2/5/4/6/2/4/300x300/22649976.thumb",
    "kind": "game",
    "collector": false,
    "posted": "2026-11-27T20:32:45+00:00",
@@ -11311,6 +11313,27 @@
    "real_old": 159.98
   },
   {
+   "id": "tcd173559766",
+   "title": "$14.39, FS Prime, Dewalt DCB1104 OPEN BOX 12V MAX/20V MAX Lithium Ion Battery Charger, 4 Amp, Woot",
+   "price": 14.39,
+   "old_price": 57.0,
+   "store": "Woot!",
+   "url": "https://slickdeals.net/f/20426883-14-39-fs-prime-dewalt-dcb1104-open-box-12v-max-20v-max-lithium-ion-battery-charger-4-amp-woot?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/1/3/8/5/0/5/5/300x300/22661889.thumb",
+   "posted": "2026-11-28T12:34:19+00:00",
+   "cat": "home",
+   "cat_label": "Hogar",
+   "prio": 20,
+   "refurb": true,
+   "code": "DEWALT20",
+   "code_until": null,
+   "promo": null,
+   "checked_at": "2026-11-28T14:42:26+00:00",
+   "real_price": 14.39,
+   "real_old": 57.0,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20426883&tid=20426883&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=ee145c4ceb3911f184aecae3cc1f4135&au=8d9da6ce4b5c467b96b9b1d729a39b07&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "tec38a28079b",
    "title": "Amazon Basics Portable 1500W Portable Space Heater w/ Remote (Black) $21.60 + Free S&H w/ Amazon Prime",
    "price": 21.59,
@@ -11521,10 +11544,9 @@
    "cat_label": "Computadoras",
    "prio": 1,
    "refurb": false,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20426529&tid=20426529&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=48600120eb3911f1aa26e25edeca7f52&au=9ddf1a3ccf434478a7085d6d0791503f&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-11-28T14:37:48+00:00",
-   "real_price": 57.0,
-   "real_old": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20426529&tid=20426529&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=48600120eb3911f1aa26e25edeca7f52&au=9ddf1a3ccf434478a7085d6d0791503f&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_price": 57.0
   },
   {
    "id": "tf2a2388737e",
@@ -12755,9 +12777,6 @@
    "cat_label": "Audio",
    "prio": 6,
    "refurb": true,
-   "code": "NICEFIND10",
-   "code_until": null,
-   "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+eBay&sdtid=20424045&pno=1376856&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=a42c494ceae311f199dd3a893f42f51e&au=ebf293a8fab24f19ba65a764f0e41d3b&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-11-28T04:24:46+00:00",
    "real_price": 53.99,
@@ -13637,8 +13656,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20423295&tid=20423295&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=498b2e94eb3911f1a2c8ea9df42702a2&au=3406c029db7341d19e58c05519298758&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-11-28T14:37:50+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20423295&tid=20423295&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=ef669970eb3911f1b5832671fd794c5c&au=62b069e275b64534a954deb75279b8a9&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-11-28T14:42:29+00:00",
    "real_price": 4.2,
    "real_old": 11.49
   },
@@ -13807,7 +13826,7 @@
    "cat_label": "Monitores",
    "prio": 4,
    "refurb": true,
-   "code": "LVFLSHDWOBG902G",
+   "code": "NICEFIND10",
    "code_until": null,
    "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+eBay&sdtid=20422908&pno=1376688&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=9a9ac668eac711f1a8a0124c5ab3ec83&au=adafe9ef7fd4404d8dc705973006da30&action_source=Deal+Details+-+Sticky+Bar+CTA",
@@ -15593,23 +15612,6 @@
    "checked_at": "2026-11-27T20:15:17+00:00",
    "real_price": 74.99,
    "real_old": 149.99
-  },
-  {
-   "id": "tf5c95dd4b5c",
-   "title": "Airpods 5 (USB-C charging case) $69 at Meijer",
-   "price": 69.0,
-   "old_price": null,
-   "store": "Meijer",
-   "url": "https://slickdeals.net/f/20420232-airpods-5-usb-c-charging-case-69-at-meijer?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://slickdeals.net/image-pool/products/deal-image-fallback-bb-1.png",
-   "posted": "2026-11-27T19:13:14+00:00",
-   "cat": "audio",
-   "cat_label": "Audio",
-   "prio": 6,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Meijer&sdtid=20420232&tid=20420232&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=ed195e6eeaad11f1b439d2ec420aafa5&au=b3d313347ea447cea0275c2f7754ac8e&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-11-27T22:00:15+00:00",
-   "real_price": 69.0
   }
  ],
  "tech": [
@@ -17341,8 +17343,8 @@
    "price": 4.2,
    "old_price": 11.49,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20423295&tid=20423295&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=498b2e94eb3911f1a2c8ea9df42702a2&au=3406c029db7341d19e58c05519298758&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20423295&tid=20423295&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=498b2e94eb3911f1a2c8ea9df42702a2&au=3406c029db7341d19e58c05519298758&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20423295&tid=20423295&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=ef669970eb3911f1b5832671fd794c5c&au=62b069e275b64534a954deb75279b8a9&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20423295&tid=20423295&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=ef669970eb3911f1b5832671fd794c5c&au=62b069e275b64534a954deb75279b8a9&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22653981.thumb",
    "posted": "2026-11-28T01:19:58+00:00",
    "kind": "tech",
@@ -17358,7 +17360,7 @@
     {
      "store": "Amazon",
      "price": 4.2,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20423295&tid=20423295&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=498b2e94eb3911f1a2c8ea9df42702a2&au=3406c029db7341d19e58c05519298758&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20423295&tid=20423295&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=ef669970eb3911f1b5832671fd794c5c&au=62b069e275b64534a954deb75279b8a9&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18830,5 +18832,5 @@
    ]
   }
  ],
- "updated": "2026-11-28T14:38:40+00:00"
+ "updated": "2026-11-28T14:43:23+00:00"
 }
