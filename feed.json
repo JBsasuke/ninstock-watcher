@@ -619,7 +619,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+eBay&sdtid=20423538&tid=20423538&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=2e1472acead911f18c72da8fb8fa6b18&au=1f9e2e90fc624d31afd0c7cf58dfa72e&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-11-28T13:18:31+00:00",
+   "checked_at": "2026-11-28T15:19:02+00:00",
    "real_price": 17.48,
    "real_old": 49.99,
    "category_ok": true
@@ -911,10 +911,11 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Retailer&sdtid=20421042&tid=20421042&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=1562f26aeaa711f18453b6657dd02a95&au=ce496ad23b2c473180dbc39e209f8362&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-11-28T09:15:21+00:00",
+   "checked_at": "2026-11-28T15:18:58+00:00",
    "real_price": 71.49,
    "real_old": 139.98,
-   "category_ok": true
+   "category_ok": true,
+   "expired": true
   },
   {
    "id": "b125a0fdae01",
@@ -3210,7 +3211,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20402766&tid=20402766&prop=diavail-true%7Cdincp-1%7Cdinpd-1%7Cdipgavail-true&pv=04af9aa2e9aa11f197c5b6ff16efd242&au=569ef0e943234fad827ef73e6aaf3e91&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-11-28T09:15:23+00:00",
+   "checked_at": "2026-11-28T15:19:00+00:00",
    "real_price": 29.99,
    "real_old": 49.99,
    "category_ok": true
@@ -3537,31 +3538,6 @@
    "kind": "game",
    "collector": false,
    "posted": "2026-11-27T21:34:27+00:00",
-   "digital": null,
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null
-  },
-  {
-   "id": "20061a0b97da",
-   "title": "2x The Legend of Zelda: Ocarina of Time - Nintendo Switch 2",
-   "price": 71.49,
-   "old_price": null,
-   "store": "Costco Wholesale",
-   "store_url": "https://www.costco.com/CatalogSearch?keyword=2x+The+Legend+of+Zelda%3A+Ocarina+of+Time+-+Nintendo+Switch+2",
-   "url": "https://www.costco.com/CatalogSearch?keyword=2x+The+Legend+of+Zelda%3A+Ocarina+of+Time+-+Nintendo+Switch+2",
-   "offers": [
-    {
-     "store": "Costco Wholesale",
-     "price": 71.49,
-     "url": "https://www.costco.com/CatalogSearch?keyword=2x+The+Legend+of+Zelda%3A+Ocarina+of+Time+-+Nintendo+Switch+2"
-    }
-   ],
-   "image": "https://static.slickdealscdn.com/attachment/2/5/4/6/2/4/300x300/22649976.thumb",
-   "kind": "game",
-   "collector": false,
-   "posted": "2026-11-27T20:32:45+00:00",
    "digital": null,
    "refurb": false,
    "glitch": false,
@@ -10520,8 +10496,8 @@
     {
      "store": "Amazon",
      "url": "https://www.amazon.com/dp/B0HJ6F8L6V",
-     "status": "disponible",
-     "since": "2026-11-28T14:53:28+00:00"
+     "status": "agotado",
+     "since": "2026-11-28T15:17:53+00:00"
     },
     {
      "store": "Walmart",
@@ -11200,10 +11176,31 @@
    "cat_label": "Computadoras",
    "prio": 1,
    "refurb": true,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Target&sdtid=20422020&pno=1377210&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=7e65b134eb3e11f1b2f69a2fa5b76bb6&au=2d07f8c73aae4ab19400add631e8bf57&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-11-28T15:15:07+00:00",
    "real_price": 335.99,
-   "real_old": 671.99,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Target&sdtid=20422020&pno=1377210&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=7e65b134eb3e11f1b2f69a2fa5b76bb6&au=2d07f8c73aae4ab19400add631e8bf57&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_old": 671.99
+  },
+  {
+   "id": "tbb2be97d6de",
+   "title": "DURATECH 20V 4-1/2\" Brushless Cordless Angle Grinder Kit w/ 4.0Ah Battery, Fast Charger & Caser $40 + Free Shipping",
+   "price": 40.0,
+   "old_price": 119.99,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20427744-duratech-20v-4-1-2-brushless-cordless-angle-grinder-kit-w-4-0ah-battery-fast-charger-caser-40-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/2/0/3/1/1/5/0/300x300/22663854.thumb",
+   "posted": "2026-11-28T14:52:57+00:00",
+   "cat": "net",
+   "cat_label": "Redes y accesorios",
+   "prio": 7,
+   "refurb": false,
+   "code": "36QMGIF5",
+   "code_until": null,
+   "promo": null,
+   "checked_at": "2026-11-28T15:19:57+00:00",
+   "real_price": 40.0,
+   "real_old": 119.99,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20427744&tid=20427744&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=2bd8c518eb3f11f18025328d45a5b6b3&au=63c43f6cc9ce4ae0984352bfd48a70d2&action_source=Deal+Details+-+Sticky+Bar+CTA"
   },
   {
    "id": "tc5e5eaac4b2",
@@ -11421,10 +11418,10 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Lowe%27s&sdtid=20426976&tid=20426976&prop=diavail-true%7Cdincp-1%7Cdinpd-18%7Cdipgavail-true&pv=7f98517eeb3e11f1a512a64615d58bba&au=f7683e5f872d4e04a0aa07512f1fcf0d&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-11-28T15:15:09+00:00",
    "real_price": 39.0,
-   "real_old": 129.0,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Lowe%27s&sdtid=20426976&tid=20426976&prop=diavail-true%7Cdincp-1%7Cdinpd-18%7Cdipgavail-true&pv=7f98517eeb3e11f1a512a64615d58bba&au=f7683e5f872d4e04a0aa07512f1fcf0d&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_old": 129.0
   },
   {
    "id": "tcad49185a66",
@@ -11696,10 +11693,10 @@
    "cat_label": "Audio",
    "prio": 6,
    "refurb": false,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20426499&tid=20426499&prop=diavail-true%7Cdincp-1%7Cdinpd-1%7Cdipgavail-true&pv=811e269aeb3e11f1a5f6029dd6ea20b0&au=04f72bf1d10f4c72af4255a370327e27&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-11-28T15:15:11+00:00",
    "real_price": 79.96,
-   "real_old": 129.99,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20426499&tid=20426499&prop=diavail-true%7Cdincp-1%7Cdinpd-1%7Cdipgavail-true&pv=811e269aeb3e11f1a5f6029dd6ea20b0&au=04f72bf1d10f4c72af4255a370327e27&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_old": 129.99
   },
   {
    "id": "tf2a2388737e",
@@ -12301,6 +12298,27 @@
    "real_old": 200.0
   },
   {
+   "id": "tb8f4faf43e7",
+   "title": "$215.19: DEWALT DCS374B 20V MAX Band Saw, 5\" Cutting Capacity at Woot!",
+   "price": 215.19,
+   "old_price": 349.0,
+   "store": "Woot!",
+   "url": "https://slickdeals.net/f/20425377-215-19-dewalt-dcs374b-20v-max-band-saw-5-cutting-capacity-at-woot?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/22658397.thumb",
+   "posted": "2026-11-28T06:17:33+00:00",
+   "cat": "home",
+   "cat_label": "Hogar",
+   "prio": 20,
+   "refurb": false,
+   "code": "DEWALT20",
+   "code_until": "2026-12-04",
+   "promo": null,
+   "checked_at": "2026-11-28T15:20:00+00:00",
+   "real_price": 215.19,
+   "real_old": 349.0,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20425377&tid=20425377&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=2d272072eb3f11f1af09328d45a5b6b3&au=2d168ba999cf496d8c0b75070f8a5549&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "t16127ea3d45",
    "title": "4K PoE Security Camera System, 16CH NVR Kit with 8× 8MP IP Bullet Cameras | 4TB HDD Included, Color Night Vision $279.99",
    "price": 279.99,
@@ -12594,10 +12612,9 @@
    "cat_label": "Componentes",
    "prio": 2,
    "refurb": false,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Lenovo&sdtid=20425161&tid=20425161&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=82364fa8eb3e11f1920acae3cc1f4135&au=cbd0429457fc4589b28fbeb1583d35aa&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-11-28T15:15:13+00:00",
-   "real_price": 6140.0,
-   "real_old": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Lenovo&sdtid=20425161&tid=20425161&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=82364fa8eb3e11f1920acae3cc1f4135&au=cbd0429457fc4589b28fbeb1583d35aa&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_price": 6140.0
   },
   {
    "id": "t075b56328f4",
@@ -12630,10 +12647,10 @@
    "cat_label": "Televisores",
    "prio": 3,
    "refurb": false,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Samsung&sdtid=20425083&tid=20425083&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=83670f2aeb3e11f1b30bf64243206588&au=a8adb094968143c28e2cedef822a77ba&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-11-28T15:15:15+00:00",
    "real_price": 1568.0,
-   "real_old": 3399.0,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Samsung&sdtid=20425083&tid=20425083&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=83670f2aeb3e11f1b30bf64243206588&au=a8adb094968143c28e2cedef822a77ba&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_old": 3399.0
   },
   {
    "id": "t1a0d68580ab",
@@ -12966,9 +12983,6 @@
    "cat_label": "Audio",
    "prio": 6,
    "refurb": true,
-   "code": "NICEFIND10",
-   "code_until": null,
-   "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+eBay&sdtid=20424045&pno=1376856&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=a42c494ceae311f199dd3a893f42f51e&au=ebf293a8fab24f19ba65a764f0e41d3b&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-11-28T04:24:46+00:00",
    "real_price": 53.99,
@@ -13848,8 +13862,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20423295&tid=20423295&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=84953bd8eb3e11f1a8c2a64615d58bba&au=967b3267a7dd41c587d063987a1ef664&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-11-28T15:15:17+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20423295&tid=20423295&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=2ea72a5aeb3f11f1963e925f4d05a6d6&au=f8f62a5d97a54f059ac33466b2fc989f&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-11-28T15:20:03+00:00",
    "real_price": 4.2,
    "real_old": 11.49
   },
@@ -14018,7 +14032,7 @@
    "cat_label": "Monitores",
    "prio": 4,
    "refurb": true,
-   "code": "LVFLSHDWOBG902G",
+   "code": "NICEFIND10",
    "code_until": null,
    "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+eBay&sdtid=20422908&pno=1376688&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=9a9ac668eac711f1a8a0124c5ab3ec83&au=adafe9ef7fd4404d8dc705973006da30&action_source=Deal+Details+-+Sticky+Bar+CTA",
@@ -15012,6 +15026,24 @@
    "real_old": 70.0
   },
   {
+   "id": "te63ee18d575",
+   "title": "2-Pack KitchenAid Ribbed Soft Silicone Oven Mitts 7.5\"x13\" (Milkshake Tan) $11.49 + Free Shipping w/ Prime or on $35+",
+   "price": 11.49,
+   "old_price": 34.99,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20421576-2-pack-kitchenaid-ribbed-soft-silicone-oven-mitts-7-5-x13-milkshake-tan-11-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/1/3/5/8/6/2/3/300x300/22650303.thumb",
+   "posted": "2026-11-27T21:33:25+00:00",
+   "cat": "home",
+   "cat_label": "Hogar",
+   "prio": 20,
+   "refurb": false,
+   "checked_at": "2026-11-28T15:20:05+00:00",
+   "real_price": 11.49,
+   "real_old": 34.99,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20421576&tid=20421576&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=303b6ae8eb3f11f1bf399a7ddc8e8afc&au=8204899934cb4beab8f7976414f1d84a&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "t1b09f2cf4b6",
    "title": "Cuisinart ClearView 4-Qt Glass Basket Air Fryer w/ 5 Cooking Functions & Interior Light (Black or Tahini) $83.99 + Free Shipping",
    "price": 83.99,
@@ -15568,60 +15600,6 @@
    "checked_at": "2026-11-27T20:34:30+00:00",
    "real_price": 1470.59,
    "real_old": 2771.99
-  },
-  {
-   "id": "t811f58c668e",
-   "title": "Prime Members: Refurb: 49mm Apple Watch Ultra 3 GPS + Cellular Smartwatch $430.40 + 10% Back w/ Prime Card + Free S&H",
-   "price": 430.38,
-   "old_price": 669.0,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20416566-prime-430-38-apple-watch-ultra-3-gps-cellular-49mm-black-titanium-case-with-black-charcoal-trail-loop-m-l-renewed-10-back-w-prime-visa-card-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/22638357.thumb",
-   "posted": "2026-11-27T20:07:15+00:00",
-   "cat": "tablet",
-   "cat_label": "Tablets y teléfonos",
-   "prio": 5,
-   "refurb": true,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20416566&pno=1376451&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=9bdd7d3cea9e11f1acb5061f213a4eaa&au=ede13561f2df4771865e2147176657b1&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-11-27T20:10:37+00:00",
-   "real_price": 430.38,
-   "real_old": 669.0
-  },
-  {
-   "id": "td311ae37f90",
-   "title": "LG S90TR 7.1.3-Channel Soundbar w/ True Wireless Rear Speakers $579.99 - Amazon",
-   "price": 579.99,
-   "old_price": 1199.99,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20420676-lg-s90tr-7-1-3-channel-soundbar-w-true-wireless-rear-speakers-579-99-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/3/4/1/4/5/2/0/2/300x300/22648257.thumb",
-   "posted": "2026-11-27T19:58:49+00:00",
-   "cat": "tv",
-   "cat_label": "Televisores",
-   "prio": 3,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20420676&tid=20420676&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=a9d8d870ead811f18b706a72111b023c&au=52687ac583004328916c1ffed8baabcf&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-11-28T03:06:11+00:00",
-   "real_price": 579.99,
-   "real_old": 1199.99
-  },
-  {
-   "id": "t3558c081691",
-   "title": "6.5\" Dewalt 20V MAX Circular Saw Tool Only (Yellow, DCS391B)  $99.00 + Free Shipping",
-   "price": 99.0,
-   "old_price": 159.0,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20420673-6-5-dewalt-20v-max-circular-saw-tool-only-yellow-dcs391b-99-00-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/1/5/5/7/3/6/2/300x300/22648227.thumb",
-   "posted": "2026-11-27T19:57:30+00:00",
-   "cat": "home",
-   "cat_label": "Hogar",
-   "prio": 20,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20420673&tid=20420673&prop=diavail-true%7Cdincp-0%7Cdinpd-12%7Cdipgavail-true&pv=4b0473cceaa111f19b188a45ddb73657&au=32afad43c69d4c388763fdddafda6cdf&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-11-27T20:29:49+00:00",
-   "real_price": 99.0,
-   "real_old": 159.0
   }
  ],
  "tech": [
@@ -15649,6 +15627,33 @@
      "store": "Target",
      "price": 335.99,
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Target&sdtid=20422020&pno=1377210&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=7e65b134eb3e11f1b2f69a2fa5b76bb6&au=2d07f8c73aae4ab19400add631e8bf57&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
+  {
+   "id": "tbb2be97d6de",
+   "title": "DURATECH 20V 4-1/2\" Brushless Cordless Angle Grinder Kit",
+   "price": 40.0,
+   "old_price": 119.99,
+   "store": "Amazon",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20427744&tid=20427744&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=2bd8c518eb3f11f18025328d45a5b6b3&au=63c43f6cc9ce4ae0984352bfd48a70d2&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20427744&tid=20427744&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=2bd8c518eb3f11f18025328d45a5b6b3&au=63c43f6cc9ce4ae0984352bfd48a70d2&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/2/0/3/1/1/5/0/300x300/22663854.thumb",
+   "posted": "2026-11-28T14:52:57+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "net",
+   "cat_label": "Redes y accesorios",
+   "refurb": false,
+   "glitch": false,
+   "code": "36QMGIF5",
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 40.0,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20427744&tid=20427744&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=2bd8c518eb3f11f18025328d45a5b6b3&au=63c43f6cc9ce4ae0984352bfd48a70d2&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -17461,8 +17466,8 @@
    "price": 4.2,
    "old_price": 11.49,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20423295&tid=20423295&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=84953bd8eb3e11f1a8c2a64615d58bba&au=967b3267a7dd41c587d063987a1ef664&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20423295&tid=20423295&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=84953bd8eb3e11f1a8c2a64615d58bba&au=967b3267a7dd41c587d063987a1ef664&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20423295&tid=20423295&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=2ea72a5aeb3f11f1963e925f4d05a6d6&au=f8f62a5d97a54f059ac33466b2fc989f&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20423295&tid=20423295&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=2ea72a5aeb3f11f1963e925f4d05a6d6&au=f8f62a5d97a54f059ac33466b2fc989f&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22653981.thumb",
    "posted": "2026-11-28T01:19:58+00:00",
    "kind": "tech",
@@ -17478,7 +17483,7 @@
     {
      "store": "Amazon",
      "price": 4.2,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20423295&tid=20423295&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=84953bd8eb3e11f1a8c2a64615d58bba&au=967b3267a7dd41c587d063987a1ef664&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20423295&tid=20423295&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=2ea72a5aeb3f11f1963e925f4d05a6d6&au=f8f62a5d97a54f059ac33466b2fc989f&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18813,34 +18818,7 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20421000&tid=20421000&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=26477810eaa911f188e5563baabc64d2&au=04776ab8f73b44738064f5291d6506e3&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
-  },
-  {
-   "id": "te21f681245f",
-   "title": "10000mAh 30W wegear Dual USB-C Power Bank",
-   "price": 21.99,
-   "old_price": 49.99,
-   "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20406738&pno=1376460&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=a21678faeaa011f1b31e9adab4da4978&au=51af282d31e8401baacd03ae19ee7366&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20406738&pno=1376460&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=a21678faeaa011f1b31e9adab4da4978&au=51af282d31e8401baacd03ae19ee7366&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/2/0/3/1/1/5/0/300x300/22614387.thumb",
-   "posted": "2026-11-27T20:23:40+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "net",
-   "cat_label": "Redes y accesorios",
-   "refurb": false,
-   "glitch": false,
-   "code": "6KAHTILG",
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 21.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20406738&pno=1376460&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=a21678faeaa011f1b31e9adab4da4978&au=51af282d31e8401baacd03ae19ee7366&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
   }
  ],
- "updated": "2026-11-28T15:15:57+00:00"
+ "updated": "2026-11-28T15:20:50+00:00"
 }
