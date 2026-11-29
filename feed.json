@@ -3191,7 +3191,7 @@
    "category_ok": true
   }
  ],
- "deku_checked": "2026-11-29T22:51:31+00:00",
+ "deku_checked": "2026-11-29T23:52:20+00:00",
  "deals": [
   {
    "id": "739930467b5c",
@@ -3542,6 +3542,49 @@
    "collector": false,
    "posted": "2026-11-29T18:48:14+00:00",
    "digital": null,
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null
+  },
+  {
+   "id": "2aa656598489",
+   "title": "Trails in the Sky 2nd Chapter (Nintendo Switch 2)",
+   "price": 57.99,
+   "old_price": 64.99,
+   "store": "Amazon",
+   "store_url": "https://www.amazon.com/dp/B0GS878VHP",
+   "url": "https://www.amazon.com/dp/B0GS878VHP",
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 57.99,
+     "url": "https://www.amazon.com/dp/B0GS878VHP"
+    },
+    {
+     "store": "Target",
+     "price": 57.99,
+     "url": "https://www.target.com/p/-/A-1010491885"
+    },
+    {
+     "store": "Best Buy",
+     "price": 59.99,
+     "url": "https://www.bestbuy.com/site/6673942.p?skuId=6673942"
+    },
+    {
+     "store": "GameStop",
+     "price": 59.99,
+     "url": "https://www.gamestop.com/products/trails-in-the-sky-2nd-chapter/444221.html"
+    }
+   ],
+   "image": "https://cdn.dekudeals.com/images/58e044077fdf1c3a65b291e2a74d6e757f3d38fe/w540.jpg",
+   "kind": "game",
+   "collector": false,
+   "posted": "2026-11-29T18:48:14+00:00",
+   "digital": {
+    "price": 59.99,
+    "url": "https://www.nintendo.com/us/store/products/trails-in-the-sky-2nd-chapter-switch/"
+   },
    "refurb": false,
    "glitch": false,
    "code": null,
@@ -7709,14 +7752,14 @@
      "url": "https://www.target.com/p/-/A-1012015069"
     }
    ],
+   "offers_checked": "2026-11-29T22:51:48+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
-   "nintendo": true,
+   "publisher": "Nintendo",
    "digital": {
     "price": 49.99,
     "url": "https://www.bestbuy.com/site/6681785.p?skuId=6681785"
    },
-   "publisher": "Nintendo",
-   "offers_checked": "2026-11-29T22:51:48+00:00"
+   "nintendo": true
   },
   {
    "id": "deku-shadow-of-the-tomb-raider-definitive-edition",
@@ -7729,14 +7772,14 @@
    "release_date": "2026-10-22",
    "collector": false,
    "offers": [],
+   "offers_checked": "2026-11-29T22:51:48+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
-   "nintendo": false,
+   "publisher": "Aspyr",
    "digital": {
     "price": 39.99,
     "url": "https://www.nintendo.com/us/store/products/shadow-of-the-tomb-raider-definitive-edition-switch-2/"
    },
-   "publisher": "Aspyr",
-   "offers_checked": "2026-11-29T22:51:48+00:00"
+   "nintendo": false
   },
   {
    "id": "deku-azure-striker-gunvolt-trilogy-enhanced",
@@ -7749,14 +7792,14 @@
    "release_date": "2026-10-22",
    "collector": false,
    "offers": [],
+   "offers_checked": "2026-11-29T22:51:48+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
-   "nintendo": false,
+   "publisher": "Inti Creates",
    "digital": {
     "price": 39.99,
     "url": "https://www.nintendo.com/us/store/products/azure-striker-gunvolt-trilogy-enhanced-switch/"
    },
-   "publisher": "Inti Creates",
-   "offers_checked": "2026-11-29T22:51:48+00:00"
+   "nintendo": false
   },
   {
    "id": "deku-hitman-absolution",
@@ -7769,14 +7812,14 @@
    "release_date": "2026-10-22",
    "collector": false,
    "offers": [],
+   "offers_checked": "2026-11-29T22:51:48+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
-   "nintendo": false,
+   "publisher": "Feral Interactive",
    "digital": {
     "price": 29.99,
     "url": "https://www.nintendo.com/us/store/products/hitman-absolution-switch/"
    },
-   "publisher": "Feral Interactive",
-   "offers_checked": "2026-11-29T22:51:48+00:00"
+   "nintendo": false
   },
   {
    "id": "deku-my-friendly-neighborhood",
@@ -7810,14 +7853,14 @@
      "url": "https://www.walmart.com/ip/21298362073"
     }
    ],
+   "offers_checked": "2026-11-29T22:51:48+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
-   "nintendo": false,
+   "publisher": "DreadXP",
    "digital": {
     "price": 29.99,
     "url": "https://www.nintendo.com/us/store/products/my-friendly-neighborhood-switch-2/"
    },
-   "publisher": "DreadXP",
-   "offers_checked": "2026-11-29T22:51:48+00:00"
+   "nintendo": false
   },
   {
    "id": "deku-final-fantasy-resonance",
@@ -8110,14 +8153,14 @@
      "url": "https://www.gamestop.com/products/disney-pixar-toy-story-retro-roundup-plus-toy-story-3-complete-edition-double-pack/447433.html"
     }
    ],
+   "offers_checked": "2026-11-29T22:51:48+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
-   "nintendo": false,
+   "publisher": "Atari",
    "digital": {
     "price": 39.99,
     "url": "https://www.nintendo.com/us/store/products/disneypixar-toy-story-retro-roundup-plus-toy-story-3-complete-edition-double-pack-switch-2/"
    },
-   "publisher": "Atari",
-   "offers_checked": "2026-11-29T22:51:48+00:00"
+   "nintendo": false
   },
   {
    "id": "deku-harvest-moon-echoes-of-teradea",
@@ -8156,14 +8199,14 @@
      "url": "https://www.walmart.com/ip/20193614780"
     }
    ],
+   "offers_checked": "2026-11-29T22:51:48+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
-   "nintendo": false,
+   "publisher": "Natsume",
    "digital": {
     "price": 49.99,
     "url": "https://www.nintendo.com/us/store/products/harvest-moon-echoes-of-teradea-switch/"
    },
-   "publisher": "Natsume",
-   "offers_checked": "2026-11-29T22:51:48+00:00"
+   "nintendo": false
   },
   {
    "id": "deku-hello-kitty-island-adventure-friendship-bundle",
@@ -8197,10 +8240,10 @@
      "url": "https://www.gamestop.com/products/hello-kitty-island-adventure-friendship-bundle/449955.html"
     }
    ],
+   "offers_checked": "2026-11-29T22:51:48+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
-   "nintendo": false,
    "digital": null,
-   "offers_checked": "2026-11-29T22:51:48+00:00"
+   "nintendo": false
   },
   {
    "id": "deku-blueys-happy-snaps",
@@ -8410,14 +8453,14 @@
      "url": "https://www.gamestop.com/products/ratatan/445476.html"
     }
    ],
+   "offers_checked": "2026-11-29T22:51:48+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
-   "nintendo": false,
+   "publisher": "Game Source Entertainment",
    "digital": {
     "price": 34.99,
     "url": "https://www.nintendo.com/us/store/products/ratatan-switch-2/"
    },
-   "publisher": "Game Source Entertainment",
-   "offers_checked": "2026-11-29T22:51:48+00:00"
+   "nintendo": false
   },
   {
    "id": "deku-the-witchs-bakery",
@@ -8478,7 +8521,7 @@
      "url": "https://www.target.com/p/-/A-1012539829"
     }
    ],
-   "offers_checked": "2026-11-29T17:50:20+00:00",
+   "offers_checked": "2026-11-29T23:52:36+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "CAPCOM",
    "digital": {
@@ -8498,9 +8541,41 @@
    "release": "October 8, 2026",
    "release_date": "2026-10-08",
    "collector": false,
-   "offers": [],
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 49.99,
+     "url": "https://www.amazon.com/dp/B0HNX12PMF"
+    },
+    {
+     "store": "Best Buy",
+     "price": 49.99,
+     "url": "https://www.bestbuy.com/site/6696693.p?skuId=6696693"
+    },
+    {
+     "store": "GameStop",
+     "price": 49.99,
+     "url": "https://www.gamestop.com/products/order-of-the-sinking-star/453761.html"
+    },
+    {
+     "store": "Target",
+     "price": 49.99,
+     "url": "https://www.target.com/p/-/A-1015450779"
+    },
+    {
+     "store": "Walmart",
+     "price": 49.99,
+     "url": "https://www.walmart.com/ip/21254752741"
+    }
+   ],
    "first_seen": "2026-11-29T18:48:14+00:00",
-   "nintendo": false
+   "nintendo": false,
+   "digital": {
+    "price": 26.99,
+    "url": "https://www.nintendo.com/us/store/products/order-of-the-sinking-star-switch-2/"
+   },
+   "publisher": "Arc Games",
+   "offers_checked": "2026-11-29T23:52:36+00:00"
   },
   {
    "id": "deku-dave-the-diver-complete-edition",
@@ -8512,9 +8587,22 @@
    "release": "October 8, 2026",
    "release_date": "2026-10-08",
    "collector": false,
-   "offers": [],
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 49.99,
+     "url": "https://www.amazon.com/dp/B0GV16WN6G"
+    },
+    {
+     "store": "GameStop",
+     "price": 49.99,
+     "url": "https://www.gamestop.com/products/dave-the-diver-complete-edition/444293.html"
+    }
+   ],
    "first_seen": "2026-11-29T18:48:14+00:00",
-   "nintendo": false
+   "nintendo": false,
+   "digital": null,
+   "offers_checked": "2026-11-29T23:52:36+00:00"
   },
   {
    "id": "deku-mamon-king",
@@ -8527,7 +8615,7 @@
    "release_date": "2026-10-08",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-11-29T17:50:20+00:00",
+   "offers_checked": "2026-11-29T23:52:36+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "LiTMUS",
    "digital": {
@@ -8569,7 +8657,7 @@
      "url": "https://www.target.com/p/-/A-1012070917"
     }
    ],
-   "offers_checked": "2026-11-29T11:30:27+00:00",
+   "offers_checked": "2026-11-29T23:52:36+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "SQUARE ENIX",
    "digital": {
@@ -8601,17 +8689,12 @@
      "url": "https://www.walmart.com/ip/20507609509"
     },
     {
-     "store": "Target",
-     "price": 39.99,
-     "url": "https://www.target.com/p/-/A-1012539313"
-    },
-    {
      "store": "GameStop",
      "price": 49.99,
      "url": "https://www.gamestop.com/products/the-crew-motorfest/448804.html"
     }
    ],
-   "offers_checked": "2026-11-29T11:30:27+00:00",
+   "offers_checked": "2026-11-29T23:52:36+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Ubisoft",
    "digital": {
@@ -8632,7 +8715,7 @@
    "release_date": "2026-10-08",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-11-29T11:30:27+00:00",
+   "offers_checked": "2026-11-29T23:52:36+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "digital": null,
    "game_key": true,
@@ -8655,7 +8738,7 @@
      "url": "https://www.amazon.com/dp/B0HN4W45QG"
     }
    ],
-   "offers_checked": "2026-11-29T11:30:27+00:00",
+   "offers_checked": "2026-11-29T23:52:36+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "D3PUBLISHER",
    "digital": {
@@ -8692,7 +8775,7 @@
      "url": "https://www.walmart.com/ip/21119362877"
     }
    ],
-   "offers_checked": "2026-11-29T11:30:27+00:00",
+   "offers_checked": "2026-11-29T23:52:36+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Nacon",
    "digital": {
@@ -8734,7 +8817,7 @@
      "url": "https://www.target.com/p/-/A-1014334839"
     }
    ],
-   "offers_checked": "2026-11-29T11:30:27+00:00",
+   "offers_checked": "2026-11-29T23:52:36+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Saber Interactive Incorporated",
    "digital": {
@@ -8755,7 +8838,7 @@
    "release_date": "2026-10-08",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-11-29T11:30:27+00:00",
+   "offers_checked": "2026-11-29T23:52:36+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Bandai Namco Entertainment",
    "digital": {
@@ -8802,7 +8885,7 @@
      "url": "https://www.gamestop.com/products/disney-epic-mickey-rebrushed/405268.html"
     }
    ],
-   "offers_checked": "2026-11-29T11:30:27+00:00",
+   "offers_checked": "2026-11-29T23:52:36+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "THQ Nordic",
    "digital": {
@@ -8844,7 +8927,7 @@
      "url": "https://www.gamestop.com/products/paw-patrol-dino-world/445016.html"
     }
    ],
-   "offers_checked": "2026-11-29T11:30:27+00:00",
+   "offers_checked": "2026-11-29T23:52:36+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Outright Games",
    "digital": {
@@ -8866,7 +8949,13 @@
    "collector": false,
    "offers": [],
    "first_seen": "2026-11-29T18:48:14+00:00",
-   "nintendo": false
+   "nintendo": false,
+   "digital": {
+    "price": 24.99,
+    "url": "https://www.nintendo.com/us/store/products/viractal-will-you-trust-your-party-switch/"
+   },
+   "publisher": "Sting",
+   "offers_checked": "2026-11-29T23:52:36+00:00"
   },
   {
    "id": "deku-octopath-traveler",
@@ -8900,7 +8989,7 @@
      "url": "https://www.target.com/p/-/A-1012616001"
     }
    ],
-   "offers_checked": "2026-11-29T11:30:27+00:00",
+   "offers_checked": "2026-11-29T23:52:36+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "SQUARE ENIX",
    "digital": {
@@ -8921,7 +9010,7 @@
    "release_date": "2026-10-01",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-11-29T11:30:27+00:00",
+   "offers_checked": "2026-11-29T23:52:36+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "SQUARE ENIX",
    "digital": {
@@ -8948,7 +9037,7 @@
      "url": "https://www.amazon.com/dp/B0HLXNDSC1"
     }
    ],
-   "offers_checked": "2026-11-29T11:30:27+00:00",
+   "offers_checked": "2026-11-29T23:52:36+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "KOEI TECMO AMERICA",
    "digital": {
@@ -8971,7 +9060,7 @@
    "offers": [
     {
      "store": "Amazon",
-     "price": 37.39,
+     "price": 37.78,
      "url": "https://www.amazon.com/dp/B0BFBJ3HMC"
     },
     {
@@ -8990,7 +9079,7 @@
      "url": "https://www.target.com/p/-/A-1012616000"
     }
    ],
-   "offers_checked": "2026-11-29T11:30:27+00:00",
+   "offers_checked": "2026-11-29T23:52:36+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "SQUARE ENIX",
    "digital": {
@@ -9037,7 +9126,7 @@
      "url": "https://www.walmart.com/ip/21239622580"
     }
    ],
-   "offers_checked": "2026-11-29T11:30:27+00:00",
+   "offers_checked": "2026-11-29T23:52:36+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Aspyr",
    "digital": {
@@ -9057,9 +9146,46 @@
    "release": "September 17, 2026",
    "release_date": "2026-09-17",
    "collector": false,
-   "offers": [],
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 79.0,
+     "url": "https://www.amazon.com/dp/B0H4NV2MVN"
+    },
+    {
+     "store": "Walmart",
+     "price": 79.0,
+     "url": "https://www.walmart.com/ip/20399918800"
+    },
+    {
+     "store": "Best Buy",
+     "price": 79.99,
+     "url": "https://www.bestbuy.com/site/6681700.p?skuId=6681700"
+    },
+    {
+     "store": "GameStop",
+     "price": 79.99,
+     "url": "https://www.gamestop.com/products/fire-emblem-fortune-s-weave/447540.html"
+    },
+    {
+     "store": "Nintendo",
+     "price": 79.99,
+     "url": "https://www.nintendo.com/us/store/products/fire-emblem-fortunes-weave-125688/"
+    },
+    {
+     "store": "Target",
+     "price": 79.99,
+     "url": "https://www.target.com/p/-/A-1012015062"
+    }
+   ],
    "first_seen": "2026-11-29T18:48:14+00:00",
-   "nintendo": true
+   "nintendo": true,
+   "digital": {
+    "price": 69.99,
+    "url": "https://www.amazon.com/dp/B0H4NM3QL7"
+   },
+   "publisher": "Nintendo",
+   "offers_checked": "2026-11-29T23:52:36+00:00"
   },
   {
    "id": "deku-absolum",
@@ -9071,9 +9197,26 @@
    "release": "September 17, 2026",
    "release_date": "2026-09-17",
    "collector": false,
-   "offers": [],
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 31.84,
+     "url": "https://www.amazon.com/dp/B0FCYRW2LN"
+    },
+    {
+     "store": "GameStop",
+     "price": 49.99,
+     "url": "https://www.gamestop.com/products/absolum/445287.html"
+    }
+   ],
    "first_seen": "2026-11-29T18:48:14+00:00",
-   "nintendo": false
+   "nintendo": false,
+   "digital": {
+    "price": 24.99,
+    "url": "https://www.nintendo.com/us/store/products/absolum-nintendo-switch-2-edition-switch-2/"
+   },
+   "publisher": "Dotemu",
+   "offers_checked": "2026-11-29T23:52:36+00:00"
   },
   {
    "id": "deku-trails-in-the-sky-2nd-chapter",
@@ -9085,9 +9228,36 @@
    "release": "September 17, 2026",
    "release_date": "2026-09-17",
    "collector": false,
-   "offers": [],
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 57.99,
+     "url": "https://www.amazon.com/dp/B0GS878VHP"
+    },
+    {
+     "store": "Target",
+     "price": 57.99,
+     "url": "https://www.target.com/p/-/A-1010491885"
+    },
+    {
+     "store": "Best Buy",
+     "price": 59.99,
+     "url": "https://www.bestbuy.com/site/6673942.p?skuId=6673942"
+    },
+    {
+     "store": "GameStop",
+     "price": 59.99,
+     "url": "https://www.gamestop.com/products/trails-in-the-sky-2nd-chapter/444221.html"
+    }
+   ],
    "first_seen": "2026-11-29T18:48:14+00:00",
-   "nintendo": false
+   "nintendo": false,
+   "digital": {
+    "price": 59.99,
+    "url": "https://www.nintendo.com/us/store/products/trails-in-the-sky-2nd-chapter-switch/"
+   },
+   "publisher": "GungHo America",
+   "offers_checked": "2026-11-29T23:52:36+00:00"
   },
   {
    "id": "deku-fire-emblem-fortunes-weave-dagdan-collection",
@@ -9101,7 +9271,9 @@
    "collector": false,
    "offers": [],
    "first_seen": "2026-11-29T18:48:14+00:00",
-   "nintendo": true
+   "nintendo": true,
+   "digital": null,
+   "offers_checked": "2026-11-29T23:52:36+00:00"
   },
   {
    "id": "deku-another-eden-begins",
@@ -9115,7 +9287,13 @@
    "collector": false,
    "offers": [],
    "first_seen": "2026-11-29T18:48:14+00:00",
-   "nintendo": false
+   "nintendo": false,
+   "digital": {
+    "price": 39.99,
+    "url": "https://www.nintendo.com/us/store/products/another-eden-begins-switch/"
+   },
+   "publisher": "WRIGHT FLYER STUDIOS",
+   "offers_checked": "2026-11-29T23:52:36+00:00"
   },
   {
    "id": "deku-touhou-koumakyou-new-classic-the-embodiment-of-scarlet-devil",
@@ -9129,7 +9307,13 @@
    "collector": false,
    "offers": [],
    "first_seen": "2026-11-29T18:48:14+00:00",
-   "nintendo": false
+   "nintendo": false,
+   "digital": {
+    "price": 17.99,
+    "url": "https://www.nintendo.com/us/store/products/touhou-koumakyou-new-classic-the-embodiment-of-scarlet-devil-switch-2/"
+   },
+   "publisher": "Alliance Arts",
+   "offers_checked": "2026-11-29T23:52:36+00:00"
   },
   {
    "id": "deku-mewgenics",
@@ -10844,6 +11028,24 @@
  ],
  "raw_tech": [
   {
+   "id": "t2af49b7f16a",
+   "title": "Milwaukee: 11-Pc SAE Combo Wrench Set + 11-Pc Metric Combo Wrench Set $100 + Free S&H",
+   "price": 99.97,
+   "old_price": 239.0,
+   "store": "Home Depot",
+   "url": "https://slickdeals.net/f/20433261-milwaukee-combo-wrench-set-sae-11-piece-and-combo-wrench-set-metric-11-piece-99-97?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/1/1/9/9/5/2/5/2/300x300/22676355.thumb",
+   "posted": "2026-11-29T23:50:24+00:00",
+   "cat": "home",
+   "cat_label": "Hogar",
+   "prio": 20,
+   "refurb": false,
+   "checked_at": "2026-11-29T23:54:27+00:00",
+   "real_price": 99.97,
+   "real_old": 239.0,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20433261&pno=1378134&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=359ab2b6ec5011f1ae13da6d59c4a977&au=8adc524618ee4e07aff880e91170752a&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "t92a0790bba5",
    "title": "15.3\" Apple MacBook Air (2026): M5 10-Core Chip, 16GB RAM, 512GB SSD $1199 + Free S&H",
    "price": 1199.0,
@@ -10856,10 +11058,10 @@
    "cat_label": "Computadoras",
    "prio": 1,
    "refurb": false,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20408136&pno=1378131&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=64953628ec4f11f1a903dae89aadb655&au=b2cafd76797c43659ac9ee82582e0e68&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-11-29T23:48:36+00:00",
    "real_price": 1199.0,
-   "real_old": 1499.0,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20408136&pno=1378131&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=64953628ec4f11f1a903dae89aadb655&au=b2cafd76797c43659ac9ee82582e0e68&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_old": 1499.0
   },
   {
    "id": "te30f8ffc6bc",
@@ -11390,6 +11592,27 @@
    "checked_at": "2026-11-29T21:04:31+00:00",
    "real_price": 2599.99,
    "real_old": 4399.99
+  },
+  {
+   "id": "t16615cbb362",
+   "title": "Walgreens Cyber Week - Extra 20% Off Sitewide",
+   "price": null,
+   "old_price": null,
+   "store": "Walgreens",
+   "url": "https://slickdeals.net/f/20436396-walgreens-cyber-week-extra-20-off-sitewide?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/2/3/8/5/4/6/4/0/300x300/22682406.thumb",
+   "posted": "2026-11-29T20:43:20+00:00",
+   "cat": "cupones",
+   "cat_label": "Códigos de tienda",
+   "prio": 16,
+   "refurb": false,
+   "code": "CYBER20",
+   "code_until": null,
+   "promo": "Extra 20% Off",
+   "checked_at": "2026-11-29T23:54:29+00:00",
+   "real_price": 59.0,
+   "real_old": null,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walgreens&sdtid=20436396&tid=20436396&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=36d4a68cec5011f1902236269ca88d72&au=7ca02e7e11c0409ba1c813eaaeac02c1&action_source=Deal+Details+-+Sticky+Bar+CTA"
   },
   {
    "id": "t356a825d4da",
@@ -13395,8 +13618,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20428308&pno=1377633&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=65c471bcec4f11f1b1f1ba4c47d31855&au=6a312f80148f4d708f44c5524ea9f583&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-11-29T23:48:38+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20428308&pno=1377633&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=380ba3caec5011f18b6ffee57f914cb1&au=dc6b4e0d89ea4e65ab292cf44e91e2c2&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-11-29T23:54:31+00:00",
    "real_price": 1.99,
    "real_old": 9.99
   },
@@ -14668,8 +14891,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20431746&tid=20431746&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=673cb928ec4f11f1893d923cf7604f32&au=97a8c3dff6d840d492c712a4c7e41793&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-11-29T23:48:41+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20431746&tid=20431746&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=399fa1aaec5011f1ae13da6d59c4a977&au=4ea8ec2da10643a8bd9636303738b9ed&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-11-29T23:54:33+00:00",
    "real_price": 2.99,
    "real_old": 3.99
   },
@@ -14924,8 +15147,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20431356&tid=20431356&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=69005d0aec4f11f1989902b9ddd0f67e&au=243c6ca77ea747918d297673796e0fc5&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-11-29T23:48:43+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20431356&tid=20431356&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=3b083b9cec5011f18bf9da6d59c4a977&au=98818c734f764a4f98b1804f9233bb94&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-11-29T23:54:36+00:00",
    "real_price": 2.99,
    "real_old": 57.0
   },
@@ -15210,45 +15433,6 @@
    "checked_at": "2026-11-29T00:52:47+00:00",
    "real_price": 797.99,
    "real_old": 1499.99
-  },
-  {
-   "id": "tbcf8dd9d06c",
-   "title": "3-Port TALIX 20000mAh 140W USB-C Power Bank (2x USB-C + USB-A) $36 + Free S&H",
-   "price": 35.99,
-   "old_price": 69.99,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20389590-talix-20000mah-140w-usb-c-laptop-power-bank-w-3-ports-pd-3-1-35-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/1/8/6/3/2/3/2/300x300/22670892.thumb",
-   "posted": "2026-11-29T00:36:29+00:00",
-   "cat": "net",
-   "cat_label": "Redes y accesorios",
-   "prio": 7,
-   "refurb": false,
-   "code": "7FD9RN0U",
-   "code_until": null,
-   "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20389590&pno=1377501&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=46609fa2eb8d11f1bd8876b886ed6388&au=09a989885c4c4e688f4a2a4840044639&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-11-29T00:39:03+00:00",
-   "real_price": 35.99,
-   "real_old": 69.99
-  },
-  {
-   "id": "t0da20dfeb40",
-   "title": "Used - Like New: Apple Wireless Magic Mouse w/ USB-C & Multi-Touch Surface $39 + Free S&H",
-   "price": 38.99,
-   "old_price": 79.0,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20427453-resale-38-99-apple-magic-mouse-white-multi-touch-surface-used-like-new-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/22663110.thumb",
-   "posted": "2026-11-29T00:35:44+00:00",
-   "cat": "net",
-   "cat_label": "Redes y accesorios",
-   "prio": 7,
-   "refurb": true,
-   "checked_at": "2026-11-29T00:39:05+00:00",
-   "real_price": 38.99,
-   "real_old": 79.0,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20427453&pno=1377498&prop=diavail-true%7Cdincp-0%7Cdinpd-17%7Cdipgavail-true&pv=47873d64eb8d11f1b8fc3ebf3adc57cf&au=06250727081440b9ae9775bda2fdead0&action_source=Deal+Details+-+Sticky+Bar+CTA"
   }
  ],
  "tech": [
@@ -15731,6 +15915,27 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20436426&tid=20436426&prop=diavail-true%7Cdincp-0%7Cdinpd-15%7Cdipgavail-true&pv=974ddc8cec4511f19b67ead0bb66b83a&au=6cfbfe59514644b8b0311bc13c247073&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
+  },
+  {
+   "id": "t16615cbb362",
+   "title": "Walgreens Cyber Week - Extra 20% Off Sitewide",
+   "price": null,
+   "old_price": null,
+   "store": "Walgreens",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walgreens&sdtid=20436396&tid=20436396&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=36d4a68cec5011f1902236269ca88d72&au=7ca02e7e11c0409ba1c813eaaeac02c1&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walgreens&sdtid=20436396&tid=20436396&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=36d4a68cec5011f1902236269ca88d72&au=7ca02e7e11c0409ba1c813eaaeac02c1&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/2/3/8/5/4/6/4/0/300x300/22682406.thumb",
+   "posted": "2026-11-29T20:43:20+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "cupones",
+   "cat_label": "Códigos de tienda",
+   "refurb": false,
+   "glitch": false,
+   "code": "CYBER20",
+   "code_until": null,
+   "promo": "Extra 20% Off",
+   "offers": []
   },
   {
    "id": "t356a825d4da",
@@ -18416,34 +18621,7 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20432268&tid=20432268&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=42b1c828ebd711f1b0e52220b898ac85&au=5d44c7965ec947859b78fba349e16493&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
-  },
-  {
-   "id": "t7a436ac6223",
-   "title": "JOBY GripTight GorillaPod Action Stand",
-   "price": 9.95,
-   "old_price": 54.95,
-   "store": "B&H Photo Video",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+B%26H+Photo+Video&sdtid=20432244&tid=20432244&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=b71d7ac4ebf811f1b2dcb2f3126daad8&au=369ca7df491c4dfb8a93ffac73326324&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+B%26H+Photo+Video&sdtid=20432244&tid=20432244&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=b71d7ac4ebf811f1b2dcb2f3126daad8&au=369ca7df491c4dfb8a93ffac73326324&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/1/3/5/8/6/2/3/300x300/22673955.thumb",
-   "posted": "2026-11-29T05:58:27+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "tablet",
-   "cat_label": "Tablets y teléfonos",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "B&H Photo Video",
-     "price": 9.95,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+B%26H+Photo+Video&sdtid=20432244&tid=20432244&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=b71d7ac4ebf811f1b2dcb2f3126daad8&au=369ca7df491c4dfb8a93ffac73326324&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
   }
  ],
- "updated": "2026-11-29T23:49:34+00:00"
+ "updated": "2026-11-29T23:55:27+00:00"
 }
