@@ -1185,7 +1185,7 @@
    "posted": "2026-11-28T22:50:10+00:00",
    "needs_cat": false,
    "refurb": false,
-   "code": "JJX65G",
+   "code": "BFUS59",
    "code_until": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AliExpress&sdtid=20427582&pno=1377441&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=57243a8ceb7f11f1b4441e7a4a054b86&au=b6b7b326ddc24ef1b77dfffe154fe2d0&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
@@ -3187,7 +3187,7 @@
    "category_ok": true
   }
  ],
- "deku_checked": "2026-11-29T18:48:14+00:00",
+ "deku_checked": "2026-11-29T19:48:42+00:00",
  "deals": [
   {
    "id": "595367ab97fc",
@@ -3259,6 +3259,54 @@
    "collector": false,
    "posted": "2026-11-29T18:48:14+00:00",
    "digital": null,
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null
+  },
+  {
+   "id": "927c8e11530c",
+   "title": "Metroid Ravenous (Nintendo Switch 2)",
+   "price": 59.88,
+   "old_price": 69.99,
+   "store": "Walmart",
+   "store_url": "https://www.walmart.com/ip/20973300457",
+   "url": "https://www.walmart.com/ip/20973300457",
+   "offers": [
+    {
+     "store": "Walmart",
+     "price": 59.88,
+     "url": "https://www.walmart.com/ip/20973300457"
+    },
+    {
+     "store": "Best Buy",
+     "price": 69.99,
+     "url": "https://www.bestbuy.com/site/6691938.p?skuId=6691938"
+    },
+    {
+     "store": "GameStop",
+     "price": 69.99,
+     "url": "https://www.gamestop.com/products/metroid-ravenous/451617.html"
+    },
+    {
+     "store": "Nintendo",
+     "price": 69.99,
+     "url": "https://www.nintendo.com/us/store/products/metroid-ravenous-125700/"
+    },
+    {
+     "store": "Target",
+     "price": 69.99,
+     "url": "https://www.target.com/p/-/A-1013551450"
+    }
+   ],
+   "image": "https://cdn.dekudeals.com/images/082859773c28ee8f776f97d238380fa26a85f1d5/w540.jpg",
+   "kind": "game",
+   "collector": false,
+   "posted": "2026-11-29T18:48:14+00:00",
+   "digital": {
+    "price": 59.99,
+    "url": "https://www.amazon.com/dp/B0HJ94F7FL"
+   },
    "refurb": false,
    "glitch": false,
    "code": null,
@@ -4890,9 +4938,32 @@
    "release": "June 30, 2027",
    "release_date": "2027-06-30",
    "collector": false,
-   "offers": [],
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 49.99,
+     "url": "https://www.amazon.com/dp/B0FWTR58F4"
+    },
+    {
+     "store": "Best Buy",
+     "price": 49.99,
+     "url": "https://www.bestbuy.com/site/6664955.p?skuId=6664955"
+    },
+    {
+     "store": "GameStop",
+     "price": 49.99,
+     "url": "https://www.gamestop.com/products/order-up/436133.html"
+    },
+    {
+     "store": "Target",
+     "price": 49.99,
+     "url": "https://www.target.com/p/-/A-95076259"
+    }
+   ],
    "first_seen": "2026-11-29T18:48:14+00:00",
-   "nintendo": false
+   "nintendo": false,
+   "digital": null,
+   "offers_checked": "2026-11-29T19:48:59+00:00"
   },
   {
    "id": "deku-persona-4-revival",
@@ -4905,7 +4976,7 @@
    "release_date": "2027-05-20",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-11-29T13:36:22+00:00",
+   "offers_checked": "2026-11-29T19:48:59+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "SEGA of America",
    "digital": null,
@@ -4949,7 +5020,7 @@
      "url": "https://www.walmart.com/ip/20954464637"
     }
    ],
-   "offers_checked": "2026-11-29T13:36:22+00:00",
+   "offers_checked": "2026-11-29T19:48:59+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "SQUARE ENIX",
    "digital": {
@@ -4996,7 +5067,7 @@
      "url": "https://www.walmart.com/ip/20934158284"
     }
    ],
-   "offers_checked": "2026-11-29T13:36:22+00:00",
+   "offers_checked": "2026-11-29T19:48:59+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "digital": null,
    "game_key": true,
@@ -5014,11 +5085,6 @@
    "collector": true,
    "offers": [
     {
-     "store": "Amazon",
-     "price": 89.99,
-     "url": "https://www.amazon.com/dp/B0H4NH233M"
-    },
-    {
      "store": "GameStop",
      "price": 89.99,
      "url": "https://www.gamestop.com/products/muramasa-revenant-blades-limited-edition/448059.html"
@@ -5029,7 +5095,7 @@
      "url": "https://www.target.com/p/-/A-1012070913"
     }
    ],
-   "offers_checked": "2026-11-29T13:36:22+00:00",
+   "offers_checked": "2026-11-29T19:48:59+00:00",
    "first_seen": "2026-11-12T21:57:49+00:00",
    "digital": null,
    "nintendo": false
@@ -5044,9 +5110,27 @@
    "release": "March 31, 2027",
    "release_date": "2027-03-31",
    "collector": false,
-   "offers": [],
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 49.99,
+     "url": "https://www.amazon.com/dp/B0FZNLRKM1"
+    },
+    {
+     "store": "GameStop",
+     "price": 49.99,
+     "url": "https://www.gamestop.com/products/pastry-panic/436129.html"
+    },
+    {
+     "store": "Target",
+     "price": 49.99,
+     "url": "https://www.target.com/p/-/A-95076256"
+    }
+   ],
    "first_seen": "2026-11-29T18:48:14+00:00",
-   "nintendo": false
+   "nintendo": false,
+   "digital": null,
+   "offers_checked": "2026-11-29T19:48:59+00:00"
   },
   {
    "id": "deku-thief-the-dark-project-remastered-steelbook-edition",
@@ -5060,7 +5144,9 @@
    "collector": true,
    "offers": [],
    "first_seen": "2026-11-29T18:48:14+00:00",
-   "nintendo": false
+   "nintendo": false,
+   "digital": null,
+   "offers_checked": "2026-11-29T19:48:59+00:00"
   },
   {
    "id": "deku-thief-the-dark-project-remastered-trapezoid-edition",
@@ -5074,7 +5160,9 @@
    "collector": false,
    "offers": [],
    "first_seen": "2026-11-29T18:48:14+00:00",
-   "nintendo": false
+   "nintendo": false,
+   "digital": null,
+   "offers_checked": "2026-11-29T19:48:59+00:00"
   },
   {
    "id": "deku-007-first-light-deluxe-edition",
@@ -5113,7 +5201,7 @@
      "url": "https://www.target.com/p/-/A-94948513"
     }
    ],
-   "offers_checked": "2026-11-29T13:36:22+00:00",
+   "offers_checked": "2026-11-29T19:48:59+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "IO Interactive",
    "digital": {
@@ -5160,7 +5248,7 @@
      "url": "https://www.walmart.com/ip/20969569759"
     }
    ],
-   "offers_checked": "2026-11-29T13:36:22+00:00",
+   "offers_checked": "2026-11-29T19:48:59+00:00",
    "first_seen": "2026-11-12T21:57:49+00:00",
    "publisher": "Marvelous USA (XSEED)",
    "digital": null,
@@ -5176,9 +5264,32 @@
    "release": "February 25, 2027",
    "release_date": "2027-02-25",
    "collector": false,
-   "offers": [],
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 39.99,
+     "url": "https://www.amazon.com/dp/B0HLMF93HM"
+    },
+    {
+     "store": "Best Buy",
+     "price": 39.99,
+     "url": "https://www.bestbuy.com/site/6694673.p?skuId=6694673"
+    },
+    {
+     "store": "Target",
+     "price": 39.99,
+     "url": "https://www.target.com/p/-/A-1014430243"
+    },
+    {
+     "store": "Walmart",
+     "price": 39.99,
+     "url": "https://www.walmart.com/ip/21127017185"
+    }
+   ],
    "first_seen": "2026-11-29T18:48:14+00:00",
-   "nintendo": false
+   "nintendo": false,
+   "digital": null,
+   "offers_checked": "2026-11-29T19:48:59+00:00"
   },
   {
    "id": "deku-ys-viii-lacrimosa-of-dana",
@@ -5212,7 +5323,7 @@
      "url": "https://www.gamestop.com/products/ys-viii-lacrimosa-of-dana/454366.html"
     }
    ],
-   "offers_checked": "2026-11-29T13:36:22+00:00",
+   "offers_checked": "2026-11-29T19:48:59+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "NIS America",
    "digital": {
@@ -5259,7 +5370,7 @@
      "url": "https://www.target.com/p/-/A-1013551453"
     }
    ],
-   "offers_checked": "2026-11-29T13:36:22+00:00",
+   "offers_checked": "2026-11-29T19:48:59+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Nintendo",
    "digital": {
@@ -5279,9 +5390,32 @@
    "release": "February 18, 2027",
    "release_date": "2027-02-18",
    "collector": false,
-   "offers": [],
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 59.99,
+     "url": "https://www.amazon.com/dp/B0HJ6MJMYT"
+    },
+    {
+     "store": "GameStop",
+     "price": 59.99,
+     "url": "https://www.gamestop.com/products/rain-world-anthology/451971.html"
+    },
+    {
+     "store": "Target",
+     "price": 59.99,
+     "url": "https://www.target.com/p/-/A-1013618089"
+    },
+    {
+     "store": "Walmart",
+     "price": 59.99,
+     "url": "https://www.walmart.com/ip/20983303920"
+    }
+   ],
    "first_seen": "2026-11-29T18:48:14+00:00",
-   "nintendo": false
+   "nintendo": false,
+   "digital": null,
+   "offers_checked": "2026-11-29T19:48:59+00:00"
   },
   {
    "id": "deku-rain-world-anthology-collectors-edition",
@@ -5293,9 +5427,32 @@
    "release": "February 18, 2027",
    "release_date": "2027-02-18",
    "collector": true,
-   "offers": [],
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 119.99,
+     "url": "https://www.amazon.com/dp/B0HJ6K9CMK"
+    },
+    {
+     "store": "GameStop",
+     "price": 119.99,
+     "url": "https://www.gamestop.com/products/rain-world-anthology-collectors-edition/451975.html"
+    },
+    {
+     "store": "Target",
+     "price": 119.99,
+     "url": "https://www.target.com/p/-/A-1013618092"
+    },
+    {
+     "store": "Walmart",
+     "price": 119.99,
+     "url": "https://www.walmart.com/ip/20944173701"
+    }
+   ],
    "first_seen": "2026-11-29T18:48:14+00:00",
-   "nintendo": false
+   "nintendo": false,
+   "digital": null,
+   "offers_checked": "2026-11-29T19:48:59+00:00"
   },
   {
    "id": "deku-yu-gi-oh-tag-force-gx",
@@ -5334,7 +5491,7 @@
      "url": "https://www.walmart.com/ip/20958523571"
     }
    ],
-   "offers_checked": "2026-11-29T13:36:22+00:00",
+   "offers_checked": "2026-11-29T19:48:59+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "KONAMI",
    "digital": {
@@ -5381,7 +5538,7 @@
      "url": "https://www.walmart.com/ip/20299574937"
     }
    ],
-   "offers_checked": "2026-11-29T13:36:22+00:00",
+   "offers_checked": "2026-11-29T19:48:59+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Amazon Games",
    "digital": {
@@ -5428,7 +5585,7 @@
      "url": "https://www.walmart.com/ip/20354268698"
     }
    ],
-   "offers_checked": "2026-11-29T13:36:22+00:00",
+   "offers_checked": "2026-11-29T19:48:59+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Amazon Games",
    "digital": {
@@ -5475,7 +5632,7 @@
      "url": "https://www.walmart.com/ip/20926366396"
     }
    ],
-   "offers_checked": "2026-11-29T13:36:22+00:00",
+   "offers_checked": "2026-11-29T19:48:59+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "SQUARE ENIX",
    "digital": {
@@ -5495,9 +5652,41 @@
    "release": "January 28, 2027",
    "release_date": "2027-01-28",
    "collector": false,
-   "offers": [],
+   "offers": [
+    {
+     "store": "Walmart",
+     "price": 59.88,
+     "url": "https://www.walmart.com/ip/20973300457"
+    },
+    {
+     "store": "Best Buy",
+     "price": 69.99,
+     "url": "https://www.bestbuy.com/site/6691938.p?skuId=6691938"
+    },
+    {
+     "store": "GameStop",
+     "price": 69.99,
+     "url": "https://www.gamestop.com/products/metroid-ravenous/451617.html"
+    },
+    {
+     "store": "Nintendo",
+     "price": 69.99,
+     "url": "https://www.nintendo.com/us/store/products/metroid-ravenous-125700/"
+    },
+    {
+     "store": "Target",
+     "price": 69.99,
+     "url": "https://www.target.com/p/-/A-1013551450"
+    }
+   ],
    "first_seen": "2026-11-29T18:48:14+00:00",
-   "nintendo": true
+   "nintendo": true,
+   "digital": {
+    "price": 59.99,
+    "url": "https://www.amazon.com/dp/B0HJ94F7FL"
+   },
+   "publisher": "Nintendo",
+   "offers_checked": "2026-11-29T19:48:59+00:00"
   },
   {
    "id": "deku-metroid-ravenous-special-edition",
@@ -5511,7 +5700,9 @@
    "collector": true,
    "offers": [],
    "first_seen": "2026-11-29T18:48:14+00:00",
-   "nintendo": true
+   "nintendo": true,
+   "digital": null,
+   "offers_checked": "2026-11-29T19:48:59+00:00"
   },
   {
    "id": "deku-fate-extra-record-limited-edition",
@@ -5550,7 +5741,7 @@
      "url": "https://www.walmart.com/ip/20980064944"
     }
    ],
-   "offers_checked": "2026-11-29T13:36:22+00:00",
+   "offers_checked": "2026-11-29T19:48:59+00:00",
    "first_seen": "2026-11-12T21:57:49+00:00",
    "digital": null,
    "nintendo": false
@@ -5565,9 +5756,33 @@
    "release": "January 15, 2027",
    "release_date": "2027-01-15",
    "collector": false,
-   "offers": [],
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 44.99,
+     "url": "https://www.amazon.com/dp/B0HKLJX72P"
+    },
+    {
+     "store": "Best Buy",
+     "price": 44.99,
+     "url": "https://www.bestbuy.com/site/6693255.p?skuId=6693255"
+    },
+    {
+     "store": "Target",
+     "price": 44.99,
+     "url": "https://www.target.com/p/-/A-1014049427"
+    },
+    {
+     "store": "Walmart",
+     "price": 44.99,
+     "url": "https://www.walmart.com/ip/21103052265"
+    }
+   ],
    "first_seen": "2026-11-29T18:48:14+00:00",
-   "nintendo": false
+   "nintendo": false,
+   "digital": null,
+   "publisher": "Clear River Games",
+   "offers_checked": "2026-11-29T19:48:59+00:00"
   },
   {
    "id": "deku-fitness-boxing-touken-ranbu-shutsujin-exercise-honmaru",
@@ -5580,7 +5795,7 @@
    "release_date": "2027-01-15",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-11-29T13:36:22+00:00",
+   "offers_checked": "2026-11-29T19:48:59+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "digital": null,
    "game_key": true,
@@ -5640,9 +5855,38 @@
    "release": "January 7, 2027",
    "release_date": "2027-01-07",
    "collector": false,
-   "offers": [],
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 39.99,
+     "url": "https://www.amazon.com/dp/B0HMXH5YYV"
+    },
+    {
+     "store": "Best Buy",
+     "price": 39.99,
+     "url": "https://www.bestbuy.com/site/6696797.p?skuId=6696797"
+    },
+    {
+     "store": "GameStop",
+     "price": 39.99,
+     "url": "https://www.gamestop.com/products/armatus/452725.html"
+    },
+    {
+     "store": "Target",
+     "price": 39.99,
+     "url": "https://www.target.com/p/-/A-1014430270"
+    },
+    {
+     "store": "Walmart",
+     "price": 39.99,
+     "url": "https://www.walmart.com/ip/21185554513"
+    }
+   ],
    "first_seen": "2026-11-29T18:48:14+00:00",
-   "nintendo": false
+   "nintendo": false,
+   "digital": null,
+   "publisher": "Fictions",
+   "offers_checked": "2026-11-29T19:48:59+00:00"
   },
   {
    "id": "deku-stardust-nn87dj48fw",
@@ -11634,8 +11878,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20428308&pno=1377633&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=5e34cc02ec2d11f19b4246adf88f1c48&au=46d3753a847f4cf78f6fbd70fdd41bf0&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-11-29T19:45:02+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20428308&pno=1377633&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=2cd6de74ec2e11f1b720fee57f914cb1&au=546fd0b0bfdf4bc5bc1c54d0ebac21a1&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-11-29T19:50:49+00:00",
    "real_price": 1.99,
    "real_old": 9.99
   },
@@ -12817,8 +13061,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20431746&tid=20431746&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=5f7d9a9eec2d11f1b318ca82081434cf&au=fb530ebbe59049aa8763971248c71b05&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-11-29T19:45:05+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20431746&tid=20431746&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=2e15e8d4ec2e11f1b9107ec809b49334&au=720f5c95b7b048f19117fdc81ede5605&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-11-29T19:50:51+00:00",
    "real_price": 2.99,
    "real_old": 3.99
   },
@@ -13064,7 +13308,7 @@
    "id": "t49618e00bdf",
    "title": "IDweel iPhone 16 Pro Max Case with Screen Protector (Clear) $2.99",
    "price": 2.99,
-   "old_price": 57.0,
+   "old_price": 56.0,
    "store": "Amazon",
    "url": "https://slickdeals.net/f/20431356-idweel-iphone-16-pro-max-case-with-screen-protector-clear-2-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22671864.thumb",
@@ -13073,10 +13317,10 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20431356&tid=20431356&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=6103f804ec2d11f1b30df6a1ec30f13a&au=5c74543acfff4932b5dc710a7a852862&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-11-29T19:45:07+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20431356&tid=20431356&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=2f813e44ec2e11f18ce23e9db40d03be&au=8c526f96a8fd40ebb8cd990595fb587a&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-11-29T19:50:53+00:00",
    "real_price": 2.99,
-   "real_old": 57.0
+   "real_old": 56.0
   },
   {
    "id": "tea648ea2245",
@@ -13997,8 +14241,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Lowe%27s&sdtid=20430114&tid=20430114&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=625e3386ec2d11f1b59b3e9db40d03be&au=94d0e7cd8f754a2082a700b126ba1cda&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-11-29T19:45:09+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Lowe%27s&sdtid=20430114&tid=20430114&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=3118bac0ec2e11f1a6f4dae89aadb655&au=6b5fe1a0872747a4aebcea2115a386c5&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-11-29T19:50:56+00:00",
    "real_price": 2.48,
    "real_old": 8.48
   },
@@ -16944,8 +17188,8 @@
    "price": 2.99,
    "old_price": 3.99,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20431746&tid=20431746&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=5f7d9a9eec2d11f1b318ca82081434cf&au=fb530ebbe59049aa8763971248c71b05&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20431746&tid=20431746&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=5f7d9a9eec2d11f1b318ca82081434cf&au=fb530ebbe59049aa8763971248c71b05&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20431746&tid=20431746&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=2e15e8d4ec2e11f1b9107ec809b49334&au=720f5c95b7b048f19117fdc81ede5605&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20431746&tid=20431746&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=2e15e8d4ec2e11f1b9107ec809b49334&au=720f5c95b7b048f19117fdc81ede5605&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22672857.thumb",
    "posted": "2026-11-29T04:13:28+00:00",
    "kind": "tech",
@@ -16961,7 +17205,7 @@
     {
      "store": "Amazon",
      "price": 2.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20431746&tid=20431746&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=5f7d9a9eec2d11f1b318ca82081434cf&au=fb530ebbe59049aa8763971248c71b05&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20431746&tid=20431746&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=2e15e8d4ec2e11f1b9107ec809b49334&au=720f5c95b7b048f19117fdc81ede5605&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -17185,10 +17429,10 @@
    "id": "t49618e00bdf",
    "title": "IDweel iPhone 16 Pro Max Case with Screen Protector (Clear)",
    "price": 2.99,
-   "old_price": 57.0,
+   "old_price": 56.0,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20431356&tid=20431356&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=6103f804ec2d11f1b30df6a1ec30f13a&au=5c74543acfff4932b5dc710a7a852862&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20431356&tid=20431356&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=6103f804ec2d11f1b30df6a1ec30f13a&au=5c74543acfff4932b5dc710a7a852862&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20431356&tid=20431356&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=2f813e44ec2e11f18ce23e9db40d03be&au=8c526f96a8fd40ebb8cd990595fb587a&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20431356&tid=20431356&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=2f813e44ec2e11f18ce23e9db40d03be&au=8c526f96a8fd40ebb8cd990595fb587a&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22671864.thumb",
    "posted": "2026-11-29T02:30:50+00:00",
    "kind": "tech",
@@ -17204,7 +17448,7 @@
     {
      "store": "Amazon",
      "price": 2.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20431356&tid=20431356&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=6103f804ec2d11f1b30df6a1ec30f13a&au=5c74543acfff4932b5dc710a7a852862&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20431356&tid=20431356&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=2f813e44ec2e11f18ce23e9db40d03be&au=8c526f96a8fd40ebb8cd990595fb587a&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -17641,5 +17885,5 @@
    ]
   }
  ],
- "updated": "2026-11-29T19:45:56+00:00"
+ "updated": "2026-11-29T19:51:44+00:00"
 }
