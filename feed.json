@@ -182,7 +182,7 @@
    "posted": "2026-11-29T19:57:51+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-11-29T20:02:13+00:00",
+   "checked_at": "2026-11-30T02:02:57+00:00",
    "category_ok": true,
    "real_price": 30.0,
    "real_old": 129.0,
@@ -10424,8 +10424,8 @@
     {
      "store": "Amazon",
      "url": "https://www.amazon.com/dp/B0HJ6F8L6V",
-     "status": "agotado",
-     "since": "2026-11-29T20:29:39+00:00"
+     "status": "disponible",
+     "since": "2026-11-30T02:05:35+00:00"
     },
     {
      "store": "Walmart",
@@ -11113,6 +11113,24 @@
    "checked_at": "2026-11-30T01:08:59+00:00",
    "real_price": 39.99,
    "real_old": 69.99
+  },
+  {
+   "id": "t935bddfd896",
+   "title": "Kobalt Polyester Single Drill holder | KB5023 $6.49",
+   "price": 6.49,
+   "old_price": 12.98,
+   "store": "Lowe's",
+   "url": "https://slickdeals.net/f/20437905-kobalt-polyester-single-drill-holder-kb5023-6-49?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/1/1/9/9/5/2/5/2/300x300/22686633.thumb",
+   "posted": "2026-11-30T01:03:58+00:00",
+   "cat": "home",
+   "cat_label": "Hogar",
+   "prio": 20,
+   "refurb": false,
+   "checked_at": "2026-11-30T02:03:55+00:00",
+   "real_price": 6.49,
+   "real_old": 12.98,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Lowe%27s&sdtid=20437905&tid=20437905&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=4bc51cccec6211f1acc172937e21f6d6&au=f2ad954b68d449539b0c4df3aa0865e0&action_source=Deal+Details+-+Sticky+Bar+CTA"
   },
   {
    "id": "tc1830a35883",
@@ -12133,7 +12151,7 @@
    "cat_label": "Códigos de tienda",
    "prio": 16,
    "refurb": false,
-   "code": "SHOP40",
+   "code": null,
    "code_until": "2026-11-30",
    "promo": "40% Off",
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Kohl%27s&sdtid=20425674&pno=1377981&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=8c8920a6ec3411f1a98f96721b8e413a&au=6d0355c4fa6c4ad5bb8087c4ce7872b6&action_source=Deal+Details+-+Sticky+Bar+CTA",
@@ -14136,8 +14154,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20428308&pno=1377633&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=de9823f6ec6111f1b135eea54d0de50a&au=dbff6dd1e252441c9c49672a4c2cdc66&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-11-30T02:00:52+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20428308&pno=1377633&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=4d08976cec6211f1823b26a8f704cb53&au=0dfc09f663f546fda4706db1e49c6e7c&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-11-30T02:03:57+00:00",
    "real_price": 1.99,
    "real_old": 9.99
   },
@@ -15395,24 +15413,6 @@
    "checked_at": "2026-11-29T04:50:14+00:00",
    "real_price": 29.97,
    "real_old": 74.97
-  },
-  {
-   "id": "te412fdf7db8",
-   "title": "$41.99: NAPWANT Folding Camping Cot for Adults w/ Mattress and Carry Bag (Grey) at Walmart.com",
-   "price": 41.99,
-   "old_price": 79.99,
-   "store": "Walmart",
-   "url": "https://slickdeals.net/f/20431806-41-99-napwant-folding-camping-cot-for-adults-w-mattress-and-carry-bag-grey-at-walmart-com?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/22673025.thumb",
-   "posted": "2026-11-29T04:27:34+00:00",
-   "cat": "home",
-   "cat_label": "Hogar",
-   "prio": 20,
-   "refurb": false,
-   "store_url": "https://www.walmart.com/ip/18817406617",
-   "checked_at": "2026-11-29T18:25:11+00:00",
-   "real_price": 41.99,
-   "real_old": 79.99
   }
  ],
  "tech": [
@@ -16218,7 +16218,7 @@
    "cat_label": "Códigos de tienda",
    "refurb": false,
    "glitch": false,
-   "code": "SHOP40",
+   "code": null,
    "code_until": "2026-11-30",
    "promo": "40% Off",
    "offers": []
@@ -18609,5 +18609,5 @@
    ]
   }
  ],
- "updated": "2026-11-30T02:01:49+00:00"
+ "updated": "2026-11-30T02:06:31+00:00"
 }
