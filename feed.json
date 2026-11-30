@@ -3210,7 +3210,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Nintendo&sdtid=20429928&tid=20429928&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=038533e8eb7211f1b3485297eb4c7cf3&au=99a12280271243adb16082bc4220467b&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-11-30T09:41:07+00:00",
+   "checked_at": "2026-11-30T15:42:40+00:00",
    "real_price": 57.0,
    "real_old": null,
    "category_ok": true
@@ -10687,8 +10687,8 @@
     {
      "store": "Amazon",
      "url": "https://www.amazon.com/dp/B0HJ6F8L6V",
-     "status": "disponible",
-     "since": "2026-11-30T15:32:02+00:00"
+     "status": "agotado",
+     "since": "2026-11-30T15:41:32+00:00"
     },
     {
      "store": "Walmart",
@@ -11271,6 +11271,24 @@
  ],
  "raw_tech": [
   {
+   "id": "td42118ce039",
+   "title": "128GB Apple iPad Air M4 Chip 11\" Wi-Fi Tablet (2026, Various) $599 + Free S&H",
+   "price": 599.0,
+   "old_price": 749.0,
+   "store": "Best Buy",
+   "url": "https://slickdeals.net/f/20440290-128gb-apple-ipad-air-m4-chip-11-wi-fi-tablet-2026-various-599-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/8/3/9/4/5/8/300x300/22692204.thumb",
+   "posted": "2026-11-30T15:40:21+00:00",
+   "cat": "tablet",
+   "cat_label": "Tablets y teléfonos",
+   "prio": 5,
+   "refurb": false,
+   "checked_at": "2026-11-30T15:43:36+00:00",
+   "real_price": 599.0,
+   "real_old": 749.0,
+   "store_url": "https://www.amazon.com/dp/B0GQVBJT4J"
+  },
+  {
    "id": "t599350eb0e3",
    "title": "77\" LG OLED evo C6 4K 120Hz Smart TV (2026) $1640 + Free S&H",
    "price": 1639.7,
@@ -11301,10 +11319,10 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20444349&tid=20444349&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=253ab0f4ecd411f1ab4be238ea344ec4&au=9957574c06934499b327f83209b7e6c4&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-11-30T15:38:53+00:00",
    "real_price": 899.0,
-   "real_old": 1049.0,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20444349&tid=20444349&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=253ab0f4ecd411f1ab4be238ea344ec4&au=9957574c06934499b327f83209b7e6c4&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_old": 1049.0
   },
   {
    "id": "t8a877fb6b7f",
@@ -11367,6 +11385,27 @@
    "real_old": 2099.95
   },
   {
+   "id": "t55dfb66450c",
+   "title": "VIZIO 75\" Class 4K UHD (2160p) QLED Smart TV (VQD75M-0804) $281.52",
+   "price": 281.52,
+   "old_price": 548.0,
+   "store": "eBay",
+   "url": "https://slickdeals.net/f/20444055-vizio-75-class-4k-uhd-2160p-qled-smart-tv-vqd75m-0804-281-52?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/1/6/0/1/6/4/7/5/300x300/22701966.thumb",
+   "posted": "2026-11-30T14:51:18+00:00",
+   "cat": "tv",
+   "cat_label": "Televisores",
+   "prio": 3,
+   "refurb": false,
+   "code": "VIPNOVTAKE8",
+   "code_until": null,
+   "promo": null,
+   "checked_at": "2026-11-30T15:43:38+00:00",
+   "real_price": 281.52,
+   "real_old": 548.0,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+eBay&sdtid=20444055&tid=20444055&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=cf30bc70ecd411f1b25e8a2be4dd45da&au=125c9d9a9e0d4ae79be81a5afc0c0a54&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "tce5a1238f19",
    "title": "De'Longhi Magnifica Duo Fully Automatic Espresso Machine w/ Milk Frother (ECAM33080SXB, Silver) $594.96 + Free Shipping",
    "price": 594.96,
@@ -11397,10 +11436,10 @@
    "cat_label": "Audio",
    "prio": 6,
    "refurb": false,
+   "store_url": "https://www.walmart.com/ip/6764572960",
    "checked_at": "2026-11-30T15:38:55+00:00",
    "real_price": 49.99,
-   "real_old": 149.0,
-   "store_url": "https://www.walmart.com/ip/6764572960"
+   "real_old": 149.0
   },
   {
    "id": "t9e2e4b2b3d5",
@@ -11550,7 +11589,7 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
-   "code": "BFDEAL8",
+   "code": "KINGROON",
    "code_until": null,
    "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AliExpress&sdtid=20261310&pno=1378593&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=0d785afcecc511f1861efec07a3d6280&au=b11fdbdf8dfb4d5b9a89eb818813b3ae&action_source=Deal+Details+-+Sticky+Bar+CTA",
@@ -11865,10 +11904,10 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20442528&tid=20442528&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=2806ee1aecd411f19ac9aaf41f72fb7d&au=eb5dda18c0c94979878b493bd92abed5&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-11-30T15:38:57+00:00",
    "real_price": 49.0,
-   "real_old": 69.97,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20442528&tid=20442528&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=2806ee1aecd411f19ac9aaf41f72fb7d&au=eb5dda18c0c94979878b493bd92abed5&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_old": 69.97
   },
   {
    "id": "tf80efb1e5b8",
@@ -12124,8 +12163,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20442108&tid=20442108&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=293fab96ecd411f1819e369ea6fcc012&au=8c299db5a79b4148a14231745cec5c0e&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-11-30T15:38:59+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20442108&tid=20442108&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=d0756ad6ecd411f1ab3fea32c73f990b&au=647d0567ec24413bb86d341a47c1cc86&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-11-30T15:43:40+00:00",
    "real_price": 3.5,
    "real_old": 14.95
   },
@@ -12217,10 +12256,10 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20441988&tid=20441988&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=2a6fbcb8ecd411f19756be8981091115&au=d3f3651e340747fba6083e3d310d247c&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-11-30T15:39:03+00:00",
    "real_price": 179.0,
-   "real_old": 358.0,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20441988&tid=20441988&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=2a6fbcb8ecd411f19756be8981091115&au=d3f3651e340747fba6083e3d310d247c&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_old": 358.0
   },
   {
    "id": "t41e23220bdb",
@@ -12425,10 +12464,10 @@
    "cat_label": "Componentes",
    "prio": 2,
    "refurb": false,
+   "store_url": "https://www.walmart.com/ip/20409253628",
    "checked_at": "2026-11-30T15:39:05+00:00",
    "real_price": 119.0,
-   "real_old": 199.0,
-   "store_url": "https://www.walmart.com/ip/20409253628"
+   "real_old": 199.0
   },
   {
    "id": "t67fdde0be26",
@@ -12711,8 +12750,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20440887&tid=20440887&prop=diavail-true%7Cdincp-0%7Cdinpd-15%7Cdipgavail-true&pv=2daf34daecd411f1a103020a9714340f&au=811dd27a21ba4836b126267f8ff3c96f&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-11-30T15:39:07+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20440887&tid=20440887&prop=diavail-true%7Cdincp-0%7Cdinpd-15%7Cdipgavail-true&pv=d1b55b90ecd411f1b45a062117654c7d&au=bb06370141ea42fb9455b643f651ab49&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-11-30T15:43:42+00:00",
    "real_price": 3.32,
    "real_old": 8.29
   },
@@ -12873,10 +12912,10 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20440698&tid=20440698&prop=diavail-true%7Cdincp-0%7Cdinpd-7%7Cdipgavail-true&pv=2eecf6acecd411f19e74c2984a508a6f&au=b2788dacedab46c1a0f083c2bdcb03aa&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-11-30T15:39:09+00:00",
    "real_price": 179.0,
-   "real_old": 428.0,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20440698&tid=20440698&prop=diavail-true%7Cdincp-0%7Cdinpd-7%7Cdipgavail-true&pv=2eecf6acecd411f19e74c2984a508a6f&au=b2788dacedab46c1a0f083c2bdcb03aa&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_old": 428.0
   },
   {
    "id": "t40f8397966a",
@@ -13577,8 +13616,8 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20439552&tid=20439552&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=30153332ecd411f19e74c2984a508a6f&au=77c611e2aa9a43eb96c9fb4d4f89b099&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-11-30T15:39:11+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20439552&tid=20439552&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=d32842b2ecd411f192c32a82ee0af1a0&au=6ca64da01ea44069be5e26d691c9bcb5&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-11-30T15:43:45+00:00",
    "real_price": 4.44,
    "real_old": 5.24
   },
@@ -15673,48 +15712,36 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walgreens&sdtid=20436396&tid=20436396&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a1427b6eec5211f1a90172fafec99d91&au=ae1afa966a6b498cbbd48cb0a9bebd35&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-11-30T00:11:46+00:00",
    "real_price": 58.0
-  },
-  {
-   "id": "t2e06922856a",
-   "title": "BISSELL CrossWave Reach Plus Cordless Lay-Flat Wet/Dry Vacuum & Mop w/ Hot Air Drying Dock (4506F)  $199.99 + Free Shipping",
-   "price": 199.99,
-   "old_price": 329.99,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20436357-bissell-crosswave-reach-plus-cordless-lay-flat-wet-dry-vacuum-mop-w-hot-air-drying-dock-4506f-199-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/1/5/5/7/3/6/2/300x300/22682295.thumb",
-   "posted": "2026-11-29T20:36:39+00:00",
-   "cat": "home",
-   "cat_label": "Hogar",
-   "prio": 20,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20436357&tid=20436357&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=10534ea2ec7611f19668b6ec2d35418c&au=9777eddcd77246e3a5c967feede43565&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-11-30T04:25:25+00:00",
-   "real_price": 199.99,
-   "real_old": 329.99
-  },
-  {
-   "id": "tae61836d386",
-   "title": "CyberPowerPC Cyber Weekend Special II Gaming PC: Ryzen 7 9700X, RX 9070 GRE 12GB, 16GB RAM, 1TB SSD $1595 + Free Shipping",
-   "price": 1595.0,
-   "old_price": 2086.0,
-   "store": "CyberPowerPC",
-   "url": "https://slickdeals.net/f/20436348-cyberpowerpc-cyber-weekend-special-ii-gaming-pc-ryzen-7-9700x-rx-9070-gre-12gb-16gb-ram-1tb-ssd-1595-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/2/1/6/8/2/2/0/300x300/22682268.thumb",
-   "posted": "2026-11-29T20:36:05+00:00",
-   "cat": "pc",
-   "cat_label": "Computadoras",
-   "prio": 1,
-   "refurb": false,
-   "code": "CYBERMONDAY",
-   "code_until": null,
-   "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+CyberPowerPC&sdtid=20436348&tid=20436348&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=ea4309f4ec7b11f19cf66a16d4001649&au=d9b954ad606b4341936adbae3a8b3299&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-11-30T05:07:18+00:00",
-   "real_price": 1595.0,
-   "real_old": 2086.0
   }
  ],
  "tech": [
+  {
+   "id": "td42118ce039",
+   "title": "128GB Apple iPad Air M4 Chip 11\" Wi-Fi Tablet (2026, Various) + Free S&H",
+   "price": 599.0,
+   "old_price": 749.0,
+   "store": "Best Buy",
+   "store_url": "https://www.amazon.com/dp/B0GQVBJT4J",
+   "url": "https://www.amazon.com/dp/B0GQVBJT4J",
+   "image": "https://static.slickdealscdn.com/attachment/8/3/9/4/5/8/300x300/22692204.thumb",
+   "posted": "2026-11-30T15:40:21+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "tablet",
+   "cat_label": "Tablets y teléfonos",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Best Buy",
+     "price": 599.0,
+     "url": "https://www.amazon.com/dp/B0GQVBJT4J"
+    }
+   ]
+  },
   {
    "id": "t599350eb0e3",
    "title": "77\" LG OLED evo C6 4K 120Hz Smart TV (2026) + Free S&H",
@@ -15739,6 +15766,33 @@
      "store": "Amazon",
      "price": 1639.7,
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20442648&pno=1378833&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=251a1f76ecd211f199d1e696def15cd1&au=14337df9f90e4988b5d94cec5caeecd8&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
+  {
+   "id": "t0651bc44f8d",
+   "title": "2026 Apple 13\" iPad Air Tablet (M4, Wi-Fi, 256GB)",
+   "price": 899.0,
+   "old_price": 1049.0,
+   "store": "Amazon",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20444349&tid=20444349&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=253ab0f4ecd411f1ab4be238ea344ec4&au=9957574c06934499b327f83209b7e6c4&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20444349&tid=20444349&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=253ab0f4ecd411f1ab4be238ea344ec4&au=9957574c06934499b327f83209b7e6c4&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/1/5/5/7/3/6/2/300x300/22702608.thumb",
+   "posted": "2026-11-30T15:16:50+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "tablet",
+   "cat_label": "Tablets y teléfonos",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 899.0,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20444349&tid=20444349&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=253ab0f4ecd411f1ab4be238ea344ec4&au=9957574c06934499b327f83209b7e6c4&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -16196,40 +16250,13 @@
    ]
   },
   {
-   "id": "tc32c2ac7d7c",
-   "title": "2026 Apple 13\" iPad Air Tablet (M4, Wi-Fi, 256GB",
-   "price": 1049.0,
-   "old_price": 1199.0,
-   "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20442141&tid=20442141&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=e02071deecb511f1b8b86285957236b5&au=847d1fe37d0d42269ab4149d212a0a1e&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20442141&tid=20442141&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=e02071deecb511f1b8b86285957236b5&au=847d1fe37d0d42269ab4149d212a0a1e&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/1/5/5/7/3/6/2/300x300/22696950.thumb",
-   "posted": "2026-11-30T11:11:51+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "tablet",
-   "cat_label": "Tablets y teléfonos",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 1049.0,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20442141&tid=20442141&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=e02071deecb511f1b8b86285957236b5&au=847d1fe37d0d42269ab4149d212a0a1e&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
-  },
-  {
    "id": "tebd4c57b129",
    "title": "Samsung Galaxy S25+ Rugged Phone Case (Black)",
    "price": 3.5,
    "old_price": 14.95,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20442108&tid=20442108&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=293fab96ecd411f1819e369ea6fcc012&au=8c299db5a79b4148a14231745cec5c0e&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20442108&tid=20442108&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=293fab96ecd411f1819e369ea6fcc012&au=8c299db5a79b4148a14231745cec5c0e&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20442108&tid=20442108&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=d0756ad6ecd411f1ab3fea32c73f990b&au=647d0567ec24413bb86d341a47c1cc86&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20442108&tid=20442108&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=d0756ad6ecd411f1ab3fea32c73f990b&au=647d0567ec24413bb86d341a47c1cc86&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/2/5/5/9/8/9/2/7/300x300/22696848.thumb",
    "posted": "2026-11-30T11:06:11+00:00",
    "kind": "tech",
@@ -16245,7 +16272,7 @@
     {
      "store": "Amazon",
      "price": 3.5,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20442108&tid=20442108&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=293fab96ecd411f1819e369ea6fcc012&au=8c299db5a79b4148a14231745cec5c0e&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20442108&tid=20442108&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=d0756ad6ecd411f1ab3fea32c73f990b&au=647d0567ec24413bb86d341a47c1cc86&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -16600,8 +16627,8 @@
    "price": 3.32,
    "old_price": 8.29,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20440887&tid=20440887&prop=diavail-true%7Cdincp-0%7Cdinpd-15%7Cdipgavail-true&pv=2daf34daecd411f1a103020a9714340f&au=811dd27a21ba4836b126267f8ff3c96f&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20440887&tid=20440887&prop=diavail-true%7Cdincp-0%7Cdinpd-15%7Cdipgavail-true&pv=2daf34daecd411f1a103020a9714340f&au=811dd27a21ba4836b126267f8ff3c96f&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20440887&tid=20440887&prop=diavail-true%7Cdincp-0%7Cdinpd-15%7Cdipgavail-true&pv=d1b55b90ecd411f1b45a062117654c7d&au=bb06370141ea42fb9455b643f651ab49&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20440887&tid=20440887&prop=diavail-true%7Cdincp-0%7Cdinpd-15%7Cdipgavail-true&pv=d1b55b90ecd411f1b45a062117654c7d&au=bb06370141ea42fb9455b643f651ab49&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/22693857.thumb",
    "posted": "2026-11-30T08:33:24+00:00",
    "kind": "tech",
@@ -16617,7 +16644,7 @@
     {
      "store": "Amazon",
      "price": 3.32,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20440887&tid=20440887&prop=diavail-true%7Cdincp-0%7Cdinpd-15%7Cdipgavail-true&pv=2daf34daecd411f1a103020a9714340f&au=811dd27a21ba4836b126267f8ff3c96f&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20440887&tid=20440887&prop=diavail-true%7Cdincp-0%7Cdinpd-15%7Cdipgavail-true&pv=d1b55b90ecd411f1b45a062117654c7d&au=bb06370141ea42fb9455b643f651ab49&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -17410,8 +17437,8 @@
    "price": 4.44,
    "old_price": 5.24,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20439552&tid=20439552&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=30153332ecd411f19e74c2984a508a6f&au=77c611e2aa9a43eb96c9fb4d4f89b099&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20439552&tid=20439552&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=30153332ecd411f19e74c2984a508a6f&au=77c611e2aa9a43eb96c9fb4d4f89b099&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20439552&tid=20439552&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=d32842b2ecd411f192c32a82ee0af1a0&au=6ca64da01ea44069be5e26d691c9bcb5&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20439552&tid=20439552&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=d32842b2ecd411f192c32a82ee0af1a0&au=6ca64da01ea44069be5e26d691c9bcb5&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/22690170.thumb",
    "posted": "2026-11-30T05:51:29+00:00",
    "kind": "tech",
@@ -17427,7 +17454,7 @@
     {
      "store": "Amazon",
      "price": 4.44,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20439552&tid=20439552&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=30153332ecd411f19e74c2984a508a6f&au=77c611e2aa9a43eb96c9fb4d4f89b099&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20439552&tid=20439552&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=d32842b2ecd411f192c32a82ee0af1a0&au=6ca64da01ea44069be5e26d691c9bcb5&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18903,28 +18930,7 @@
    "code_until": null,
    "promo": "Extra 20% Off",
    "offers": []
-  },
-  {
-   "id": "t79b152aafc7",
-   "title": "Walgreens Cyber Week - Extra 20% Off Sitewide (No Minimum)",
-   "price": null,
-   "old_price": null,
-   "store": "Walgreens",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walgreens&sdtid=20436396&tid=20436396&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a1427b6eec5211f1a90172fafec99d91&au=ae1afa966a6b498cbbd48cb0a9bebd35&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walgreens&sdtid=20436396&tid=20436396&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a1427b6eec5211f1a90172fafec99d91&au=ae1afa966a6b498cbbd48cb0a9bebd35&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/2/3/8/5/4/6/4/0/300x300/22682406.thumb",
-   "posted": "2026-11-29T20:43:20+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "cupones",
-   "cat_label": "Códigos de tienda",
-   "refurb": false,
-   "glitch": false,
-   "code": "CYBER20",
-   "code_until": null,
-   "promo": "Extra 20% Off",
-   "offers": []
   }
  ],
- "updated": "2026-11-30T15:39:49+00:00"
+ "updated": "2026-11-30T15:44:31+00:00"
 }
