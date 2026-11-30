@@ -943,7 +943,7 @@
    "store_url": "https://slickdeals.net/click?trd=See+Deal&sdtid=20432778&tid=20432778&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=675301a2ebc711f1980272d407eeb4bb&au=0a92cc5dde6e468ebe7380d3f77678bd&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-11-29T19:39:29+00:00",
+   "checked_at": "2026-11-30T01:44:33+00:00",
    "real_price": 54.99,
    "real_old": 69.99,
    "category_ok": true
@@ -1788,7 +1788,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20426559&pno=1377147&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=23cb6236eb3011f1b9f4ea9df42702a2&au=8b0fe63d016544d6bea046b9b9c7b3f4&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-11-29T19:44:07+00:00",
+   "checked_at": "2026-11-30T01:44:36+00:00",
    "real_price": 49.99,
    "real_old": 58.99,
    "category_ok": false
@@ -10465,7 +10465,22 @@
    "note": null,
    "release_date": null,
    "added": "2026-11-13",
-   "stores": []
+   "stores": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/dp/B0HJ6RL9QV",
+     "price": null,
+     "status": "agotado",
+     "since": "2026-11-27T00:57:53+00:00"
+    },
+    {
+     "store": "Best Buy",
+     "url": "https://www.bestbuy.com/site/6691846.p?skuId=6691846",
+     "price": null,
+     "status": "agotado",
+     "since": "2026-11-13T08:20:15+00:00"
+    }
+   ]
   },
   {
    "id": "amiibo-young-zelda",
@@ -10475,7 +10490,29 @@
    "note": null,
    "release_date": null,
    "added": "2026-11-13",
-   "stores": []
+   "stores": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/dp/B0HJ6TYPWF",
+     "price": null,
+     "status": "agotado",
+     "since": "2026-11-27T01:02:31+00:00"
+    },
+    {
+     "store": "Best Buy",
+     "url": "https://www.bestbuy.com/site/6691850.p?skuId=6691850",
+     "price": null,
+     "status": "agotado",
+     "since": "2026-11-29T03:31:08+00:00"
+    },
+    {
+     "store": "Target",
+     "url": "https://www.target.com/p/-/A-1013536073",
+     "price": null,
+     "status": "agotado",
+     "since": "2026-11-13T08:20:15+00:00"
+    }
+   ]
   },
   {
    "id": "re2-ns2",
@@ -10943,6 +10980,26 @@
   }
  ],
  "raw_tech": [
+  {
+   "id": "t68555d1fbfd",
+   "title": "Columbia Sportswear: 25% Savings on Almost Everything, Up to 50% Off Select Styles + Free S&H",
+   "price": null,
+   "old_price": null,
+   "store": "Columbia Sportswear",
+   "url": "https://slickdeals.net/f/20414895-up-to-50-off-columbia-black-friday-sale?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/1/8/6/3/2/3/2/300x300/22687206.thumb",
+   "posted": "2026-11-30T01:42:12+00:00",
+   "cat": "cupones",
+   "cat_label": "Códigos de tienda",
+   "prio": 16,
+   "refurb": false,
+   "code": null,
+   "code_until": null,
+   "promo": "Up to 50% Off",
+   "checked_at": "2026-11-30T01:45:32+00:00",
+   "real_price": 59.0,
+   "real_old": null
+  },
   {
    "id": "tde90c4625d6",
    "title": "Select Stores: 82V Greenworks Commercial String Trimmer w/ 4Ah Battery & Charger $89.10 + Free Pickup",
@@ -13984,8 +14041,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20428308&pno=1377633&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=120660caec5f11f19e6b26e47d1ec6a6&au=89c37138b23049419065f374760ade6a&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-11-30T01:40:49+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20428308&pno=1377633&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=bbd6a1faec5f11f19305724c899b46a2&au=74bdd0e3318745c3b01949dc47658b74&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-11-30T01:45:34+00:00",
    "real_price": 1.99,
    "real_old": 9.99
   },
@@ -15293,8 +15350,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20431746&tid=20431746&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=1389ee6cec5f11f1a4f456f734131257&au=1acf36df289f42b48ff29ab20200e0ad&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-11-30T01:40:52+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20431746&tid=20431746&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=bd1092f6ec5f11f18cc5ae4d9a6da3b2&au=b779417da883487f9dd618261d4c79d8&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-11-30T01:45:36+00:00",
    "real_price": 2.99,
    "real_old": 3.99
   },
@@ -15335,24 +15392,6 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Target&sdtid=20431629&tid=20431629&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=08044aaaebb111f1908af632bfbb3eeb&au=c47838a2d5c644ddb819bb466a009c54&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-11-29T04:55:00+00:00",
    "real_price": 60.0
-  },
-  {
-   "id": "t0a16b170ab0",
-   "title": "$99 HOME DEPOT DeWALT Atomic 20V Compact 1/2\" Drill/Driver Kit w/ 2.0Ah Battery & Charger",
-   "price": 134.0,
-   "old_price": 135.0,
-   "store": "Home Depot",
-   "url": "https://slickdeals.net/f/20431623-99-home-depot-dewalt-atomic-20v-compact-1-2-drill-driver-kit-w-2-0ah-battery-charger?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/4/6/0/2/4/2/2/300x300/22675317.thumb",
-   "posted": "2026-11-29T03:40:18+00:00",
-   "cat": "home",
-   "cat_label": "Hogar",
-   "prio": 20,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20431623&tid=20431623&prop=diavail-true%7Cdincp-1%7Cdinpd-9%7Cdipgavail-true&pv=150ac882ebca11f1a38a36d8620a3606&au=3b37f189e8824cf988cbd269f76146cf&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-11-29T07:54:19+00:00",
-   "real_price": 134.0,
-   "real_old": 135.0
   }
  ],
  "tech": [
@@ -18549,5 +18588,5 @@
    ]
   }
  ],
- "updated": "2026-11-30T01:41:47+00:00"
+ "updated": "2026-11-30T01:46:28+00:00"
 }
