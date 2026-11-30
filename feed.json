@@ -433,13 +433,13 @@
    "refurb": true,
    "code": "SUPER20",
    "code_until": null,
-   "checked_at": "2026-11-30T07:40:35+00:00",
-   "category_ok": true,
-   "real_price": 189.0,
-   "real_old": 229.0,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20439762&tid=20439762&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=53fd836eec9111f1b2e0be58dd23dca6&au=35cdb9cfa30943e68edebdccf8687897&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-11-30T07:40:35+00:00",
+   "real_price": 189.0,
+   "real_old": 229.0,
+   "category_ok": true
   },
   {
    "id": "9911494e2bbb",
@@ -1871,7 +1871,7 @@
    "store_url": "https://slickdeals.net/click?trd=See+Deal&sdtid=20432778&tid=20432778&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=675301a2ebc711f1980272d407eeb4bb&au=0a92cc5dde6e468ebe7380d3f77678bd&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-11-30T01:44:33+00:00",
+   "checked_at": "2026-11-30T07:45:14+00:00",
    "real_price": 54.99,
    "real_old": 69.99,
    "category_ok": true
@@ -2716,7 +2716,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20426559&pno=1377147&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=23cb6236eb3011f1b9f4ea9df42702a2&au=8b0fe63d016544d6bea046b9b9c7b3f4&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-11-30T01:44:36+00:00",
+   "checked_at": "2026-11-30T07:45:16+00:00",
    "real_price": 49.99,
    "real_old": 58.99,
    "category_ok": false
@@ -11234,6 +11234,24 @@
  ],
  "raw_tech": [
   {
+   "id": "t90c9785bc37",
+   "title": "JBL Charge 6 Portable Bluetooth Speaker (Black) $120 + Free S&H",
+   "price": 119.95,
+   "old_price": 149.95,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20434935-jbl-charge-6-portable-waterproof-dropproof-bluetooth-speaker-black-119-95?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/3/4/7/5/6/2/4/6/300x300/22679448.thumb",
+   "posted": "2026-11-30T07:45:03+00:00",
+   "cat": "audio",
+   "cat_label": "Audio",
+   "prio": 6,
+   "refurb": false,
+   "checked_at": "2026-11-30T07:46:09+00:00",
+   "real_price": 119.95,
+   "real_old": 149.95,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20434935&pno=1378689&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=1b4f4ad8ec9211f1932c72937e21f6d6&au=74456a50396141f49f1908659078cd12&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "t16be512f8fd",
    "title": "77\" Samsung S90H OLED 4K 165Hz Smart TV $1800 + Free S&H",
    "price": 1799.99,
@@ -11480,8 +11498,8 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20439552&tid=20439552&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=74eac15eec9111f18f0b2a0a30ea4ef8&au=e4c5e7e10e3c4d40b3611932bf70a400&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-11-30T07:41:30+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20439552&tid=20439552&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=1c774758ec9211f1bd29824fcbda8412&au=99b2c5b4ae6648e5968380a58facacd1&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-11-30T07:46:11+00:00",
    "real_price": 4.44,
    "real_old": 5.24
   },
@@ -11654,10 +11672,10 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": true,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20439267&tid=20439267&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=76141062ec9111f1ae6fb61f0f1ad947&au=20c8cbbaf5b543189d9b3e8fce73eee5&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-11-30T07:41:32+00:00",
    "real_price": 39.99,
-   "real_old": 99.0,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20439267&tid=20439267&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=76141062ec9111f1ae6fb61f0f1ad947&au=20c8cbbaf5b543189d9b3e8fce73eee5&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_old": 99.0
   },
   {
    "id": "ta57fdb980f4",
@@ -11951,7 +11969,7 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
-   "code": "USBF7",
+   "code": "7USDEAL",
    "code_until": null,
    "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AliExpress&sdtid=20434158&pno=1378317&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=03d4f086ec6711f189964aed62808298&au=5ad64470751745678fea2043f8262b71&action_source=Deal+Details+-+Sticky+Bar+CTA",
@@ -13433,7 +13451,7 @@
    "cat_label": "Códigos de tienda",
    "prio": 16,
    "refurb": false,
-   "code": null,
+   "code": "SHOP40",
    "code_until": "2026-11-30",
    "promo": "40% Off",
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Kohl%27s&sdtid=20425674&pno=1377981&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=8c8920a6ec3411f1a98f96721b8e413a&au=6d0355c4fa6c4ad5bb8087c4ce7872b6&action_source=Deal+Details+-+Sticky+Bar+CTA",
@@ -15639,26 +15657,36 @@
    "checked_at": "2026-11-29T14:54:17+00:00",
    "real_price": 1799.0,
    "real_old": 2799.0
-  },
-  {
-   "id": "t11d3c34824b",
-   "title": "KitchenAid 5.5qt Bowl-Lift Stand Mixer KSM55 (Various colors) $255 @Target",
-   "price": 255.0,
-   "old_price": null,
-   "store": "Target",
-   "url": "https://slickdeals.net/f/20433099-kitchenaid-5-5qt-bowl-lift-stand-mixer-ksm55-various-colors-255-target?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/1/5/0/7/0/1/0/300x300/22675896.thumb",
-   "posted": "2026-11-29T09:11:48+00:00",
-   "cat": "home",
-   "cat_label": "Hogar",
-   "prio": 20,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Target&sdtid=20433099&tid=20433099&prop=diavail-true%7Cdincp-1%7Cdinpd-16%7Cdipgavail-true&pv=f4060258ec0711f181820a7e8cf54069&au=5f44c66edd6242148eb6b52a3b99bf6e&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-11-29T15:17:13+00:00",
-   "real_price": 255.0
   }
  ],
  "tech": [
+  {
+   "id": "t90c9785bc37",
+   "title": "JBL Charge 6 Portable Bluetooth Speaker (Black) + Free S&H",
+   "price": 119.95,
+   "old_price": 149.95,
+   "store": "Amazon",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20434935&pno=1378689&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=1b4f4ad8ec9211f1932c72937e21f6d6&au=74456a50396141f49f1908659078cd12&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20434935&pno=1378689&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=1b4f4ad8ec9211f1932c72937e21f6d6&au=74456a50396141f49f1908659078cd12&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/3/4/7/5/6/2/4/6/300x300/22679448.thumb",
+   "posted": "2026-11-30T07:45:03+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "audio",
+   "cat_label": "Audio",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 119.95,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20434935&pno=1378689&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=1b4f4ad8ec9211f1932c72937e21f6d6&au=74456a50396141f49f1908659078cd12&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
   {
    "id": "t16be512f8fd",
    "title": "77\" Samsung S90H OLED 4K 165Hz Smart TV + Free S&H",
@@ -15854,8 +15882,8 @@
    "price": 4.44,
    "old_price": 5.24,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20439552&tid=20439552&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=74eac15eec9111f18f0b2a0a30ea4ef8&au=e4c5e7e10e3c4d40b3611932bf70a400&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20439552&tid=20439552&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=74eac15eec9111f18f0b2a0a30ea4ef8&au=e4c5e7e10e3c4d40b3611932bf70a400&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20439552&tid=20439552&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=1c774758ec9211f1bd29824fcbda8412&au=99b2c5b4ae6648e5968380a58facacd1&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20439552&tid=20439552&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=1c774758ec9211f1bd29824fcbda8412&au=99b2c5b4ae6648e5968380a58facacd1&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/22690170.thumb",
    "posted": "2026-11-30T05:51:29+00:00",
    "kind": "tech",
@@ -15871,7 +15899,7 @@
     {
      "store": "Amazon",
      "price": 4.44,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20439552&tid=20439552&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=74eac15eec9111f18f0b2a0a30ea4ef8&au=e4c5e7e10e3c4d40b3611932bf70a400&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20439552&tid=20439552&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=1c774758ec9211f1bd29824fcbda8412&au=99b2c5b4ae6648e5968380a58facacd1&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -17244,7 +17272,7 @@
    "cat_label": "Códigos de tienda",
    "refurb": false,
    "glitch": false,
-   "code": null,
+   "code": "SHOP40",
    "code_until": "2026-11-30",
    "promo": "40% Off",
    "offers": []
@@ -18823,34 +18851,7 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Micro+Center&sdtid=20433375&tid=20433375&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=ecf50516ec0e11f1a605d616710b5768&au=b6e4914a799a4c0b819f53f6edf4c09f&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
-  },
-  {
-   "id": "ted1979ef71a",
-   "title": "Apple MacBook Pro (Early 2026): 14.2\" Nano-Texture Retina, M5 Pro, 24GB RAM, 1TB SSD",
-   "price": 2199.99,
-   "old_price": 2649.99,
-   "store": "Micro Center",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Micro+Center&sdtid=20433357&tid=20433357&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=df6261a6ebf411f1bcd9f644fefa7b43&au=af2feb4e9d1f451f8e33220e2b2aa409&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Micro+Center&sdtid=20433357&tid=20433357&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=df6261a6ebf411f1bcd9f644fefa7b43&au=af2feb4e9d1f451f8e33220e2b2aa409&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/22676469.thumb",
-   "posted": "2026-11-29T11:16:08+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "pc",
-   "cat_label": "Computadoras",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Micro Center",
-     "price": 2199.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Micro+Center&sdtid=20433357&tid=20433357&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=df6261a6ebf411f1bcd9f644fefa7b43&au=af2feb4e9d1f451f8e33220e2b2aa409&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
   }
  ],
- "updated": "2026-11-30T07:44:06+00:00"
+ "updated": "2026-11-30T07:47:00+00:00"
 }
