@@ -14,13 +14,13 @@
    "posted": "2026-12-03T16:20:39+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-12-03T16:25:01+00:00",
-   "category_ok": false,
-   "real_price": 519.99,
-   "real_old": 649.99,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20468268&tid=20468268&prop=diavail-true%7Cdincp-1%7Cdinpd-1%7Cdipgavail-true&pv=16a31ef0ef3611f1ad0f8298668c0b69&au=e977131026d94c6895e530635719cb7f&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-12-03T16:25:01+00:00",
+   "real_price": 519.99,
+   "real_old": 649.99,
+   "category_ok": false
   },
   {
    "id": "9012d400c029",
@@ -35,13 +35,13 @@
    "posted": "2026-12-03T16:20:39+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-12-03T16:25:03+00:00",
-   "category_ok": false,
-   "real_price": 519.99,
-   "real_old": 649.99,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20468268&tid=20468268&prop=diavail-true%7Cdincp-1%7Cdinpd-1%7Cdipgavail-true&pv=17e5caa6ef3611f1a11cca98ddd0fb31&au=47deb1445c5847f2ad16ac9e2793007c&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-12-03T16:25:03+00:00",
+   "real_price": 519.99,
+   "real_old": 649.99,
+   "category_ok": false
   },
   {
    "id": "3ce0a9dcd19f",
@@ -11038,6 +11038,24 @@
  ],
  "raw_tech": [
   {
+   "id": "tad093504169",
+   "title": "DeWALT 20V MAX 1/4\" Impact Driver w/ 2.0 Ah Battery & Charger $99 + Free S/H",
+   "price": 99.0,
+   "old_price": 179.0,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20459535-dewalt-20v-max-1-4-impact-driver-w-2-0-ah-battery-charger-dcf787d1-99-00-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/1/5/5/7/3/6/2/300x300/22739580.thumb",
+   "posted": "2026-12-03T16:27:47+00:00",
+   "cat": "home",
+   "cat_label": "Hogar",
+   "prio": 20,
+   "refurb": false,
+   "checked_at": "2026-12-03T16:30:52+00:00",
+   "real_price": 99.0,
+   "real_old": 179.0,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20459535&pno=1381221&prop=diavail-true%7Cdincp-0%7Cdinpd-14%7Cdipgavail-true&pv=e79cf21aef3611f19d6d1e6e2a0a7ec9&au=cfd6bc819f87457bb446e44ddc64f003&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "t3d030d7b731",
    "title": "INIU 20000mAh 45W Carry Power Bank w/ Built-In USB-C Cable $21.60 + Free S&H",
    "price": 21.59,
@@ -15462,24 +15480,6 @@
    "checked_at": "2026-12-02T16:13:55+00:00",
    "real_price": 129.99,
    "real_old": 299.99
-  },
-  {
-   "id": "t558ef46766d",
-   "title": "Apple Mac mini Desktop (2026): M6 12-Core, 16GB RAM, 512GB SSD $949 or less + Free S&H",
-   "price": 949.0,
-   "old_price": 1099.0,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20459352-apple-mac-mini-desktop-2026-m6-12-core-16gb-ram-512gb-ssd-949-or-less-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/1/6/7/9/8/1/2/300x300/22742283.thumb",
-   "posted": "2026-12-02T13:36:15+00:00",
-   "cat": "pc",
-   "cat_label": "Computadoras",
-   "prio": 1,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20459352&pno=1380306&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=d69e349cee5511f19784ee0eec5d60e6&au=337952cafbbf40e1bb00f056814506ad&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-02T13:39:47+00:00",
-   "real_price": 949.0,
-   "real_old": 1099.0
   }
  ],
  "tech": [
@@ -18700,5 +18700,5 @@
    ]
   }
  ],
- "updated": "2026-12-03T16:27:08+00:00"
+ "updated": "2026-12-03T16:31:53+00:00"
 }
