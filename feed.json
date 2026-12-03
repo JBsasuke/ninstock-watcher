@@ -424,7 +424,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20465037&tid=20465037&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a9f84236eed011f1b99d6e537fd53da4&au=965bea8a1a2140a7ba690db6c7031ed2&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-03T10:28:22+00:00",
+   "checked_at": "2026-12-03T12:29:20+00:00",
    "real_price": 71.99,
    "real_old": 89.99,
    "category_ok": true
@@ -1313,7 +1313,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20460153&tid=20460153&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-true&pv=99757932ee4a11f19acb1e9aa63e92cc&au=cad2975236c247fea8fa5f3d07487670&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-03T06:27:09+00:00",
+   "checked_at": "2026-12-03T12:29:16+00:00",
    "real_price": 23.99,
    "real_old": 36.99,
    "category_ok": true
@@ -1334,7 +1334,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20460153&tid=20460153&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-true&pv=9b07c228ee4a11f1913eca210e74d639&au=6a3ecd88c1dc453199158720588a4294&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-03T06:27:11+00:00",
+   "checked_at": "2026-12-03T12:29:18+00:00",
    "real_price": 23.99,
    "real_old": 36.99,
    "category_ok": true
@@ -3250,7 +3250,7 @@
    "category_ok": false
   }
  ],
- "deku_checked": "2026-12-03T11:29:03+00:00",
+ "deku_checked": "2026-12-03T12:29:21+00:00",
  "deals": [
   {
    "id": "764803227b6c",
@@ -4105,6 +4105,11 @@
      "url": "https://www.amazon.com/dp/B0H347QCM9"
     },
     {
+     "store": "Target",
+     "price": 56.99,
+     "url": "https://www.target.com/p/-/A-1011777706"
+    },
+    {
      "store": "Walmart",
      "price": 56.99,
      "url": "https://www.walmart.com/ip/20214621641"
@@ -4118,11 +4123,6 @@
      "store": "GameStop",
      "price": 59.99,
      "url": "https://www.gamestop.com/products/steins-gate-re-boot/447147.html"
-    },
-    {
-     "store": "Target",
-     "price": 59.99,
-     "url": "https://www.target.com/p/-/A-1011777706"
     }
    ],
    "image": "https://cdn.dekudeals.com/images/5e269f7575b25b0fd4dc3b330fd4d357f17d028b/w540.jpg",
@@ -6705,7 +6705,7 @@
      "url": "https://www.target.com/p/-/A-1013451337"
     }
    ],
-   "offers_checked": "2026-12-03T06:23:02+00:00",
+   "offers_checked": "2026-12-03T12:29:39+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "SEGA",
    "digital": {
@@ -6742,7 +6742,7 @@
      "url": "https://www.walmart.com/ip/21285952515"
     }
    ],
-   "offers_checked": "2026-12-03T06:23:02+00:00",
+   "offers_checked": "2026-12-03T12:29:39+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "PQube",
    "digital": {
@@ -6805,7 +6805,7 @@
      "url": "https://www.gamestop.com/products/metaphor-refantazio-steelbook-edition/451474.html"
     }
    ],
-   "offers_checked": "2026-12-03T06:23:02+00:00",
+   "offers_checked": "2026-12-03T12:29:39+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "digital": null,
    "game_key": true,
@@ -6822,7 +6822,7 @@
    "release_date": "2026-11-11",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-03T06:23:02+00:00",
+   "offers_checked": "2026-12-03T12:29:39+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "NIS America",
    "digital": {
@@ -6859,7 +6859,7 @@
      "url": "https://www.amazon.com/dp/B0HRX448GM"
     }
    ],
-   "offers_checked": "2026-12-03T06:23:02+00:00",
+   "offers_checked": "2026-12-03T12:29:39+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Aspyr",
    "digital": {
@@ -6874,7 +6874,7 @@
    "title": "Stellar Blade Complete SteelBook Edition",
    "url": "https://www.dekudeals.com/items/stellar-blade-complete-edition-steelbook-edition",
    "image": "https://cdn.dekudeals.com/images/f60b5db9255d6fbc272a8cdc4ced5c211a979413/w540.jpg",
-   "price": 149.99,
+   "price": 97.89,
    "old_price": null,
    "release": "November 6, 2026",
    "release_date": "2026-11-06",
@@ -6887,11 +6887,11 @@
     },
     {
      "store": "Amazon",
-     "price": 149.99,
-     "url": "https://www.amazon.com/dp/B0HNKQ6VFD"
+     "price": 97.89,
+     "url": "https://www.amazon.com/dp/B0HJDPPY7Q"
     }
    ],
-   "offers_checked": "2026-12-03T06:23:02+00:00",
+   "offers_checked": "2026-12-03T12:29:39+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -6933,7 +6933,7 @@
      "url": "https://www.gamestop.com/products/hasbro-games-junior-collection/448691.html"
     }
    ],
-   "offers_checked": "2026-12-03T06:23:02+00:00",
+   "offers_checked": "2026-12-03T12:29:39+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Outright Games",
    "digital": {
@@ -6985,7 +6985,7 @@
      "url": "https://www.target.com/p/-/A-1012827386"
     }
    ],
-   "offers_checked": "2026-12-03T06:23:02+00:00",
+   "offers_checked": "2026-12-03T12:29:39+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Nintendo",
    "digital": {
@@ -7021,7 +7021,7 @@
      "url": "https://www.gamestop.com/products/stellar-blade-complete-edition/451860.html"
     }
    ],
-   "offers_checked": "2026-12-03T06:23:02+00:00",
+   "offers_checked": "2026-12-03T12:29:39+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "SHIFT UP",
    "digital": {
@@ -7062,7 +7062,7 @@
      "url": "https://www.target.com/p/-/A-1014334835"
     }
    ],
-   "offers_checked": "2026-12-03T06:23:02+00:00",
+   "offers_checked": "2026-12-03T12:29:39+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "CDE Entertainment",
    "digital": {
@@ -7083,7 +7083,7 @@
    "release_date": "2026-11-04",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-03T06:23:02+00:00",
+   "offers_checked": "2026-12-03T12:29:39+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "FURYU",
    "digital": {
@@ -7118,14 +7118,9 @@
      "store": "GameStop",
      "price": 39.99,
      "url": "https://www.gamestop.com/products/godzilla-destroy-all-monsters-melee-remastered/447510.html"
-    },
-    {
-     "store": "Target",
-     "price": 39.99,
-     "url": "https://www.target.com/p/-/A-1012019669"
     }
    ],
-   "offers_checked": "2026-12-03T06:23:02+00:00",
+   "offers_checked": "2026-12-03T12:29:39+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Atari",
    "digital": {
@@ -7156,6 +7151,11 @@
      "url": "https://www.bestbuy.com/site/6695308.p?skuId=6695308"
     },
     {
+     "store": "Target",
+     "price": 59.99,
+     "url": "https://www.target.com/p/-/A-1014586467"
+    },
+    {
      "store": "GameStop",
      "price": 59.99,
      "url": "https://www.gamestop.com/products/sonic-racing-crossworlds-year-one-edition/452977.html"
@@ -7164,14 +7164,9 @@
      "store": "Walmart",
      "price": 59.99,
      "url": "https://www.walmart.com/ip/21144069234"
-    },
-    {
-     "store": "Target",
-     "price": 59.99,
-     "url": "https://www.target.com/p/-/A-1014586467"
     }
    ],
-   "offers_checked": "2026-12-03T06:23:02+00:00",
+   "offers_checked": "2026-12-03T12:29:39+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -7198,7 +7193,7 @@
      "url": "https://www.bestbuy.com/site/6688411.p?skuId=6688411"
     }
    ],
-   "offers_checked": "2026-12-03T06:23:02+00:00",
+   "offers_checked": "2026-12-03T12:29:39+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "THQ Nordic",
    "digital": {
@@ -7219,7 +7214,7 @@
    "release_date": "2026-11-03",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-03T06:23:02+00:00",
+   "offers_checked": "2026-12-03T12:29:39+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "THQ Nordic",
    "digital": {
@@ -7256,7 +7251,7 @@
      "url": "https://www.gamestop.com/products/hello-kitty-party-land-premium-edition/447590.html"
     }
    ],
-   "offers_checked": "2026-12-03T06:23:02+00:00",
+   "offers_checked": "2026-12-03T12:29:39+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "digital": null,
    "game_key": true,
@@ -7279,6 +7274,11 @@
      "url": "https://www.amazon.com/dp/B0H347QCM9"
     },
     {
+     "store": "Target",
+     "price": 56.99,
+     "url": "https://www.target.com/p/-/A-1011777706"
+    },
+    {
      "store": "Walmart",
      "price": 56.99,
      "url": "https://www.walmart.com/ip/20214621641"
@@ -7292,14 +7292,9 @@
      "store": "GameStop",
      "price": 59.99,
      "url": "https://www.gamestop.com/products/steins-gate-re-boot/447147.html"
-    },
-    {
-     "store": "Target",
-     "price": 59.99,
-     "url": "https://www.target.com/p/-/A-1011777706"
     }
    ],
-   "offers_checked": "2026-12-03T06:23:02+00:00",
+   "offers_checked": "2026-12-03T12:29:39+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Spike Chunsoft US",
    "digital": {
@@ -7330,6 +7325,11 @@
      "url": "https://www.walmart.com/ip/20191351932"
     },
     {
+     "store": "Target",
+     "price": 66.99,
+     "url": "https://www.target.com/p/-/A-1011777705"
+    },
+    {
      "store": "Best Buy",
      "price": 69.99,
      "url": "https://www.bestbuy.com/site/6680333.p?skuId=6680333"
@@ -7338,14 +7338,9 @@
      "store": "GameStop",
      "price": 69.99,
      "url": "https://www.gamestop.com/products/steins-gate-re-boot-steelbook-edition/447152.html"
-    },
-    {
-     "store": "Target",
-     "price": 69.99,
-     "url": "https://www.target.com/p/-/A-1011777705"
     }
    ],
-   "offers_checked": "2026-12-03T06:23:02+00:00",
+   "offers_checked": "2026-12-03T12:29:39+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -7355,7 +7350,7 @@
    "title": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2 - Nintendo Switch 2 Edition + Infinity Castle Character Pass",
    "url": "https://www.dekudeals.com/items/demon-slayer-kimetsu-no-yaiba-the-hinokami-chronicles-2-nintendo-switch-2-edition-plus-infinity-castle-character-pass",
    "image": "https://cdn.dekudeals.com/images/b1e7b5b9cd49dfd49f1ffbd3232a0b7fb8f1a512/w540.jpg",
-   "price": 58.01,
+   "price": 58.05,
    "old_price": null,
    "release": "October 29, 2026",
    "release_date": "2026-10-29",
@@ -7363,7 +7358,7 @@
    "offers": [
     {
      "store": "Amazon",
-     "price": 58.01,
+     "price": 58.05,
      "url": "https://www.amazon.com/dp/B0HLQVQJBL"
     },
     {
@@ -7382,7 +7377,7 @@
      "url": "https://www.target.com/p/-/A-1014516338"
     }
    ],
-   "offers_checked": "2026-12-03T06:23:02+00:00",
+   "offers_checked": "2026-12-03T12:29:39+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -7424,7 +7419,7 @@
      "url": "https://www.bestbuy.com/site/6683556.p?skuId=6683556"
     }
    ],
-   "offers_checked": "2026-12-03T06:23:02+00:00",
+   "offers_checked": "2026-12-03T12:29:39+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Bandai Namco Entertainment",
    "digital": {
@@ -7451,7 +7446,7 @@
      "url": "https://www.amazon.com/dp/B0HQ7JJ5JK"
     }
    ],
-   "offers_checked": "2026-12-03T06:23:02+00:00",
+   "offers_checked": "2026-12-03T12:29:39+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "FURYU",
    "digital": {
@@ -7498,7 +7493,7 @@
      "url": "https://www.walmart.com/ip/21107563569"
     }
    ],
-   "offers_checked": "2026-12-03T06:23:02+00:00",
+   "offers_checked": "2026-12-03T12:29:39+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Raw Fury",
    "digital": {
@@ -7591,7 +7586,7 @@
      "url": "https://www.walmart.com/ip/20737616564"
     }
    ],
-   "offers_checked": "2026-12-03T06:23:02+00:00",
+   "offers_checked": "2026-12-03T12:29:39+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Mojang",
    "digital": {
@@ -7623,7 +7618,7 @@
      "url": "https://www.gamestop.com/products/village-in-the-shade/445455.html"
     }
    ],
-   "offers_checked": "2026-12-03T06:23:02+00:00",
+   "offers_checked": "2026-12-03T12:29:39+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "NIS America",
    "digital": {
@@ -7665,7 +7660,7 @@
      "url": "https://www.amazon.com/dp/B0HD16ZGCC"
     }
    ],
-   "offers_checked": "2026-12-03T06:23:02+00:00",
+   "offers_checked": "2026-12-03T12:29:39+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Trailmark Games",
    "digital": {
@@ -9715,8 +9710,8 @@
    "title": "Solarpunk",
    "url": "https://www.dekudeals.com/items/solarpunk",
    "image": "https://cdn.dekudeals.com/images/ddaf8a49c59231e063fa6385b36fc4be694fa2de/w540.jpg",
-   "price": 39.99,
-   "old_price": null,
+   "price": 35.99,
+   "old_price": 39.99,
    "release": "June 8, 2026",
    "release_date": "2026-06-08",
    "collector": false,
@@ -9785,8 +9780,8 @@
    "title": "Bluey's Quest For The Gold Pen",
    "url": "https://www.dekudeals.com/items/blueys-quest-for-the-gold-pen",
    "image": "https://cdn.dekudeals.com/images/f7cd6b8f66dc6b5f007602bc76c7bf89364c43ab/w540.jpg",
-   "price": 49.99,
-   "old_price": null,
+   "price": 34.99,
+   "old_price": 49.99,
    "release": "May 28, 2026",
    "release_date": "2026-05-28",
    "collector": false,
@@ -9799,8 +9794,8 @@
    "title": "Bubsy 4D",
    "url": "https://www.dekudeals.com/items/bubsy-4d",
    "image": "https://cdn.dekudeals.com/images/2415368a6a9305b907799ccb1fe81a8935489fb7/w540.jpg",
-   "price": 49.99,
-   "old_price": null,
+   "price": 34.99,
+   "old_price": 49.99,
    "release": "May 22, 2026",
    "release_date": "2026-05-22",
    "collector": false,
@@ -10035,6 +10030,20 @@
    "nintendo": false
   },
   {
+   "id": "deku-marvel-cosmic-invasion-deluxe-edition",
+   "title": "Marvel Cosmic Invasion Deluxe Edition",
+   "url": "https://www.dekudeals.com/items/marvel-cosmic-invasion-deluxe-edition",
+   "image": "https://cdn.dekudeals.com/images/93d9dce14f0bb705fbfb37c61ab772a8bcffb0cb/w540.jpg",
+   "price": 54.99,
+   "old_price": 69.99,
+   "release": "March 13, 2026",
+   "release_date": "2026-03-13",
+   "collector": false,
+   "offers": [],
+   "first_seen": "2026-12-03T12:29:21+00:00",
+   "nintendo": false
+  },
+  {
    "id": "deku-the-disney-afternoon-collection",
    "title": "The Disney Afternoon Collection",
    "url": "https://www.dekudeals.com/items/the-disney-afternoon-collection",
@@ -10088,6 +10097,20 @@
    "collector": false,
    "offers": [],
    "first_seen": "2026-11-29T18:48:14+00:00",
+   "nintendo": false
+  },
+  {
+   "id": "deku-marvel-cosmic-invasion",
+   "title": "MARVEL Cosmic Invasion",
+   "url": "https://www.dekudeals.com/items/marvel-cosmic-invasion",
+   "image": "https://cdn.dekudeals.com/images/0ea982d7c2325fcc98b96103577d3c012226f50d/w540.jpg",
+   "price": 39.49,
+   "old_price": 49.99,
+   "release": "December 1, 2025",
+   "release_date": "2025-12-01",
+   "collector": false,
+   "offers": [],
+   "first_seen": "2026-12-03T12:29:21+00:00",
    "nintendo": false
   },
   {
@@ -10165,7 +10188,7 @@
    "title": "STORY OF SEASONS: Grand Bazaar",
    "url": "https://www.dekudeals.com/items/story-of-seasons-grand-bazaar",
    "image": "https://cdn.dekudeals.com/images/a574343475a0a52ea7abbe2872859466371651ad/w540.jpg",
-   "price": 37.97,
+   "price": 37.95,
    "old_price": 49.99,
    "release": "August 27, 2025",
    "release_date": "2025-08-27",
@@ -11050,10 +11073,10 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20466630&tid=20466630&prop=diavail-true%7Cdincp-0%7Cdinpd-14%7Cdipgavail-true&pv=a2ccde74ef1411f19ba376d4af80c4ad&au=24a831437e544296b0e12e344ff01650&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-03T12:25:33+00:00",
    "real_price": 34.07,
-   "real_old": 53.97,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20466630&tid=20466630&prop=diavail-true%7Cdincp-0%7Cdinpd-14%7Cdipgavail-true&pv=a2ccde74ef1411f19ba376d4af80c4ad&au=24a831437e544296b0e12e344ff01650&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_old": 53.97
   },
   {
    "id": "td0c8b8e3bf3",
@@ -11122,6 +11145,9 @@
    "cat_label": "Componentes",
    "prio": 2,
    "refurb": false,
+   "code": "BFF58",
+   "code_until": null,
+   "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Newegg&sdtid=20462358&pno=1381065&prop=diavail-true%7Cdincp-0%7Cdinpd-7%7Cdipgavail-true&pv=2999eb0eef0111f1ab2eae36574a1fff&au=3139fb822ac44b5b8c8c65e56223746d&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-03T10:06:10+00:00",
    "real_price": 159.99,
@@ -12109,6 +12135,24 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Sam%27s+Club&sdtid=20464731&tid=20464731&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=2e2662fceece11f19413367f644f76e8&au=d393d747718e41588f876b00bc6f2f22&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-03T04:01:13+00:00",
    "real_price": 60.0
+  },
+  {
+   "id": "t1dd19144ccb",
+   "title": "DieHard 6-Gallon 4.5 HP Wet/Dry Vacuum - $35.41",
+   "price": 35.41,
+   "old_price": 118.01,
+   "store": "Walmart",
+   "url": "https://slickdeals.net/f/20464644-diehard-6-gallon-4-5-hp-wet-dry-vacuum-35-41?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/2/3/8/5/4/6/4/0/300x300/22753866.thumb",
+   "posted": "2026-12-03T01:48:58+00:00",
+   "cat": "home",
+   "cat_label": "Hogar",
+   "prio": 20,
+   "refurb": false,
+   "checked_at": "2026-12-03T12:31:25+00:00",
+   "real_price": 35.41,
+   "real_old": 118.01,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20464644&tid=20464644&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=7462ab44ef1511f1bd9c267c82c2df83&au=8306ad41ad604ca69170f3ff09c29069&action_source=Deal+Details+-+Sticky+Bar+CTA"
   },
   {
    "id": "t3daae24a581",
@@ -13242,9 +13286,6 @@
    "cat_label": "Audio",
    "prio": 6,
    "refurb": true,
-   "code": "CYBERFINDS20",
-   "code_until": null,
-   "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+eBay&sdtid=20443272&pno=1380513&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=80ec91aeee7f11f1a7763e3f800be0b2&au=931d5728caa4478293748ff55dce4c75&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-02T18:38:03+00:00",
    "real_price": 132.0,
@@ -15399,24 +15440,6 @@
    "checked_at": "2026-12-02T23:31:46+00:00",
    "real_price": 34.99,
    "real_old": 69.99
-  },
-  {
-   "id": "t499f36b20dc",
-   "title": "[AC] $51.74* | The North Face Jester Everyday Laptop Backpack (Leather Brown/Black) at Amazon",
-   "price": 51.74,
-   "old_price": 90.0,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20459376-ac-51-74-the-north-face-jester-everyday-laptop-backpack-leather-brown-black-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/4/3/4/7/1/300x300/22754868.thumb",
-   "posted": "2026-12-02T09:09:11+00:00",
-   "cat": "pc",
-   "cat_label": "Computadoras",
-   "prio": 1,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20459376&tid=20459376&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=0063ca00eec711f1a6292e11c785018d&au=9e1630ff8bda49a1bbadf33f3aef7beb&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-03T03:09:50+00:00",
-   "real_price": 51.74,
-   "real_old": 90.0
   }
  ],
  "tech": [
@@ -15598,7 +15621,7 @@
    "cat_label": "Componentes",
    "refurb": false,
    "glitch": false,
-   "code": null,
+   "code": "BFF58",
    "code_until": null,
    "promo": null,
    "offers": [
@@ -18643,5 +18666,5 @@
    ]
   }
  ],
- "updated": "2026-12-03T12:26:30+00:00"
+ "updated": "2026-12-03T12:32:21+00:00"
 }
