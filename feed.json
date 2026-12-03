@@ -912,7 +912,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20460303&tid=20460303&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=6657d102ee5011f194347e338494b052&au=d298a658e1b8422caebca29d6efcd246&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-03T01:05:51+00:00",
+   "checked_at": "2026-12-03T07:06:05+00:00",
    "real_price": 19.99,
    "real_old": 29.99,
    "category_ok": true
@@ -933,7 +933,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20460303&tid=20460303&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=67adc96cee5011f1a7bdfa4baa837777&au=991c3d9e08c4434eabbce8c4fdf8ee1a&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-03T01:05:52+00:00",
+   "checked_at": "2026-12-03T07:06:07+00:00",
    "real_price": 19.99,
    "real_old": 29.99,
    "category_ok": true
@@ -2240,10 +2240,11 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20455626&pno=1379826&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=fa3c3244edb711f1b24bae8b7b4f2ea0&au=7e21cc201b5f49dba2e5722a1931054e&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-03T01:05:57+00:00",
+   "checked_at": "2026-12-03T07:06:09+00:00",
    "real_price": 29.99,
    "real_old": 49.99,
-   "category_ok": true
+   "category_ok": true,
+   "expired": true
   },
   {
    "id": "b45c8a9d35b4",
@@ -2371,10 +2372,11 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20455626&pno=1379826&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=fb9ca01aedb711f1b0cf0ad337dbd0e0&au=d7c495f67b75403880ccee83e659d7d6&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-03T01:05:59+00:00",
+   "checked_at": "2026-12-03T07:06:11+00:00",
    "real_price": 29.99,
    "real_old": 49.99,
-   "category_ok": true
+   "category_ok": true,
+   "expired": true
   },
   {
    "id": "29fc12bcfbe9",
@@ -3806,31 +3808,6 @@
    "kind": "merch",
    "collector": false,
    "posted": "2026-12-01T18:51:06+00:00",
-   "digital": null,
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null
-  },
-  {
-   "id": "15864259da7b",
-   "title": "Metal Gear Solid: Master Collection Vol. 2 (Switch 2)",
-   "price": 29.99,
-   "old_price": 49.99,
-   "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20455626&pno=1379826&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=fa3c3244edb711f1b24bae8b7b4f2ea0&au=7e21cc201b5f49dba2e5722a1931054e&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20455626&pno=1379826&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=fa3c3244edb711f1b24bae8b7b4f2ea0&au=7e21cc201b5f49dba2e5722a1931054e&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 29.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20455626&pno=1379826&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=fa3c3244edb711f1b24bae8b7b4f2ea0&au=7e21cc201b5f49dba2e5722a1931054e&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ],
-   "image": "https://static.slickdealscdn.com/attachment/4/8/2/3/7/7/300x300/22730667.thumb",
-   "kind": "game",
-   "collector": false,
-   "posted": "2026-12-01T18:44:36+00:00",
    "digital": null,
    "refurb": false,
    "glitch": false,
@@ -11039,10 +11016,10 @@
    "cat_label": "Computadoras",
    "prio": 1,
    "refurb": false,
+   "store_url": "https://www.walmart.com/ip/17170064029",
    "checked_at": "2026-12-03T07:02:18+00:00",
    "real_price": 2199.99,
-   "real_old": 2999.99,
-   "store_url": "https://www.walmart.com/ip/17170064029"
+   "real_old": 2999.99
   },
   {
    "id": "t29d083dd137",
@@ -12616,6 +12593,9 @@
    "cat_label": "Audio",
    "prio": 6,
    "refurb": true,
+   "code": "CYBERFINDS20",
+   "code_until": null,
+   "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+eBay&sdtid=20443272&pno=1380513&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=80ec91aeee7f11f1a7763e3f800be0b2&au=931d5728caa4478293748ff55dce4c75&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-02T18:38:03+00:00",
    "real_price": 132.0,
@@ -12946,6 +12926,24 @@
    "real_price": 679.99,
    "real_old": 849.99,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Lenovo&sdtid=20461974&tid=20461974&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=70dffb50ee8b11f18e477a0e6d0d0286&au=bdd91eee280d47b1b9c17a7254b3262a&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
+   "id": "t32515b605af",
+   "title": "Alienware AW3425DW 34\" UWQHD 240Hz QD-OLED Gaming Monitor New: $559.99, Open Box starting at $328",
+   "price": 559.99,
+   "old_price": 799.99,
+   "store": "Best Buy",
+   "url": "https://slickdeals.net/f/20461944-alienware-aw3425dw-34-uwqhd-240hz-qd-oled-gaming-monitor-new-559-99-open-box-starting-at-328?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/1/6/0/1/6/4/7/5/300x300/22746648.thumb",
+   "posted": "2026-12-02T17:04:50+00:00",
+   "cat": "pc",
+   "cat_label": "Computadoras",
+   "prio": 1,
+   "refurb": true,
+   "checked_at": "2026-12-03T07:07:09+00:00",
+   "real_price": 559.99,
+   "real_old": 799.99,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20461944&tid=20461944&prop=diavail-true%7Cdincp-0%7Cdinpd-10%7Cdipgavail-true&pv=2757b10aeee811f1b86296c47e2fadbd&au=f23eda823fca42abba0f1f01e7b2e4d1&action_source=Deal+Details+-+Sticky+Bar+CTA"
   },
   {
    "id": "t839e8eb7c4e",
@@ -13363,8 +13361,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20461512&tid=20461512&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=7b7c6b82eee711f190df168230789880&au=bf45eb4c93614ac396c0857b59ac10b7&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-03T07:02:20+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20461512&tid=20461512&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=289f3deeeee811f1b272822bda4216ed&au=960b866cee20452caf18747722d18679&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-03T07:07:11+00:00",
    "real_price": 4.99,
    "real_old": 13.99
   },
@@ -13459,6 +13457,9 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
+   "code": "WSPDV2X38VSV",
+   "code_until": null,
+   "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20460429&pno=1380375&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=a4ded41cee6811f184441225e5c45c96&au=8da457ba3dc7458096b4d54abf15891a&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-02T15:54:23+00:00",
    "real_price": 59.99,
@@ -13575,8 +13576,8 @@
    "code": "S6HIR2WF",
    "code_until": null,
    "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20461290&pno=1380414&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=7cb9a190eee711f1b01e3e3322116f5e&au=810409a790d54d4d9d59c6924513e542&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-03T07:02:22+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20461290&pno=1380414&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=29dd0b96eee811f1a325fafd89b7cc55&au=01db81f677284c21ba0e127f9d0ac0df&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-03T07:07:13+00:00",
    "real_price": 4.0,
    "real_old": 15.99
   },
@@ -14869,8 +14870,8 @@
    "code": "JOVLIO50",
    "code_until": null,
    "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20458362&pno=1380159&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=7e2c4654eee711f18c02924e5c7e9974&au=83414cbe70e54715a979f54bbc9c379d&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-03T07:02:25+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20458362&pno=1380159&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=2b1a4daceee811f1b6b452408ad9517d&au=dd87772924364f5ca17b1122f0774cef&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-03T07:07:15+00:00",
    "real_price": 4.99,
    "real_old": 9.99
   },
@@ -14977,8 +14978,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Lowe%27s&sdtid=20459151&tid=20459151&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=7fa3aa22eee711f184f33e936ce4c631&au=48ec58f327954ad9a4ba80340d91e970&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-03T07:02:27+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Lowe%27s&sdtid=20459151&tid=20459151&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=2c8bc4cceee811f1b272822bda4216ed&au=918668a2c4914d299571caa617ac8125&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-03T07:07:17+00:00",
    "real_price": 3.98,
    "real_old": 7.98
   },
@@ -15373,8 +15374,8 @@
    "code": "JOVLIO50",
    "code_until": null,
    "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20458362&pno=1380159&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=80e4b8f4eee711f19f774eb5c1c3fca2&au=c74289a1a30e4f2795f4be147c6bd4e0&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-03T07:02:29+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20458362&pno=1380159&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=2db6038aeee811f19729feebb9ad872e&au=477915fcab3842d891224bf10d8d7dfb&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-03T07:07:19+00:00",
    "real_price": 4.99,
    "real_old": 9.99
   },
@@ -15395,24 +15396,6 @@
    "checked_at": "2026-12-02T04:17:36+00:00",
    "real_price": 49.19,
    "real_old": 109.99
-  },
-  {
-   "id": "t695eab02774",
-   "title": "Nomad Sport Band for Apple Watch 38/40/41mm (Series 1-8, Black) $19.99 + Free Store Pickup @ Best Buy",
-   "price": 19.99,
-   "old_price": 59.99,
-   "store": "Best Buy",
-   "url": "https://slickdeals.net/f/20458326-nomad-sport-band-for-apple-watch-38-40-41mm-series-1-8-black-19-99-free-store-pickup-best-buy?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/3/1/5/8/8/9/6/3/300x300/22737108.thumb",
-   "posted": "2026-12-02T03:32:48+00:00",
-   "cat": "tablet",
-   "cat_label": "Tablets y teléfonos",
-   "prio": 5,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20458326&tid=20458326&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=3ceb49eeee0911f182a7c690c79d3118&au=0898bf8fa08a4d3c90d59f401ccae2ca&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-02T04:31:27+00:00",
-   "real_price": 19.99,
-   "real_old": 59.99
   }
  ],
  "tech": [
@@ -17052,6 +17035,33 @@
    ]
   },
   {
+   "id": "t32515b605af",
+   "title": "Alienware AW3425DW 34\" UWQHD 240Hz QD-OLED Gaming Monitor New: , Open Box starting at",
+   "price": 559.99,
+   "old_price": 799.99,
+   "store": "Best Buy",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20461944&tid=20461944&prop=diavail-true%7Cdincp-0%7Cdinpd-10%7Cdipgavail-true&pv=2757b10aeee811f1b86296c47e2fadbd&au=f23eda823fca42abba0f1f01e7b2e4d1&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20461944&tid=20461944&prop=diavail-true%7Cdincp-0%7Cdinpd-10%7Cdipgavail-true&pv=2757b10aeee811f1b86296c47e2fadbd&au=f23eda823fca42abba0f1f01e7b2e4d1&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/1/6/0/1/6/4/7/5/300x300/22746648.thumb",
+   "posted": "2026-12-02T17:04:50+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "pc",
+   "cat_label": "Computadoras",
+   "refurb": true,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Best Buy",
+     "price": 559.99,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20461944&tid=20461944&prop=diavail-true%7Cdincp-0%7Cdinpd-10%7Cdipgavail-true&pv=2757b10aeee811f1b86296c47e2fadbd&au=f23eda823fca42abba0f1f01e7b2e4d1&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
+  {
    "id": "t8f4ae5fcb78",
    "title": "Samsung 49\" Odyssey OLED G9 Dual QHD QD-OLED Curved Gaming Monitor - Amazon",
    "price": 778.25,
@@ -17543,8 +17553,8 @@
    "price": 4.0,
    "old_price": 15.99,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20461290&pno=1380414&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=7cb9a190eee711f1b01e3e3322116f5e&au=810409a790d54d4d9d59c6924513e542&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20461290&pno=1380414&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=7cb9a190eee711f1b01e3e3322116f5e&au=810409a790d54d4d9d59c6924513e542&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20461290&pno=1380414&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=29dd0b96eee811f1a325fafd89b7cc55&au=01db81f677284c21ba0e127f9d0ac0df&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20461290&pno=1380414&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=29dd0b96eee811f1a325fafd89b7cc55&au=01db81f677284c21ba0e127f9d0ac0df&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/2/0/3/1/1/5/0/300x300/22744926.thumb",
    "posted": "2026-12-02T15:32:38+00:00",
    "kind": "tech",
@@ -17560,7 +17570,7 @@
     {
      "store": "Amazon",
      "price": 4.0,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20461290&pno=1380414&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=7cb9a190eee711f1b01e3e3322116f5e&au=810409a790d54d4d9d59c6924513e542&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20461290&pno=1380414&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=29dd0b96eee811f1a325fafd89b7cc55&au=01db81f677284c21ba0e127f9d0ac0df&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18616,34 +18626,7 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20459304&tid=20459304&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=7a96bb1aee5a11f1a21f5609585399c9&au=b5f181d78600439b819d31880039955f&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
-  },
-  {
-   "id": "t44f44ff634c",
-   "title": "Angel: The Complete Series (1999) (Digital SD TV Show)",
-   "price": 12.99,
-   "old_price": 19.99,
-   "store": "AppleTV",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20456253&pno=1380219&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=b83d8014ee2a11f18bfbd2595eb29cf0&au=a7f0724ef96849a7beea68b448dbc333&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20456253&pno=1380219&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=b83d8014ee2a11f18bfbd2595eb29cf0&au=a7f0724ef96849a7beea68b448dbc333&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/8/6/6/3/0/300x300/22738842.thumb",
-   "posted": "2026-12-02T08:28:29+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "tv",
-   "cat_label": "Televisores",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "AppleTV",
-     "price": 12.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20456253&pno=1380219&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=b83d8014ee2a11f18bfbd2595eb29cf0&au=a7f0724ef96849a7beea68b448dbc333&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
   }
  ],
- "updated": "2026-12-03T07:03:16+00:00"
+ "updated": "2026-12-03T07:08:05+00:00"
 }
