@@ -2481,7 +2481,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20460303&tid=20460303&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=6657d102ee5011f194347e338494b052&au=d298a658e1b8422caebca29d6efcd246&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-04T07:17:10+00:00",
+   "checked_at": "2026-12-04T13:18:13+00:00",
    "real_price": 19.99,
    "real_old": 29.99,
    "category_ok": true
@@ -2502,7 +2502,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20460303&tid=20460303&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=67adc96cee5011f1a7bdfa4baa837777&au=991c3d9e08c4434eabbce8c4fdf8ee1a&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-04T07:17:12+00:00",
+   "checked_at": "2026-12-04T13:18:16+00:00",
    "real_price": 19.99,
    "real_old": 29.99,
    "category_ok": true
@@ -3241,7 +3241,7 @@
    "category_ok": true
   }
  ],
- "deku_checked": "2026-12-04T12:16:31+00:00",
+ "deku_checked": "2026-12-04T13:18:17+00:00",
  "deals": [
   {
    "id": "8a3af6db0033",
@@ -4363,6 +4363,49 @@
    "digital": {
     "price": 59.99,
     "url": "https://www.nintendo.com/us/store/products/steins-gate-re-boot-switch-2/"
+   },
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null
+  },
+  {
+   "id": "2baeb36e0bc0",
+   "title": "Disney•Pixar Toy Story: Retro Roundup! + Toy Story 3 Complete Edition Double Pack (Nintendo Switch 2)",
+   "price": 29.97,
+   "old_price": 49.99,
+   "store": "Amazon",
+   "store_url": "https://www.amazon.com/dp/B0H3ZNQTZN",
+   "url": "https://www.amazon.com/dp/B0H3ZNQTZN",
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 29.97,
+     "url": "https://www.amazon.com/dp/B0H3ZNQTZN"
+    },
+    {
+     "store": "Target",
+     "price": 29.99,
+     "url": "https://www.target.com/p/-/A-1011912905"
+    },
+    {
+     "store": "Best Buy",
+     "price": 39.99,
+     "url": "https://www.bestbuy.com/site/6681499.p?skuId=6681499"
+    },
+    {
+     "store": "GameStop",
+     "price": 39.99,
+     "url": "https://www.gamestop.com/products/disney-pixar-toy-story-retro-roundup-plus-toy-story-3-complete-edition-double-pack/447433.html"
+    }
+   ],
+   "image": "https://cdn.dekudeals.com/images/57d0880ea83deff73c6d784d88dac36ae5cf4a46/w540.jpg",
+   "kind": "game",
+   "collector": false,
+   "posted": "2026-11-29T18:48:14+00:00",
+   "digital": {
+    "price": 39.99,
+    "url": "https://www.nintendo.com/us/store/products/disneypixar-toy-story-retro-roundup-plus-toy-story-3-complete-edition-double-pack-switch-2/"
    },
    "refurb": false,
    "glitch": false,
@@ -7001,7 +7044,7 @@
      "url": "https://www.walmart.com/ip/21285952515"
     }
    ],
-   "offers_checked": "2026-12-04T07:04:11+00:00",
+   "offers_checked": "2026-12-04T13:18:34+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "PQube",
    "digital": {
@@ -7064,7 +7107,7 @@
      "url": "https://www.gamestop.com/products/metaphor-refantazio-steelbook-edition/451474.html"
     }
    ],
-   "offers_checked": "2026-12-04T07:04:11+00:00",
+   "offers_checked": "2026-12-04T13:18:34+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "digital": null,
    "game_key": true,
@@ -7087,6 +7130,11 @@
      "url": "https://www.amazon.com/dp/B0HHG6DYHY"
     },
     {
+     "store": "Target",
+     "price": 30.99,
+     "url": "https://www.target.com/p/-/A-1013451337"
+    },
+    {
      "store": "Best Buy",
      "price": 39.99,
      "url": "https://www.bestbuy.com/site/6691303.p?skuId=6691303"
@@ -7095,14 +7143,9 @@
      "store": "GameStop",
      "price": 39.99,
      "url": "https://www.gamestop.com/products/metaphor-refantazio/451476.html"
-    },
-    {
-     "store": "Target",
-     "price": 39.99,
-     "url": "https://www.target.com/p/-/A-1013451337"
     }
    ],
-   "offers_checked": "2026-12-04T07:04:11+00:00",
+   "offers_checked": "2026-12-04T13:18:34+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "SEGA",
    "digital": {
@@ -7123,7 +7166,7 @@
    "release_date": "2026-11-11",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-04T07:04:11+00:00",
+   "offers_checked": "2026-12-04T13:18:34+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "NIS America",
    "digital": {
@@ -7155,12 +7198,17 @@
      "url": "https://www.gamestop.com/products/shrek-2-remastered/454733.html"
     },
     {
+     "store": "Walmart",
+     "price": 29.99,
+     "url": "https://www.walmart.com/ip/21447565352"
+    },
+    {
      "store": "Amazon",
      "price": 39.99,
      "url": "https://www.amazon.com/dp/B0HRX448GM"
     }
    ],
-   "offers_checked": "2026-12-04T07:04:11+00:00",
+   "offers_checked": "2026-12-04T13:18:34+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Aspyr",
    "digital": {
@@ -7192,7 +7240,7 @@
      "url": "https://www.amazon.com/dp/B0HJDPPY7Q"
     }
    ],
-   "offers_checked": "2026-12-04T07:04:11+00:00",
+   "offers_checked": "2026-12-04T13:18:34+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -7234,7 +7282,7 @@
      "url": "https://www.gamestop.com/products/hasbro-games-junior-collection/448691.html"
     }
    ],
-   "offers_checked": "2026-12-04T07:04:11+00:00",
+   "offers_checked": "2026-12-04T13:18:34+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Outright Games",
    "digital": {
@@ -7286,7 +7334,7 @@
      "url": "https://www.target.com/p/-/A-1012827386"
     }
    ],
-   "offers_checked": "2026-12-04T07:04:11+00:00",
+   "offers_checked": "2026-12-04T13:18:34+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Nintendo",
    "digital": {
@@ -7322,7 +7370,7 @@
      "url": "https://www.gamestop.com/products/stellar-blade-complete-edition/451860.html"
     }
    ],
-   "offers_checked": "2026-12-04T07:04:11+00:00",
+   "offers_checked": "2026-12-04T13:18:34+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "SHIFT UP",
    "digital": {
@@ -7363,7 +7411,7 @@
      "url": "https://www.target.com/p/-/A-1014334835"
     }
    ],
-   "offers_checked": "2026-12-04T07:04:11+00:00",
+   "offers_checked": "2026-12-04T13:18:34+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "CDE Entertainment",
    "digital": {
@@ -7384,7 +7432,7 @@
    "release_date": "2026-11-04",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-04T07:04:11+00:00",
+   "offers_checked": "2026-12-04T13:18:34+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "FURYU",
    "digital": {
@@ -7419,9 +7467,14 @@
      "store": "GameStop",
      "price": 39.99,
      "url": "https://www.gamestop.com/products/godzilla-destroy-all-monsters-melee-remastered/447510.html"
+    },
+    {
+     "store": "Target",
+     "price": 39.99,
+     "url": "https://www.target.com/p/-/A-1012019669"
     }
    ],
-   "offers_checked": "2026-12-04T07:04:11+00:00",
+   "offers_checked": "2026-12-04T13:18:34+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Atari",
    "digital": {
@@ -7467,7 +7520,7 @@
      "url": "https://www.walmart.com/ip/21144069234"
     }
    ],
-   "offers_checked": "2026-12-04T07:04:11+00:00",
+   "offers_checked": "2026-12-04T13:18:34+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -7485,7 +7538,7 @@
    "offers": [
     {
      "store": "Amazon",
-     "price": 48.61,
+     "price": 48.54,
      "url": "https://www.amazon.com/dp/B0HDG1ZXHS"
     },
     {
@@ -7494,7 +7547,7 @@
      "url": "https://www.bestbuy.com/site/6688411.p?skuId=6688411"
     }
    ],
-   "offers_checked": "2026-12-04T07:04:11+00:00",
+   "offers_checked": "2026-12-04T13:18:34+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "THQ Nordic",
    "digital": {
@@ -7515,7 +7568,7 @@
    "release_date": "2026-11-03",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-04T07:04:11+00:00",
+   "offers_checked": "2026-12-04T13:18:34+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "THQ Nordic",
    "digital": {
@@ -7552,7 +7605,7 @@
      "url": "https://www.gamestop.com/products/hello-kitty-party-land-premium-edition/447590.html"
     }
    ],
-   "offers_checked": "2026-12-04T07:04:11+00:00",
+   "offers_checked": "2026-12-04T13:18:34+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "digital": null,
    "game_key": true,
@@ -7595,7 +7648,7 @@
      "url": "https://www.bestbuy.com/site/6680330.p?skuId=6680330"
     }
    ],
-   "offers_checked": "2026-12-04T07:04:11+00:00",
+   "offers_checked": "2026-12-04T13:18:34+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Spike Chunsoft US",
    "digital": {
@@ -7621,14 +7674,14 @@
      "url": "https://www.amazon.com/dp/B0H34QJWSZ"
     },
     {
+     "store": "Target",
+     "price": 59.99,
+     "url": "https://www.target.com/p/-/A-1011777705"
+    },
+    {
      "store": "Walmart",
      "price": 66.49,
      "url": "https://www.walmart.com/ip/20191351932"
-    },
-    {
-     "store": "Target",
-     "price": 66.99,
-     "url": "https://www.target.com/p/-/A-1011777705"
     },
     {
      "store": "Best Buy",
@@ -7641,7 +7694,7 @@
      "url": "https://www.gamestop.com/products/steins-gate-re-boot-steelbook-edition/447152.html"
     }
    ],
-   "offers_checked": "2026-12-04T07:04:11+00:00",
+   "offers_checked": "2026-12-04T13:18:34+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -7678,7 +7731,7 @@
      "url": "https://www.bestbuy.com/site/6694986.p?skuId=6694986"
     }
    ],
-   "offers_checked": "2026-12-04T07:04:11+00:00",
+   "offers_checked": "2026-12-04T13:18:34+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -7720,7 +7773,7 @@
      "url": "https://www.bestbuy.com/site/6683556.p?skuId=6683556"
     }
    ],
-   "offers_checked": "2026-12-04T07:04:11+00:00",
+   "offers_checked": "2026-12-04T13:18:34+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Bandai Namco Entertainment",
    "digital": {
@@ -7747,7 +7800,7 @@
      "url": "https://www.amazon.com/dp/B0HQ7JJ5JK"
     }
    ],
-   "offers_checked": "2026-12-04T07:04:11+00:00",
+   "offers_checked": "2026-12-04T13:18:34+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "FURYU",
    "digital": {
@@ -7794,7 +7847,7 @@
      "url": "https://www.walmart.com/ip/21107563569"
     }
    ],
-   "offers_checked": "2026-12-04T07:04:11+00:00",
+   "offers_checked": "2026-12-04T13:18:34+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Raw Fury",
    "digital": {
@@ -7857,7 +7910,7 @@
      "url": "https://www.gamestop.com/products/village-in-the-shade/445455.html"
     }
    ],
-   "offers_checked": "2026-12-04T07:04:11+00:00",
+   "offers_checked": "2026-12-04T13:18:34+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "NIS America",
    "digital": {
@@ -7914,7 +7967,7 @@
      "url": "https://www.target.com/p/-/A-1013027743"
     }
    ],
-   "offers_checked": "2026-12-04T07:04:11+00:00",
+   "offers_checked": "2026-12-04T13:18:34+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Mojang",
    "digital": {
@@ -7998,7 +8051,7 @@
      "url": "https://www.gamestop.com/products/warrior-cats-clans-of-the-forest-feral-edition/450383.html"
     }
    ],
-   "offers_checked": "2026-12-04T07:04:11+00:00",
+   "offers_checked": "2026-12-04T13:18:34+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Trailmark Games",
    "digital": {
@@ -8425,8 +8478,8 @@
    "title": "Disney•Pixar Toy Story: Retro Roundup! + Toy Story 3 Complete Edition Double Pack",
    "url": "https://www.dekudeals.com/items/toy-story-retro-roundup-plus-toy-story-3-complete-edition-double-pack",
    "image": "https://cdn.dekudeals.com/images/57d0880ea83deff73c6d784d88dac36ae5cf4a46/w540.jpg",
-   "price": 49.99,
-   "old_price": null,
+   "price": 39.99,
+   "old_price": 49.99,
    "release": "October 15, 2026",
    "release_date": "2026-10-15",
    "collector": false,
@@ -10405,7 +10458,7 @@
    "title": "Kirby Air Riders",
    "url": "https://www.dekudeals.com/items/kirby-airriders",
    "image": "https://cdn.dekudeals.com/images/9d5b0c36eba03fc81f7195da9d22fe0f0eb1d823/w540.jpg",
-   "price": 54.99,
+   "price": 49.99,
    "old_price": 69.99,
    "release": "November 20, 2025",
    "release_date": "2025-11-20",
@@ -10489,7 +10542,7 @@
    "title": "Cyberpunk 2077: Ultimate Edition",
    "url": "https://www.dekudeals.com/items/cyberpunk-2077-phantom-liberty-bundle",
    "image": "https://cdn.dekudeals.com/images/f1d37235840e4e1ee56d70e4d391ecc60bcf2015/w540.jpg",
-   "price": 57.98,
+   "price": 57.99,
    "old_price": 69.99,
    "release": "June 5, 2025",
    "release_date": "2025-06-05",
@@ -11290,6 +11343,24 @@
  ],
  "raw_tech": [
   {
+   "id": "t70c819e244d",
+   "title": "Apple AirPods 5 True Wireless Earbuds w/ Active Noise Cancelling $99 + Free S&H",
+   "price": 99.0,
+   "old_price": 129.0,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20473848-apple-airpods-5-wireless-earbuds-with-active-noise-cancellation-99-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/8/6/6/3/0/300x300/22778184.thumb",
+   "posted": "2026-12-04T13:18:20+00:00",
+   "cat": "audio",
+   "cat_label": "Audio",
+   "prio": 6,
+   "refurb": false,
+   "checked_at": "2026-12-04T13:20:28+00:00",
+   "real_price": 99.0,
+   "real_old": 129.0,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20473848&pno=1381722&prop=diavail-true%7Cdincp-1%7Cdinpd-4%7Cdipgavail-true&pv=78a48cb0efe511f192582a7f8eeb5b27&au=eeffa3899aab4b799c689253527c9092&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "tf29dbfd72a9",
    "title": "13\" Apple iPad Pro 256GB WiFi Ultra Retina XDR Display (M5) Tablet $1084 + Free S&H",
    "price": 1084.05,
@@ -11320,10 +11391,10 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20473947&pno=1381719&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=a09ab72cefe411f1a9417e18ec5060ae&au=49bfad61e64a45eca08514e2b9384db1&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-04T13:14:25+00:00",
    "real_price": 1084.05,
-   "real_old": 1499.0,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20473947&pno=1381719&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=a09ab72cefe411f1a9417e18ec5060ae&au=49bfad61e64a45eca08514e2b9384db1&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_old": 1499.0
   },
   {
    "id": "tc5e0ce0ff51",
@@ -11409,10 +11480,10 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20473779&tid=20473779&prop=diavail-true%7Cdincp-0%7Cdinpd-11%7Cdipgavail-true&pv=a21b8a54efe411f197f9d2d251f034d6&au=35d5e51a321d408383bcc11882d5ebb3&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-04T13:14:28+00:00",
    "real_price": 8.62,
-   "real_old": 14.57,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20473779&tid=20473779&prop=diavail-true%7Cdincp-0%7Cdinpd-11%7Cdipgavail-true&pv=a21b8a54efe411f197f9d2d251f034d6&au=35d5e51a321d408383bcc11882d5ebb3&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_old": 14.57
   },
   {
    "id": "t59c491d6cf2",
@@ -11902,8 +11973,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=a36f9adaefe411f1a966be08ba4d8ee9&au=0231d54ee60f4f7293e57464c4d2957a&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-04T13:14:30+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=7a113800efe511f1a4ebdaf8b6678178&au=dcea8ba9e6e6433db2dd28f19b230fbd&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-04T13:20:30+00:00",
    "real_price": 2.48,
    "real_old": 5.79
   },
@@ -12018,8 +12089,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20469384&pno=1381530&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a4aafcaaefe411f1bc62663f1215a429&au=965de1d78dea46dfb53f3fc5b24ecd31&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-04T13:14:32+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20469384&pno=1381530&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=7b4e23b8efe511f18e102e118d245241&au=f136a11567fd4ac29f92b3cdd032f994&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-04T13:20:32+00:00",
    "real_price": 1.86,
    "real_old": 7.45
   },
@@ -12292,8 +12363,8 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=a60f15feefe411f188732e3af237f9f0&au=b05848f84aac4a769a0db020e338a1eb&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-04T13:14:34+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=7c949978efe511f1bf979e4b444afb61&au=10600e431ba54ea295e89930c61e1314&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-04T13:20:34+00:00",
    "real_price": 4.67,
    "real_old": 18.66
   },
@@ -13063,8 +13134,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20469384&pno=1381530&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a751736cefe411f19fbfd2d251f034d6&au=b912ee01f7bf4087b0589f3ee809356c&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-04T13:14:36+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20469384&pno=1381530&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=7db1f92cefe511f1a272663f1215a429&au=9e50378d835147fa867650db4e344ef6&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-04T13:20:36+00:00",
    "real_price": 1.86,
    "real_old": 7.45
   },
@@ -13240,8 +13311,8 @@
    "code": "ADLBM628",
    "code_until": null,
    "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20469156&tid=20469156&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a87d8366efe411f18358daf8b6678178&au=b202698d5e764567bff25ea7d2c07a89&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-04T13:14:38+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20469156&tid=20469156&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=7f0b3374efe511f18690ce551a93f6fc&au=0f94ec23baad4b91b19b3ec9d379cefd&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-04T13:20:38+00:00",
    "real_price": 4.99,
    "real_old": 9.99
   },
@@ -14093,8 +14164,8 @@
    "cat_label": "Computadoras",
    "prio": 1,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20468217&tid=20468217&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a9ab482cefe411f1b6e42e118d245241&au=4fa8fb8786b642aa99f35945cd7ae4b2&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-04T13:14:40+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20468217&tid=20468217&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=802c117eefe511f18c242e3af237f9f0&au=9ed76c50e5a64c02a0490a922c7bd4fa&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-04T13:20:40+00:00",
    "real_price": 4.99,
    "real_old": 9.99
   },
@@ -15723,27 +15794,36 @@
    "checked_at": "2026-12-04T04:04:41+00:00",
    "real_price": 150.0,
    "real_old": 340.0
-  },
-  {
-   "id": "tc7a7f98efe3",
-   "title": "LG gram Book Laptop: 14\" 1200p, Core 5 315, 8GB LPDDR5X, 256GB SSD $450 + Free S&H",
-   "price": 449.99,
-   "old_price": 799.99,
-   "store": "Best Buy",
-   "url": "https://slickdeals.net/f/20461602-lg-gram-book-14-1920x1200-ips-laptop-w-intel-core-5-315-8gb-ram-256gb-ssd-silver-449-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/1/7/2/2/9/6/4/300x300/22745742.thumb",
-   "posted": "2026-12-03T06:47:26+00:00",
-   "cat": "pc",
-   "cat_label": "Computadoras",
-   "prio": 1,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20461602&pno=1380999&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=23fb4ed8eee611f1b51852a09d9c9c5d&au=44ad4fd4554145e399a7e6e45bbd6887&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-03T06:52:44+00:00",
-   "real_price": 449.99,
-   "real_old": 799.99
   }
  ],
  "tech": [
+  {
+   "id": "t70c819e244d",
+   "title": "Apple AirPods 5 True Wireless Earbuds",
+   "price": 99.0,
+   "old_price": 129.0,
+   "store": "Amazon",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20473848&pno=1381722&prop=diavail-true%7Cdincp-1%7Cdinpd-4%7Cdipgavail-true&pv=78a48cb0efe511f192582a7f8eeb5b27&au=eeffa3899aab4b799c689253527c9092&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20473848&pno=1381722&prop=diavail-true%7Cdincp-1%7Cdinpd-4%7Cdipgavail-true&pv=78a48cb0efe511f192582a7f8eeb5b27&au=eeffa3899aab4b799c689253527c9092&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/8/6/6/3/0/300x300/22778184.thumb",
+   "posted": "2026-12-04T13:18:20+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "audio",
+   "cat_label": "Audio",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 99.0,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20473848&pno=1381722&prop=diavail-true%7Cdincp-1%7Cdinpd-4%7Cdipgavail-true&pv=78a48cb0efe511f192582a7f8eeb5b27&au=eeffa3899aab4b799c689253527c9092&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
   {
    "id": "tf29dbfd72a9",
    "title": "13\" Apple iPad Pro 256GB WiFi Ultra Retina XDR Display (M5) Tablet + Free S&H",
@@ -16311,8 +16391,8 @@
    "price": 2.48,
    "old_price": 5.79,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=a36f9adaefe411f1a966be08ba4d8ee9&au=0231d54ee60f4f7293e57464c4d2957a&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=a36f9adaefe411f1a966be08ba4d8ee9&au=0231d54ee60f4f7293e57464c4d2957a&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=7a113800efe511f1a4ebdaf8b6678178&au=dcea8ba9e6e6433db2dd28f19b230fbd&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=7a113800efe511f1a4ebdaf8b6678178&au=dcea8ba9e6e6433db2dd28f19b230fbd&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/1/5/9/4/1/5/9/300x300/22770513.thumb",
    "posted": "2026-12-04T02:43:34+00:00",
    "kind": "tech",
@@ -16328,7 +16408,7 @@
     {
      "store": "Amazon",
      "price": 2.48,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=a36f9adaefe411f1a966be08ba4d8ee9&au=0231d54ee60f4f7293e57464c4d2957a&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=7a113800efe511f1a4ebdaf8b6678178&au=dcea8ba9e6e6433db2dd28f19b230fbd&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -16743,8 +16823,8 @@
    "price": 4.67,
    "old_price": 18.66,
    "store": "Walmart",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=a60f15feefe411f188732e3af237f9f0&au=b05848f84aac4a769a0db020e338a1eb&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=a60f15feefe411f188732e3af237f9f0&au=b05848f84aac4a769a0db020e338a1eb&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=7c949978efe511f1bf979e4b444afb61&au=10600e431ba54ea295e89930c61e1314&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=7c949978efe511f1bf979e4b444afb61&au=10600e431ba54ea295e89930c61e1314&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/2/7/3/8/6/3/8/7/300x300/22768581.thumb",
    "posted": "2026-12-03T23:28:03+00:00",
    "kind": "tech",
@@ -16760,7 +16840,7 @@
     {
      "store": "Walmart",
      "price": 4.67,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=a60f15feefe411f188732e3af237f9f0&au=b05848f84aac4a769a0db020e338a1eb&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=7c949978efe511f1bf979e4b444afb61&au=10600e431ba54ea295e89930c61e1314&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -17649,8 +17729,8 @@
    "price": 4.99,
    "old_price": 9.99,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20469156&tid=20469156&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a87d8366efe411f18358daf8b6678178&au=b202698d5e764567bff25ea7d2c07a89&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20469156&tid=20469156&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a87d8366efe411f18358daf8b6678178&au=b202698d5e764567bff25ea7d2c07a89&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20469156&tid=20469156&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=7f0b3374efe511f18690ce551a93f6fc&au=0f94ec23baad4b91b19b3ec9d379cefd&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20469156&tid=20469156&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=7f0b3374efe511f18690ce551a93f6fc&au=0f94ec23baad4b91b19b3ec9d379cefd&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/1/1/9/6/7/1/6/300x300/22765395.thumb",
    "posted": "2026-12-03T19:02:56+00:00",
    "kind": "tech",
@@ -17666,7 +17746,7 @@
     {
      "store": "Amazon",
      "price": 4.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20469156&tid=20469156&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a87d8366efe411f18358daf8b6678178&au=b202698d5e764567bff25ea7d2c07a89&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20469156&tid=20469156&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=7f0b3374efe511f18690ce551a93f6fc&au=0f94ec23baad4b91b19b3ec9d379cefd&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18264,8 +18344,8 @@
    "price": 4.99,
    "old_price": 9.99,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20468217&tid=20468217&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a9ab482cefe411f1b6e42e118d245241&au=4fa8fb8786b642aa99f35945cd7ae4b2&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20468217&tid=20468217&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a9ab482cefe411f1b6e42e118d245241&au=4fa8fb8786b642aa99f35945cd7ae4b2&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20468217&tid=20468217&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=802c117eefe511f18c242e3af237f9f0&au=9ed76c50e5a64c02a0490a922c7bd4fa&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20468217&tid=20468217&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=802c117eefe511f18c242e3af237f9f0&au=9ed76c50e5a64c02a0490a922c7bd4fa&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/6/7/9/8/5/300x300/22762779.thumb",
    "posted": "2026-12-03T16:15:11+00:00",
    "kind": "tech",
@@ -18281,7 +18361,7 @@
     {
      "store": "Amazon",
      "price": 4.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20468217&tid=20468217&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a9ab482cefe411f1b6e42e118d245241&au=4fa8fb8786b642aa99f35945cd7ae4b2&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20468217&tid=20468217&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=802c117eefe511f18c242e3af237f9f0&au=9ed76c50e5a64c02a0490a922c7bd4fa&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18926,34 +19006,7 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20466807&tid=20466807&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=6464bbeeef2c11f1a0bf826433ab26c8&au=ed8bad60df234c69a22b47d43fde1b9b&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
-  },
-  {
-   "id": "tf38e76226fc",
-   "title": "Logitech PRO X SUPERLIGHT Lightweight Wireless Optical Gaming Mouse with HERO 25K Sensor - Black",
-   "price": 64.99,
-   "old_price": 146.0,
-   "store": "Best Buy",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20466780&tid=20466780&prop=diavail-true%7Cdincp-1%7Cdinpd-20%7Cdipgavail-true&pv=42b76a50ef4011f18140aa81fc341b5a&au=0b8d9958ab0147b3a0437eab72243df4&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20466780&tid=20466780&prop=diavail-true%7Cdincp-1%7Cdinpd-20%7Cdipgavail-true&pv=42b76a50ef4011f18140aa81fc341b5a&au=0b8d9958ab0147b3a0437eab72243df4&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/2/1/9/3/4/6/6/300x300/22758906.thumb",
-   "posted": "2026-12-03T11:23:58+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "net",
-   "cat_label": "Redes y accesorios",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Best Buy",
-     "price": 64.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20466780&tid=20466780&prop=diavail-true%7Cdincp-1%7Cdinpd-20%7Cdipgavail-true&pv=42b76a50ef4011f18140aa81fc341b5a&au=0b8d9958ab0147b3a0437eab72243df4&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
   }
  ],
- "updated": "2026-12-04T13:15:25+00:00"
+ "updated": "2026-12-04T13:21:30+00:00"
 }
