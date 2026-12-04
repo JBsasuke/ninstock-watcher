@@ -847,10 +847,11 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20472498&tid=20472498&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=27f2aaf8efd211f188bf165eb233f407&au=0785574187524d368ce363af050f9061&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-04T17:06:14+00:00",
+   "checked_at": "2026-12-04T23:08:38+00:00",
    "real_price": 15.0,
    "real_old": 19.99,
-   "category_ok": true
+   "category_ok": true,
+   "expired": true
   },
   {
    "id": "e9d87cef174f",
@@ -1036,7 +1037,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20469618&tid=20469618&prop=diavail-true%7Cdincp-0%7Cdinpd-10%7Cdipgavail-true&pv=e7d30eaaef5811f1b30a9a687115e139&au=be95027340c14815adde3a44e3301c76&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-04T21:05:50+00:00",
+   "checked_at": "2026-12-04T23:08:40+00:00",
    "real_price": 11.99,
    "real_old": 25.99,
    "category_ok": true
@@ -1057,7 +1058,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20469618&tid=20469618&prop=diavail-true%7Cdincp-0%7Cdinpd-10%7Cdipgavail-true&pv=e91e42f2ef5811f18602b6dee47f76be&au=979c5b591cf54451ab9b75f0395accbd&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-04T21:05:53+00:00",
+   "checked_at": "2026-12-04T23:08:42+00:00",
    "real_price": 11.99,
    "real_old": 25.99,
    "category_ok": true
@@ -11531,8 +11532,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20476755&tid=20476755&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=1e704e8af03711f1b74d1e787f0fbcfa&au=47cb12c1fd2841b8a24b6d577536b769&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-04T23:04:55+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20476755&tid=20476755&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=c730745af03711f181ed0e9c92e1dcd4&au=87a2a4dd2e7c4ce3a38f176e6badf0e6&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-04T23:09:38+00:00",
    "real_price": 1.97,
    "real_old": 4.97
   },
@@ -12140,8 +12141,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20461512&pno=1381797&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=1fac2fa8f03711f1a2f536e086419533&au=22e4b84516e545b8b2fe67e7622575a1&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-04T23:04:57+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20461512&pno=1381797&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=c88fc3dcf03711f1a64e0a2f853a0646&au=5f513a9426854ff99aa547c91f21c701&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-04T23:09:40+00:00",
    "real_price": 4.99,
    "real_old": 13.99
   },
@@ -12336,7 +12337,7 @@
    "prio": 20,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/158063228",
-   "checked_at": "2026-12-04T23:04:59+00:00",
+   "checked_at": "2026-12-04T23:09:43+00:00",
    "real_price": 3.64,
    "real_old": 14.57
   },
@@ -13485,6 +13486,24 @@
    "real_old": 949.99
   },
   {
+   "id": "t7d4e367e56a",
+   "title": "TCL - 55\" Class M8LF Series 4K UHD HDR Mini LED Smart TV with Fire TV (2026) $329.99",
+   "price": 137.0,
+   "old_price": 138.0,
+   "store": "Best Buy",
+   "url": "https://slickdeals.net/f/20472417-tcl-55-class-m8lf-series-4k-uhd-hdr-mini-led-smart-tv-with-fire-tv-2026-329-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/1/8/2/8/3/4/300x300/22773105.thumb",
+   "posted": "2026-12-04T06:00:49+00:00",
+   "cat": "tv",
+   "cat_label": "Televisores",
+   "prio": 3,
+   "refurb": false,
+   "checked_at": "2026-12-04T23:09:45+00:00",
+   "real_price": 137.0,
+   "real_old": 138.0,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20472417&tid=20472417&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=cb2035d2f03711f1a3e33a3451fe6988&au=bf0a04dc0b1c43e4ab09f1c7cdc33329&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "td857df066a7",
    "title": "AirPods 5 True Wireless Active Noise Cancelling Earbuds $99",
    "price": 99.0,
@@ -13735,8 +13754,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=221d7210f03711f1914c2208586944fc&au=62635c3d12c54aaaa4c3dbb79efa4174&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-04T23:05:01+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=cc55479ef03711f1bc46ea7bf87126ec&au=95a72cd604e840a9b45b755f9b40ac34&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-04T23:09:47+00:00",
    "real_price": 2.48,
    "real_old": 5.79
   },
@@ -14177,8 +14196,8 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=237c9a96f03711f19a220a2f853a0646&au=ffa695787d3843b0bbaf835bb63c09cc&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-04T23:05:04+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=cd822c90f03711f188fee6c96d0a0653&au=a86a2302462846838e3eb2d246fdb50e&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-04T23:09:49+00:00",
    "real_price": 4.67,
    "real_old": 18.66
   },
@@ -15141,8 +15160,8 @@
    "code": "ADLBM628",
    "code_until": null,
    "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20469156&tid=20469156&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=24e103b8f03711f1ba536652a227e87e&au=1219c4e4e8d64595993fb81ede28f5d2&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-04T23:05:06+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20469156&tid=20469156&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=cea1bdb6f03711f1851de6c96d0a0653&au=b41bbcb7e693422d966424554f710340&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-04T23:09:50+00:00",
    "real_price": 4.99,
    "real_old": 9.99
   },
@@ -15781,27 +15800,6 @@
    "checked_at": "2026-12-04T02:47:07+00:00",
    "real_price": 24.98,
    "real_old": 34.98
-  },
-  {
-   "id": "te96f9ad1582",
-   "title": "ECO-WORTHY Off-Grid 48V 100AH Home Server Rack Battery + 5kW Inverter Charger $1019.80 + Free S&H",
-   "price": 1018.0,
-   "old_price": 1800.0,
-   "store": "AliExpress",
-   "url": "https://slickdeals.net/f/20460177-eco-worthy-off-grid-home-power-bundle-5kw-inverter-w-48v-100ah-server-rack-battery-10ms-ups-1049-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/3/5/0/6/0/300x300/22741578.thumb",
-   "posted": "2026-12-03T16:45:48+00:00",
-   "cat": "net",
-   "cat_label": "Redes y accesorios",
-   "prio": 7,
-   "refurb": false,
-   "code": "USBF150",
-   "code_until": null,
-   "promo": null,
-   "checked_at": "2026-12-03T16:48:58+00:00",
-   "real_price": 1018.0,
-   "real_old": 1800.0,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AliExpress&sdtid=20460177&pno=1381236&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=6edea7f8ef3911f1975fee4677c52930&au=ca6a214da6fe47d6966a7c0568119499&action_source=Deal+Details+-+Sticky+Bar+CTA"
   }
  ],
  "tech": [
@@ -17873,6 +17871,33 @@
    ]
   },
   {
+   "id": "t7d4e367e56a",
+   "title": "TCL - 55\" Class M8LF Series 4K UHD HDR Mini LED Smart TV with Fire TV (2026)",
+   "price": 137.0,
+   "old_price": 138.0,
+   "store": "Best Buy",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20472417&tid=20472417&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=cb2035d2f03711f1a3e33a3451fe6988&au=bf0a04dc0b1c43e4ab09f1c7cdc33329&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20472417&tid=20472417&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=cb2035d2f03711f1a3e33a3451fe6988&au=bf0a04dc0b1c43e4ab09f1c7cdc33329&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/1/8/2/8/3/4/300x300/22773105.thumb",
+   "posted": "2026-12-04T06:00:49+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "tv",
+   "cat_label": "Televisores",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Best Buy",
+     "price": 137.0,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20472417&tid=20472417&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=cb2035d2f03711f1a3e33a3451fe6988&au=bf0a04dc0b1c43e4ab09f1c7cdc33329&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
+  {
    "id": "td857df066a7",
    "title": "AirPods 5 True Wireless Active Noise Cancelling Earbuds",
    "price": 99.0,
@@ -18061,8 +18086,8 @@
    "price": 2.48,
    "old_price": 5.79,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=221d7210f03711f1914c2208586944fc&au=62635c3d12c54aaaa4c3dbb79efa4174&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=221d7210f03711f1914c2208586944fc&au=62635c3d12c54aaaa4c3dbb79efa4174&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=cc55479ef03711f1bc46ea7bf87126ec&au=95a72cd604e840a9b45b755f9b40ac34&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=cc55479ef03711f1bc46ea7bf87126ec&au=95a72cd604e840a9b45b755f9b40ac34&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/1/5/9/4/1/5/9/300x300/22770513.thumb",
    "posted": "2026-12-04T02:43:34+00:00",
    "kind": "tech",
@@ -18078,7 +18103,7 @@
     {
      "store": "Amazon",
      "price": 2.48,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=221d7210f03711f1914c2208586944fc&au=62635c3d12c54aaaa4c3dbb79efa4174&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=cc55479ef03711f1bc46ea7bf87126ec&au=95a72cd604e840a9b45b755f9b40ac34&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18574,8 +18599,8 @@
    "price": 4.67,
    "old_price": 18.66,
    "store": "Walmart",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=237c9a96f03711f19a220a2f853a0646&au=ffa695787d3843b0bbaf835bb63c09cc&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=237c9a96f03711f19a220a2f853a0646&au=ffa695787d3843b0bbaf835bb63c09cc&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=cd822c90f03711f188fee6c96d0a0653&au=a86a2302462846838e3eb2d246fdb50e&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=cd822c90f03711f188fee6c96d0a0653&au=a86a2302462846838e3eb2d246fdb50e&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/2/7/3/8/6/3/8/7/300x300/22768581.thumb",
    "posted": "2026-12-03T23:28:03+00:00",
    "kind": "tech",
@@ -18591,7 +18616,7 @@
     {
      "store": "Walmart",
      "price": 4.67,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=237c9a96f03711f19a220a2f853a0646&au=ffa695787d3843b0bbaf835bb63c09cc&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=cd822c90f03711f188fee6c96d0a0653&au=a86a2302462846838e3eb2d246fdb50e&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18987,34 +19012,7 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20469756&tid=20469756&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=f799f718ef8a11f1b1892a7a980f8b0d&au=1a4232f831054aff94e18789385cf7ea&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
-  },
-  {
-   "id": "t1bd0d1a5733",
-   "title": "FLEX 24V Brushless Cordless 1/2\" 1150 ft-lbs Impact Wrench Kit Battery & Charger + Free S&H",
-   "price": 166.0,
-   "old_price": 225.0,
-   "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20449452&pno=1381374&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=320cb316ef5b11f1bccf9a687115e139&au=7d533550f79949efb8666608315ddf82&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20449452&pno=1381374&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=320cb316ef5b11f1bccf9a687115e139&au=7d533550f79949efb8666608315ddf82&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/2/1/6/8/2/2/0/300x300/22716138.thumb",
-   "posted": "2026-12-03T20:49:28+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "net",
-   "cat_label": "Redes y accesorios",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 166.0,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20449452&pno=1381374&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=320cb316ef5b11f1bccf9a687115e139&au=7d533550f79949efb8666608315ddf82&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
   }
  ],
- "updated": "2026-12-04T23:05:51+00:00"
+ "updated": "2026-12-04T23:10:34+00:00"
 }
