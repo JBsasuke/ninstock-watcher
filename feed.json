@@ -532,7 +532,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20473533&tid=20473533&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=f268a850efc311f1a83692f76149e3a2&au=dd8a474bd6814a1490a6b3ed2de639e6&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-04T15:21:17+00:00",
+   "checked_at": "2026-12-04T21:24:54+00:00",
    "real_price": 17.97,
    "real_old": 140.0,
    "category_ok": true
@@ -10602,8 +10602,8 @@
     {
      "store": "Amazon",
      "url": "https://www.amazon.com/dp/B0HJ6F8L6V",
-     "status": "disponible",
-     "since": "2026-12-04T21:18:47+00:00"
+     "status": "agotado",
+     "since": "2026-12-04T21:27:28+00:00"
     },
     {
      "store": "Walmart",
@@ -11329,6 +11329,24 @@
  ],
  "raw_tech": [
   {
+   "id": "t3d28e5b0d97",
+   "title": "15-pc GEARWRENCH Ratcheting Serpentine Belt Tool Set $34 + Free S&H",
+   "price": 34.07,
+   "old_price": 53.97,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20466630-34-07-15-piece-gearwrench-ratcheting-serpentine-belt-tool-set-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/22758552.thumb",
+   "posted": "2026-12-04T21:21:51+00:00",
+   "cat": "home",
+   "cat_label": "Hogar",
+   "prio": 20,
+   "refurb": false,
+   "checked_at": "2026-12-04T21:25:48+00:00",
+   "real_price": 34.07,
+   "real_old": 53.97,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20466630&pno=1381896&prop=diavail-true%7Cdincp-0%7Cdinpd-14%7Cdipgavail-true&pv=4599a564f02911f183273ebfc6d58fea&au=edf947a6582c44ee8ae6524b1e482050&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "t6d1de744147",
    "title": "Milwaukee M18 TOP-OFF 175W Power Supply, XC6.0 Starter Kit & Wall Adapter Bundle $209 + Free S&H",
    "price": 209.0,
@@ -11359,10 +11377,10 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "checked_at": "2026-12-04T21:21:07+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20476755&tid=20476755&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=46c8e576f02911f1bdad2a13fec6bde8&au=8aa026043a7f42babbf361d3fee69d42&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-04T21:25:50+00:00",
    "real_price": 1.97,
-   "real_old": 4.97,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20476755&tid=20476755&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=9e11603ef02811f18848465b2e5df337&au=0228facc76ad47f786b3703fbe9a9b91&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_old": 4.97
   },
   {
    "id": "tb889fa8242d",
@@ -11951,8 +11969,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20461512&pno=1381797&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=9f64dda8f02811f19934f6746466fa5f&au=551d024ef80942d39b29b4bd832af24a&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-04T21:21:09+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20461512&pno=1381797&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=47ece8daf02911f1a312963eada59737&au=386c5f3519214b4da0ba0fe5be08db41&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-04T21:25:52+00:00",
    "real_price": 4.99,
    "real_old": 13.99
   },
@@ -12147,7 +12165,7 @@
    "prio": 20,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/158063228",
-   "checked_at": "2026-12-04T21:21:11+00:00",
+   "checked_at": "2026-12-04T21:25:54+00:00",
    "real_price": 3.64,
    "real_old": 14.57
   },
@@ -12171,6 +12189,27 @@
    "checked_at": "2026-12-04T16:00:43+00:00",
    "real_price": 134.99,
    "real_old": 379.99
+  },
+  {
+   "id": "t786ef779367",
+   "title": "Kids Snow Boots for Girls & Boys $19.49 w/ Promo Code + Free Shipping w/ Prime or on $35+",
+   "price": 19.49,
+   "old_price": 38.99,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20474835-kids-snow-boots-for-girls-boys-19-49-w-promo-code-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/2/3/4/4/9/300x300/22779783.thumb",
+   "posted": "2026-12-04T14:49:54+00:00",
+   "cat": "home",
+   "cat_label": "Hogar",
+   "prio": 20,
+   "refurb": false,
+   "code": "GSNBOOTS",
+   "code_until": null,
+   "promo": null,
+   "checked_at": "2026-12-04T21:25:56+00:00",
+   "real_price": 19.49,
+   "real_old": 38.99,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20474835&tid=20474835&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=4a979b48f02911f1a9241e976cc1cfe9&au=3b771be693e2444c82e09ee6765e0d5d&action_source=Deal+Details+-+Sticky+Bar+CTA"
   },
   {
    "id": "t8f37235fbfe",
@@ -12457,6 +12496,24 @@
    "real_price": 99.0
   },
   {
+   "id": "tbd261eb79e4",
+   "title": "$50.45 | OtterBox 140W Multi-Device Wall Charger w/ 4 Ports at Amazon",
+   "price": 50.45,
+   "old_price": 119.99,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20473809-50-45-otterbox-140w-multi-device-wall-charger-w-4-ports-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/22777389.thumb",
+   "posted": "2026-12-04T11:08:43+00:00",
+   "cat": "net",
+   "cat_label": "Redes y accesorios",
+   "prio": 7,
+   "refurb": false,
+   "checked_at": "2026-12-04T21:25:58+00:00",
+   "real_price": 50.45,
+   "real_old": 119.99,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20473809&tid=20473809&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=4bc35ab6f02911f1bf28f6746466fa5f&au=30f98750f4ef4a0682f50163c4ad17e6&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "t02e98226f34",
    "title": "$8.62* | 6-Cup Imusa USA Aluminum Stovetop Espresso and Coffee Maker (Silver) at Amazon",
    "price": 8.62,
@@ -12601,6 +12658,24 @@
    "real_old": 359.0
   },
   {
+   "id": "t052f47cbe63",
+   "title": "$749* | ECOVACS DEEBOT X12 OMNICYCLONE Robot Vacuum and Mop at Amazon",
+   "price": 749.0,
+   "old_price": 1499.99,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20473458-749-ecovacs-deebot-x12-omnicyclone-robot-vacuum-and-mop-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/22776294.thumb",
+   "posted": "2026-12-04T08:56:25+00:00",
+   "cat": "home",
+   "cat_label": "Hogar",
+   "prio": 20,
+   "refurb": false,
+   "checked_at": "2026-12-04T21:26:00+00:00",
+   "real_price": 749.0,
+   "real_old": 1499.99,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20473458&tid=20473458&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-false&pv=4cf6104af02911f1aa453ebfc6d58fea&au=9c3539533c194e378dd12eb0db83b09d&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "t1974bb967e8",
    "title": "[Prime] $457.49* | Refurb: 49mm Apple Watch Ultra 3 GPS + Cellular Smartwatch at Amazon",
    "price": 457.49,
@@ -12617,6 +12692,24 @@
    "checked_at": "2026-12-04T14:21:57+00:00",
    "real_price": 457.49,
    "real_old": 607.99
+  },
+  {
+   "id": "td2aecc5e740",
+   "title": "$449* | DeWALT 12\" Double Bevel Sliding Compound Miter Saw w/ Blade Wrench & Dust Bag at Amazon",
+   "price": 449.0,
+   "old_price": 649.0,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20473446-449-dewalt-12-double-bevel-sliding-compound-miter-saw-w-blade-wrench-dust-bag-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/22776258.thumb",
+   "posted": "2026-12-04T08:55:16+00:00",
+   "cat": "home",
+   "cat_label": "Hogar",
+   "prio": 20,
+   "refurb": false,
+   "checked_at": "2026-12-04T21:26:03+00:00",
+   "real_price": 449.0,
+   "real_old": 649.0,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20473446&tid=20473446&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=4e245feef02911f191b0b6e928145ca9&au=e02f60d81e274c32b2dbce9d932bbf68&action_source=Deal+Details+-+Sticky+Bar+CTA"
   },
   {
    "id": "t813cda1fdf9",
@@ -13324,8 +13417,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=a245fd2cf02811f1bba156735f278d06&au=7913364e65274a328d47eb66a28737ef&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-04T21:21:14+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=501ed37ef02911f1ba4c1e976cc1cfe9&au=d13e9898ed424f0aa76587352e99a5e2&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-04T21:26:05+00:00",
    "real_price": 2.48,
    "real_old": 5.79
   },
@@ -13748,8 +13841,8 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=a385eb16f02811f183e98617159f3687&au=92b8dc515ece4099bf136b048e460f7e&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-04T21:21:16+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=51a48b80f02911f1ad03963eada59737&au=74ec4ed116dd448f8552e637614cf4a1&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-04T21:26:08+00:00",
    "real_price": 4.67,
    "real_old": 18.66
   },
@@ -14712,8 +14805,8 @@
    "code": "ADLBM628",
    "code_until": null,
    "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20469156&tid=20469156&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a4c7947af02811f1bf46a21c601cadda&au=a31133700d0e45d296c62584f36c58b1&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-04T21:21:18+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20469156&tid=20469156&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=52e56fdcf02911f192ba224762f5d6dc&au=71b0a8276faf4d2b9a30a12554802935&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-04T21:26:10+00:00",
    "real_price": 4.99,
    "real_old": 9.99
   },
@@ -15387,7 +15480,7 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
-   "code": "USBF150",
+   "code": "BFDEAL180",
    "code_until": null,
    "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AliExpress&sdtid=20460177&pno=1381236&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=1c8dd6daef3a11f1be8cfac5ad829fb2&au=ecd3743b44e04f079f0d706d1a7c25ff&action_source=Deal+Details+-+Sticky+Bar+CTA",
@@ -15621,8 +15714,8 @@
    "cat_label": "Computadoras",
    "prio": 1,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20468217&tid=20468217&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a64f8f64f02811f1a740827702474db3&au=82857e8fe3314c77af19980bf349ddaa&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-04T21:21:21+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20468217&tid=20468217&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=542cc796f02911f1a13c26ce5ca92a0e&au=64e20098752647b191311531ac2b345a&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-04T21:26:12+00:00",
    "real_price": 4.99,
    "real_old": 9.99
   },
@@ -15717,102 +15810,6 @@
    "checked_at": "2026-12-03T16:53:52+00:00",
    "real_price": 56.5,
    "real_old": 139.0
-  },
-  {
-   "id": "t01d141bd2f9",
-   "title": "Prettycare Upright Stick Cordless Vacuum Cleaner, 30Kpa 40min 6-in-1 with 7-Stage Filtration $48.69 + Free Shipping",
-   "price": 48.69,
-   "old_price": 139.98,
-   "store": "Walmart",
-   "url": "https://slickdeals.net/f/20468070-prettycare-upright-stick-cordless-vacuum-cleaner-30kpa-40min-6-in-1-with-7-stage-filtration-48-69-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/6/7/9/8/5/300x300/22762281.thumb",
-   "posted": "2026-12-03T15:54:56+00:00",
-   "cat": "home",
-   "cat_label": "Hogar",
-   "prio": 20,
-   "refurb": false,
-   "store_url": "https://www.walmart.com/ip/19621706300",
-   "checked_at": "2026-12-04T17:17:03+00:00",
-   "real_price": 48.69,
-   "real_old": 139.98
-  },
-  {
-   "id": "t4a7d36504c0",
-   "title": "LISEN 154W 3-Port USB-C Car Charger w/ Built-In 100W Retractable Cable $17.99 + Free Shipping w/ Prime or on $35+",
-   "price": 17.99,
-   "old_price": 39.99,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20468013-lisen-154w-3-port-usb-c-car-charger-w-built-in-100w-retractable-cable-17-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/3/3/7/1/0/1/3/4/300x300/22762104.thumb",
-   "posted": "2026-12-03T15:45:56+00:00",
-   "cat": "net",
-   "cat_label": "Redes y accesorios",
-   "prio": 7,
-   "refurb": false,
-   "code": "7UVZQUVK",
-   "code_until": null,
-   "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20468013&tid=20468013&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=4aed6952ef5611f196a7ce7bc8291f7b&au=e8f8835b5783422a802662cc76196b42&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-03T20:15:33+00:00",
-   "real_price": 17.99,
-   "real_old": 39.99
-  },
-  {
-   "id": "tca6e562a539",
-   "title": "Tapo 2K QHD ColorPro Wi-Fi Outdoor PoE Plug-In Security Camera $50 + Free S&H",
-   "price": 49.99,
-   "old_price": 74.99,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20466132-49-99-tapo-2k-qhd-colorpro-wi-fi-outdoor-poe-plug-in-security-camera-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/22757232.thumb",
-   "posted": "2026-12-03T15:42:14+00:00",
-   "cat": "home",
-   "cat_label": "Hogar",
-   "prio": 20,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20466132&pno=1381191&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=f5dd4c5eef3011f1887c1ecc0a86c091&au=9a93885d17b84a06a9a7e529f62aede0&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-03T15:48:19+00:00",
-   "real_price": 49.99,
-   "real_old": 74.99
-  },
-  {
-   "id": "t9a87a1892d5",
-   "title": "Minthouz 5-in-1 USB-C Hub w/ 4K@60Hz HDMI, 125W PD & 10Gbps Data Transfer $12.99 + Free Shipping w/ Prime or on $35+",
-   "price": 12.99,
-   "old_price": 29.99,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20467926-minthouz-5-in-1-usb-c-hub-w-4k-60hz-hdmi-125w-pd-10gbps-data-transfer-12-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/3/3/7/1/0/1/3/4/300x300/22761834.thumb",
-   "posted": "2026-12-03T15:34:05+00:00",
-   "cat": "net",
-   "cat_label": "Redes y accesorios",
-   "prio": 7,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20467926&tid=20467926&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=5b08d610ef7811f1a08c2e118d245241&au=890ded8c224e41d6a00af528ee96aa7c&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-04T00:19:23+00:00",
-   "real_price": 12.99,
-   "real_old": 29.99
-  },
-  {
-   "id": "t39c121494b4",
-   "title": "Open Box: DJI Osmo Mobile 7 3-Axis Smartphone Gimbal with Built-in Tripod $39.9 + Free Shipping",
-   "price": 39.9,
-   "old_price": 59.0,
-   "store": "AliExpress",
-   "url": "https://slickdeals.net/f/20467899-open-box-dji-osmo-mobile-7-3-axis-smartphone-gimbal-with-built-in-tripod-39-9-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/9/8/6/1/7/8/300x300/22761678.thumb",
-   "posted": "2026-12-03T15:27:05+00:00",
-   "cat": "tablet",
-   "cat_label": "Tablets y teléfonos",
-   "prio": 5,
-   "refurb": true,
-   "code": "JJX08G",
-   "code_until": null,
-   "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AliExpress&sdtid=20467899&tid=20467899&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=907beac2efb311f1bfdceafba4afdd61&au=d3ebdb01956847099e3e5c3f2bba5811&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-04T07:23:13+00:00",
-   "real_price": 39.9,
-   "real_old": 59.0
   }
  ],
  "tech": [
@@ -16999,6 +16996,33 @@
    ]
   },
   {
+   "id": "tbd261eb79e4",
+   "title": "OtterBox 140W Multi-Device Wall Charger",
+   "price": 50.45,
+   "old_price": 119.99,
+   "store": "Amazon",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20473809&tid=20473809&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=4bc35ab6f02911f1bf28f6746466fa5f&au=30f98750f4ef4a0682f50163c4ad17e6&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20473809&tid=20473809&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=4bc35ab6f02911f1bf28f6746466fa5f&au=30f98750f4ef4a0682f50163c4ad17e6&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/22777389.thumb",
+   "posted": "2026-12-04T11:08:43+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "net",
+   "cat_label": "Redes y accesorios",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 50.45,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20473809&tid=20473809&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=4bc35ab6f02911f1bf28f6746466fa5f&au=30f98750f4ef4a0682f50163c4ad17e6&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
+  {
    "id": "t6e27aeb5a89",
    "title": "BOSCH RBS015MBS 15-Piece Carbide-Tipped Wood Router Bits Set",
    "price": 69.99,
@@ -17721,8 +17745,8 @@
    "price": 2.48,
    "old_price": 5.79,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=a245fd2cf02811f1bba156735f278d06&au=7913364e65274a328d47eb66a28737ef&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=a245fd2cf02811f1bba156735f278d06&au=7913364e65274a328d47eb66a28737ef&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=501ed37ef02911f1ba4c1e976cc1cfe9&au=d13e9898ed424f0aa76587352e99a5e2&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=501ed37ef02911f1ba4c1e976cc1cfe9&au=d13e9898ed424f0aa76587352e99a5e2&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/1/5/9/4/1/5/9/300x300/22770513.thumb",
    "posted": "2026-12-04T02:43:34+00:00",
    "kind": "tech",
@@ -17738,7 +17762,7 @@
     {
      "store": "Amazon",
      "price": 2.48,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=a245fd2cf02811f1bba156735f278d06&au=7913364e65274a328d47eb66a28737ef&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=501ed37ef02911f1ba4c1e976cc1cfe9&au=d13e9898ed424f0aa76587352e99a5e2&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18207,8 +18231,8 @@
    "price": 4.67,
    "old_price": 18.66,
    "store": "Walmart",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=a385eb16f02811f183e98617159f3687&au=92b8dc515ece4099bf136b048e460f7e&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=a385eb16f02811f183e98617159f3687&au=92b8dc515ece4099bf136b048e460f7e&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=51a48b80f02911f1ad03963eada59737&au=74ec4ed116dd448f8552e637614cf4a1&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=51a48b80f02911f1ad03963eada59737&au=74ec4ed116dd448f8552e637614cf4a1&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/2/7/3/8/6/3/8/7/300x300/22768581.thumb",
    "posted": "2026-12-03T23:28:03+00:00",
    "kind": "tech",
@@ -18224,7 +18248,7 @@
     {
      "store": "Walmart",
      "price": 4.67,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=a385eb16f02811f183e98617159f3687&au=92b8dc515ece4099bf136b048e460f7e&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=51a48b80f02911f1ad03963eada59737&au=74ec4ed116dd448f8552e637614cf4a1&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18998,34 +19022,7 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20469342&tid=20469342&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=2aaa36aaef7111f1b34a6ac1f34939a5&au=0b72d2abd99d4d53b10be735d855ef6b&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
-  },
-  {
-   "id": "tfadf4441b84",
-   "title": "Turtle Beach Recon 50 Wired Gaming Headset",
-   "price": 19.88,
-   "old_price": 27.99,
-   "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20469330&tid=20469330&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=a21cdee4ef8b11f1884a123ab5ba4de9&au=b43a6f08df8a4242bf5e82fc09318da7&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20469330&tid=20469330&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=a21cdee4ef8b11f1884a123ab5ba4de9&au=b43a6f08df8a4242bf5e82fc09318da7&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/3/0/4/6/9/4/2/0/300x300/22765782.thumb",
-   "posted": "2026-12-03T19:31:04+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "audio",
-   "cat_label": "Audio",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 19.88,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20469330&tid=20469330&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=a21cdee4ef8b11f1884a123ab5ba4de9&au=b43a6f08df8a4242bf5e82fc09318da7&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
   }
  ],
- "updated": "2026-12-04T21:22:06+00:00"
+ "updated": "2026-12-04T21:28:24+00:00"
 }
