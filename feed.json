@@ -1109,7 +1109,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20473533&tid=20473533&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=5b52fde4f02c11f19e4a8a3d549a7173&au=fdc4a8da94d04d3db60d39f117b3996c&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-05T15:53:13+00:00",
+   "checked_at": "2026-12-05T21:54:04+00:00",
    "real_price": 17.97,
    "real_old": 140.0,
    "category_ok": true
@@ -2831,7 +2831,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Retailer&sdtid=20461239&tid=20461239&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=16ab4b42ee6511f1996acef8b6428989&au=e91c70271ccc4896bb054ebfcb8fae60&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-05T15:53:16+00:00",
+   "checked_at": "2026-12-05T21:54:06+00:00",
    "real_price": 47.99,
    "real_old": 79.99,
    "category_ok": false
@@ -2852,7 +2852,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Retailer&sdtid=20461239&tid=20461239&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=17efd96eee6511f1ac974e026913e2b4&au=298ad242037f47a5b940fe790c2b80f4&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-05T15:53:18+00:00",
+   "checked_at": "2026-12-05T21:54:08+00:00",
    "real_price": 47.99,
    "real_old": 79.99,
    "category_ok": false
@@ -11247,6 +11247,42 @@
  ],
  "raw_tech": [
   {
+   "id": "t36dca64b5e2",
+   "title": "262-Pc CRAFTSMAN VERSASTACK Metric & SAE Mechanics Tool Set w/ Hard Case $129 + Free S&H",
+   "price": 129.0,
+   "old_price": 269.0,
+   "store": "Lowe's",
+   "url": "https://slickdeals.net/f/20481399-craftsman-versastack-262-piece-mechanics-tool-set-w-hard-case-129-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/4/8/2/3/7/7/300x300/22800210.thumb",
+   "posted": "2026-12-05T21:52:57+00:00",
+   "cat": "home",
+   "cat_label": "Hogar",
+   "prio": 20,
+   "refurb": false,
+   "checked_at": "2026-12-05T21:55:00+00:00",
+   "real_price": 129.0,
+   "real_old": 269.0,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Lowe%27s&sdtid=20481399&pno=1382439&prop=diavail-true%7Cdincp-1%7Cdinpd-20%7Cdipgavail-true&pv=844dd492f0f611f199cfaeb5be1bb417&au=c196cb2c34f64dd08bb23687adfed813&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
+   "id": "tec09ed9ad87",
+   "title": "3.1 Cu. Ft. Galanz Compact Mini Fridge w/ Freezer (Stainless Steel) $98 + Free S&H",
+   "price": 98.0,
+   "old_price": 174.0,
+   "store": "Walmart",
+   "url": "https://slickdeals.net/f/20463408-galanz-3-1-cu-ft-two-door-mini-fridge-w-top-mount-freezer-stainless-steel-98-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/2/7/3/8/6/3/8/7/300x300/22750419.thumb",
+   "posted": "2026-12-05T21:49:46+00:00",
+   "cat": "home",
+   "cat_label": "Hogar",
+   "prio": 20,
+   "refurb": false,
+   "checked_at": "2026-12-05T21:55:03+00:00",
+   "real_price": 98.0,
+   "real_old": 174.0,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20463408&pno=1382436&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=858f6a5af0f611f1a733e211a42a8bf1&au=2a2cbbe8ce9649c9ab7d01065118d470&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "t6d8bdab88bc",
    "title": "CyberPowerPC Gamer Supreme Gaming PC: Ryzen 7 9700F, RX 9060 XT, 16GB DDR5, 1TB $1249 + Free S&H",
    "price": 1249.0,
@@ -11277,10 +11313,10 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
+   "store_url": "https://www.walmart.com/ip/21010656334",
    "checked_at": "2026-12-05T21:50:26+00:00",
    "real_price": 329.0,
-   "real_old": 499.0,
-   "store_url": "https://www.walmart.com/ip/21010656334"
+   "real_old": 499.0
   },
   {
    "id": "tc13de8df94f",
@@ -13218,8 +13254,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20476755&pno=1382040&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=e294b210f0f511f1bcd0aede3407d2f2&au=47028c3318c64dafb27b935b3491e050&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-05T21:50:29+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20476755&pno=1382040&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=875e6cb4f0f611f1936f4a64bcb00a53&au=e0f8c360b2974c2ebcde76ca7964e75c&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-05T21:55:05+00:00",
    "real_price": 1.97,
    "real_old": 4.97
   },
@@ -14172,8 +14208,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20476755&pno=1382040&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=e3dac2aef0f511f1b23a6ed9a11098c0&au=6af61b87dcfd4865827ade44f82c2ba6&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-05T21:50:30+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20476755&pno=1382040&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=88a2c552f0f611f1a49e6ed9a11098c0&au=811878c415b24c15beff6ad7bdbf2145&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-05T21:55:07+00:00",
    "real_price": 1.97,
    "real_old": 4.97
   },
@@ -15011,8 +15047,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20461512&pno=1381797&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=e4f6e924f0f511f1a8947ebe9e028237&au=fac47946ce274fb48ff3a36317004da2&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-05T21:50:32+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20461512&pno=1381797&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=8a1b2032f0f611f1bd23aeb5be1bb417&au=dd1082647beb43ce93d1ef0a53ae3a32&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-05T21:55:10+00:00",
    "real_price": 4.99,
    "real_old": 13.99
   },
@@ -15110,6 +15146,9 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
+   "code": "ACER740BF",
+   "code_until": null,
+   "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20411220&pno=1381782&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=d003dd66eff511f1becba21ed98ee532&au=fe553fc35ae84ef2995ffa6e66167fa4&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-04T15:17:27+00:00",
    "real_price": 29.99,
@@ -15451,8 +15490,8 @@
    "code": "US1718US",
    "code_until": null,
    "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20474532&tid=20474532&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=e6298892f0f511f1b9a25ab08ba84f10&au=c54b2c301ee24fe384ffb2d341ffd457&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-05T21:50:35+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20474532&tid=20474532&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=8b90f630f0f611f1bef3e211a42a8bf1&au=982b04a8c7734d69a12124ac87647a80&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-05T21:55:12+00:00",
    "real_price": 3.79,
    "real_old": 7.58
   },
@@ -15671,41 +15710,6 @@
    "checked_at": "2026-12-04T12:35:43+00:00",
    "real_price": 1084.05,
    "real_old": 1499.0
-  },
-  {
-   "id": "t79aa3847a42",
-   "title": "iPad mini A20 (YMMV PM)",
-   "price": 589.64,
-   "old_price": 699.0,
-   "store": "PC Richard & Son",
-   "url": "https://slickdeals.net/f/20473938-ipad-mini-a20-ymmv-pm?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/2/5/4/6/2/4/300x300/22778670.thumb",
-   "posted": "2026-12-04T12:06:03+00:00",
-   "cat": "tablet",
-   "cat_label": "Tablets y teléfonos",
-   "prio": 5,
-   "refurb": false,
-   "checked_at": "2026-12-04T13:57:24+00:00",
-   "real_price": 589.64,
-   "real_old": 699.0
-  },
-  {
-   "id": "t5e621f83f91",
-   "title": "Bose QuietComfort Headphones, Bluetooth Over Ear Noise Cancelling Headphones, White Smoke $124.88 + Free Shipping",
-   "price": 124.88,
-   "old_price": 349.0,
-   "store": "Walmart",
-   "url": "https://slickdeals.net/f/20473857-bose-quietcomfort-headphones-bluetooth-over-ear-noise-cancelling-headphones-white-smoke-124-88-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/1/3/2/7/8/1/1/300x300/22777548.thumb",
-   "posted": "2026-12-04T11:28:14+00:00",
-   "cat": "audio",
-   "cat_label": "Audio",
-   "prio": 6,
-   "refurb": false,
-   "store_url": "https://www.walmart.com/ip/2333728254",
-   "checked_at": "2026-12-04T12:21:40+00:00",
-   "real_price": 124.88,
-   "real_old": 349.0
   }
  ],
  "tech": [
@@ -18908,5 +18912,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T21:51:18+00:00"
+ "updated": "2026-12-05T21:55:55+00:00"
 }
