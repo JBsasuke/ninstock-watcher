@@ -233,7 +233,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20462142&pno=1380975&prop=diavail-true%7Cdincp-0%7Cdinpd-15%7Cdipgavail-true&pv=287bf138efdb11f195cd0e4e61437f3a&au=250186eb6d314b10ba31d581ecab1326&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-04T18:07:24+00:00",
+   "checked_at": "2026-12-05T00:09:25+00:00",
    "real_price": 19.99,
    "real_old": 49.99,
    "category_ok": true
@@ -1445,10 +1445,11 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20465037&pno=1381128&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=3515fe8aef1c11f1a2ebb6dee47f76be&au=5140f937f1434b6e88a32a5257638030&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-04T22:06:38+00:00",
+   "checked_at": "2026-12-05T00:09:32+00:00",
    "real_price": 71.99,
    "real_old": 89.99,
-   "category_ok": true
+   "category_ok": true,
+   "expired": true
   },
   {
    "id": "91e6db0e3a40",
@@ -1737,7 +1738,7 @@
    "needs_cat": false,
    "refurb": false,
    "code": "SUPER20",
-   "code_until": "2026-11-30",
+   "code_until": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20460489&pno=1381038&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a8b7897aeef011f1bfdc1e6a4baf9119&au=baabdb6fc7514c408110c05cd5018fcb&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
@@ -1846,7 +1847,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20465634&tid=20465634&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=212e8cb4eedd11f18b553e936ce4c631&au=14015fd5120a4bb3982bc5c4efe43c07&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-04T18:07:26+00:00",
+   "checked_at": "2026-12-05T00:09:28+00:00",
    "real_price": 12.5,
    "real_old": 25.0,
    "category_ok": true
@@ -1867,7 +1868,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20465634&tid=20465634&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=22b7b63ceedd11f1a0107644bee085ea&au=ea7d0635648540ab8f050ab99e1ea703&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-04T18:07:28+00:00",
+   "checked_at": "2026-12-05T00:09:30+00:00",
    "real_price": 12.5,
    "real_old": 25.0,
    "category_ok": true
@@ -3860,31 +3861,6 @@
    "code_until": null
   },
   {
-   "id": "44691b18f591",
-   "title": "Nintendo Switch 2 Pro Gaming Controller (International Model) + Free S&H",
-   "price": 71.99,
-   "old_price": 89.99,
-   "store": "Woot!",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20465037&pno=1381128&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=3515fe8aef1c11f1a2ebb6dee47f76be&au=5140f937f1434b6e88a32a5257638030&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20465037&pno=1381128&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=3515fe8aef1c11f1a2ebb6dee47f76be&au=5140f937f1434b6e88a32a5257638030&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "offers": [
-    {
-     "store": "Woot!",
-     "price": 71.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20465037&pno=1381128&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=3515fe8aef1c11f1a2ebb6dee47f76be&au=5140f937f1434b6e88a32a5257638030&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ],
-   "image": "https://static.slickdealscdn.com/attachment/9/4/6/5/6/8/300x300/22754814.thumb",
-   "kind": "hardware",
-   "collector": false,
-   "posted": "2026-12-03T13:15:43+00:00",
-   "digital": null,
-   "refurb": false,
-   "glitch": false,
-   "code": "SUPER20",
-   "code_until": null
-  },
-  {
    "id": "764803227b6c",
    "title": "18\" Pokémon Rowlet Sleeping Plush",
    "price": 12.5,
@@ -4007,6 +3983,31 @@
    "refurb": false,
    "glitch": false,
    "code": null,
+   "code_until": null
+  },
+  {
+   "id": "2873da40824a",
+   "title": "Paper Mario: The Thousand-Year Door (Nintendo Switch) + Free S&H",
+   "price": 35.99,
+   "old_price": 59.99,
+   "store": "Woot!",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20460489&pno=1381038&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a8b7897aeef011f1bfdc1e6a4baf9119&au=baabdb6fc7514c408110c05cd5018fcb&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20460489&pno=1381038&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a8b7897aeef011f1bfdc1e6a4baf9119&au=baabdb6fc7514c408110c05cd5018fcb&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "offers": [
+    {
+     "store": "Woot!",
+     "price": 35.99,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20460489&pno=1381038&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a8b7897aeef011f1bfdc1e6a4baf9119&au=baabdb6fc7514c408110c05cd5018fcb&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ],
+   "image": "https://static.slickdealscdn.com/attachment/8/6/6/3/0/300x300/22757244.thumb",
+   "kind": "game",
+   "collector": false,
+   "posted": "2026-12-03T08:05:27+00:00",
+   "digital": null,
+   "refurb": false,
+   "glitch": false,
+   "code": "SUPER20",
    "code_until": null
   },
   {
@@ -10771,6 +10772,18 @@
  ],
  "news": [
   {
+   "id": "b83e09255601",
+   "date_ok": true,
+   "seeded": true,
+   "title": "DRAGON QUEST Monsters: The Withered World – Launch Trailer – Nintendo Switch 2",
+   "summary": "Discover the story of two young girls who share a special bond with monsters. Can you save a struggling kingdom with your favorite monsters by your side?",
+   "lang": "en",
+   "source": "Nintendo",
+   "url": "https://www.youtube.com/watch?v=m0hT9j_tJO8",
+   "image": "https://i.ytimg.com/vi/m0hT9j_tJO8/hqdefault.jpg",
+   "posted": "2026-12-05T00:00:04+00:00"
+  },
+  {
    "id": "aldia-e90f0f8f5e",
    "title": "Professor Layton lanza nueva aventura ambientada en un mundo de vapor",
    "summary": "Nintendo anuncia el nuevo capítulo de Professor Layton, con más acertijos que nunca y una ciudad que crece al resolverlos.",
@@ -11305,18 +11318,6 @@
    "url": "https://www.youtube.com/watch?v=Jc4obO596C0",
    "image": "https://i.ytimg.com/vi/Jc4obO596C0/hqdefault.jpg",
    "posted": "2026-11-29T17:06:42+00:00"
-  },
-  {
-   "id": "c944e7602ae6",
-   "date_ok": true,
-   "seeded": true,
-   "title": "GO Day 2 | 2027 Stuttgart Pokémon Regional Championships",
-   "summary": "Tune in to catch Day 2 of all of the GO competition taking place at the 2027 Stuttgart Pokémon Regional Championships!",
-   "lang": "en",
-   "source": "Pokémon",
-   "url": "https://www.youtube.com/watch?v=4RdQ5B5VuKo",
-   "image": "https://i.ytimg.com/vi/4RdQ5B5VuKo/hqdefault.jpg",
-   "posted": "2026-11-29T15:41:56+00:00"
   }
  ],
  "raw_tech": [
@@ -11653,8 +11654,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20476755&tid=20476755&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=9ebf87c4f03f11f190b10e9c92e1dcd4&au=bcfc27e13d9341fc97a2fe08d7a4ca4c&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-05T00:05:46+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20476755&tid=20476755&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=46faa342f04011f18c588afe3e5e0e1d&au=57e3c3f59a0a47499c9a6774302ae0b0&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-05T00:10:28+00:00",
    "real_price": 1.97,
    "real_old": 4.97
   },
@@ -12283,8 +12284,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20461512&pno=1381797&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a04597d2f03f11f1b985e6c96d0a0653&au=c9a6fbb6177c41ba9f09cfe80eb5407d&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-05T00:05:49+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20461512&pno=1381797&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=483e0fbef04011f1ac022a0b94ad9e4a&au=347f99390687452f80b8c8abbe084b86&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-05T00:10:31+00:00",
    "real_price": 4.99,
    "real_old": 13.99
   },
@@ -12479,7 +12480,7 @@
    "prio": 20,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/158063228",
-   "checked_at": "2026-12-05T00:05:51+00:00",
+   "checked_at": "2026-12-05T00:10:32+00:00",
    "real_price": 3.64,
    "real_old": 14.57
   },
@@ -13932,8 +13933,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=a2d2f9ccf03f11f1a61a0e9c92e1dcd4&au=f7d1711c0d2a4090bf09635fc61f629d&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-05T00:05:53+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=4aee2a78f04011f1951aae7dd1c15500&au=678598bde4ae475da88332055728a6a8&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-05T00:10:35+00:00",
    "real_price": 2.48,
    "real_old": 5.79
   },
@@ -14374,8 +14375,8 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=a40aea34f03f11f1b390d21b0c82518d&au=7609afff3ecc4b45903fd7f2c7564d40&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-05T00:05:55+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=4c34b640f04011f1be40c2d6e1e56b13&au=8c275110504241c78e6b4c19539dd99f&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-05T00:10:37+00:00",
    "real_price": 4.67,
    "real_old": 18.66
   },
@@ -15338,8 +15339,8 @@
    "code": "ADLBM628",
    "code_until": null,
    "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20469156&tid=20469156&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a54d5ad0f03f11f1ba30cacf378ab5c7&au=488d737875024b6e9cc71613f982c988&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-05T00:05:57+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20469156&tid=20469156&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=4d5d591ef04011f1b3d6c2d6e1e56b13&au=004464f615614a30b0d8efcd52afbc2f&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-05T00:10:39+00:00",
    "real_price": 4.99,
    "real_old": 9.99
   },
@@ -18246,8 +18247,8 @@
    "price": 2.48,
    "old_price": 5.79,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=a2d2f9ccf03f11f1a61a0e9c92e1dcd4&au=f7d1711c0d2a4090bf09635fc61f629d&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=a2d2f9ccf03f11f1a61a0e9c92e1dcd4&au=f7d1711c0d2a4090bf09635fc61f629d&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=4aee2a78f04011f1951aae7dd1c15500&au=678598bde4ae475da88332055728a6a8&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=4aee2a78f04011f1951aae7dd1c15500&au=678598bde4ae475da88332055728a6a8&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/1/5/9/4/1/5/9/300x300/22770513.thumb",
    "posted": "2026-12-04T02:43:34+00:00",
    "kind": "tech",
@@ -18263,7 +18264,7 @@
     {
      "store": "Amazon",
      "price": 2.48,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=a2d2f9ccf03f11f1a61a0e9c92e1dcd4&au=f7d1711c0d2a4090bf09635fc61f629d&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=4aee2a78f04011f1951aae7dd1c15500&au=678598bde4ae475da88332055728a6a8&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18759,8 +18760,8 @@
    "price": 4.67,
    "old_price": 18.66,
    "store": "Walmart",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=a40aea34f03f11f1b390d21b0c82518d&au=7609afff3ecc4b45903fd7f2c7564d40&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=a40aea34f03f11f1b390d21b0c82518d&au=7609afff3ecc4b45903fd7f2c7564d40&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=4c34b640f04011f1be40c2d6e1e56b13&au=8c275110504241c78e6b4c19539dd99f&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=4c34b640f04011f1be40c2d6e1e56b13&au=8c275110504241c78e6b4c19539dd99f&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/2/7/3/8/6/3/8/7/300x300/22768581.thumb",
    "posted": "2026-12-03T23:28:03+00:00",
    "kind": "tech",
@@ -18776,7 +18777,7 @@
     {
      "store": "Walmart",
      "price": 4.67,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=a40aea34f03f11f1b390d21b0c82518d&au=7609afff3ecc4b45903fd7f2c7564d40&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=4c34b640f04011f1be40c2d6e1e56b13&au=8c275110504241c78e6b4c19539dd99f&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -19012,5 +19013,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T00:06:40+00:00"
+ "updated": "2026-12-05T00:11:24+00:00"
 }
