@@ -1761,7 +1761,7 @@
    "needs_cat": false,
    "refurb": false,
    "code": "SUPER20",
-   "code_until": "2026-11-30",
+   "code_until": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20460489&pno=1381038&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a8b7897aeef011f1bfdc1e6a4baf9119&au=baabdb6fc7514c408110c05cd5018fcb&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
@@ -2638,7 +2638,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20460489&tid=20460489&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=39bd35acee7711f19d532e7f2c6865e9&au=447d34fa01d44c17bd833f101aa0c692&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-04T22:49:11+00:00",
+   "checked_at": "2026-12-05T00:51:18+00:00",
    "real_price": 35.99,
    "real_old": 59.99,
    "category_ok": true
@@ -3983,6 +3983,31 @@
    "refurb": false,
    "glitch": false,
    "code": null,
+   "code_until": null
+  },
+  {
+   "id": "2873da40824a",
+   "title": "Paper Mario: The Thousand-Year Door (Nintendo Switch) + Free S&H",
+   "price": 35.99,
+   "old_price": 59.99,
+   "store": "Woot!",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20460489&pno=1381038&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a8b7897aeef011f1bfdc1e6a4baf9119&au=baabdb6fc7514c408110c05cd5018fcb&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20460489&pno=1381038&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a8b7897aeef011f1bfdc1e6a4baf9119&au=baabdb6fc7514c408110c05cd5018fcb&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "offers": [
+    {
+     "store": "Woot!",
+     "price": 35.99,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20460489&pno=1381038&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a8b7897aeef011f1bfdc1e6a4baf9119&au=baabdb6fc7514c408110c05cd5018fcb&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ],
+   "image": "https://static.slickdealscdn.com/attachment/8/6/6/3/0/300x300/22757244.thumb",
+   "kind": "game",
+   "collector": false,
+   "posted": "2026-12-03T08:05:27+00:00",
+   "digital": null,
+   "refurb": false,
+   "glitch": false,
+   "code": "SUPER20",
    "code_until": null
   },
   {
@@ -11272,6 +11297,24 @@
  ],
  "raw_tech": [
   {
+   "id": "tdc274b36622",
+   "title": "HP HyperX OMEN 15.3\" 2K 165Hz Ryzen 7 8745HX RTX 5060 16GB 1TB $1,199 - Walmart $1199",
+   "price": 1199.0,
+   "old_price": 1899.0,
+   "store": "Walmart",
+   "url": "https://slickdeals.net/f/20477973-hp-hyperx-omen-15-3-2k-165hz-ryzen-7-8745hx-rtx-5060-16gb-1tb-1-199-walmart-1199?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/3/4/1/4/5/2/0/2/300x300/22788906.thumb",
+   "posted": "2026-12-05T00:20:10+00:00",
+   "cat": "pc",
+   "cat_label": "Computadoras",
+   "prio": 1,
+   "refurb": false,
+   "checked_at": "2026-12-05T00:52:13+00:00",
+   "real_price": 1199.0,
+   "real_old": 1899.0,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20477973&tid=20477973&prop=diavail-true%7Cdincp-1%7Cdinpd-6%7Cdipgavail-true&pv=1be87822f04611f1aeb0a636bf7953d8&au=25b8873774ef475fb83b7c01fffa7308&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "t428dcc9a128",
    "title": "8.5\" 128GB Apple iPad Mini Wi-Fi Tablet w/ A20 Pro $590 + Free S&H",
    "price": 589.64,
@@ -11604,8 +11647,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20476755&tid=20476755&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=748d80d6f04511f1aefbd65233186d6c&au=fd020de127f44d7da8ceebef7e646e63&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-05T00:47:33+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20476755&tid=20476755&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=1d0f2070f04611f1a5288afe3e5e0e1d&au=6b8f50c85016400b8b4cb8a70391dc8b&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-05T00:52:15+00:00",
    "real_price": 1.97,
    "real_old": 4.97
   },
@@ -11891,6 +11934,24 @@
    "checked_at": "2026-12-04T17:54:11+00:00",
    "real_price": 6.99,
    "real_old": 18.99
+  },
+  {
+   "id": "tcceca6c697e",
+   "title": "Makita 18-Volt LXT Lithium-Ion Battery and Rapid Optimum Charger Starter Pack (5. 0Ah) with 18V LXT Lithium-Ion 6.0 Ah Battery $199",
+   "price": 199.0,
+   "old_price": 578.0,
+   "store": "Home Depot",
+   "url": "https://slickdeals.net/f/20475864-makita-18-volt-lxt-lithium-ion-battery-and-rapid-optimum-charger-starter-pack-5-0ah-with-18v-lxt-lithium-ion-6-0-ah-battery-199?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/1/1/9/9/5/2/5/2/300x300/22783284.thumb",
+   "posted": "2026-12-04T17:48:13+00:00",
+   "cat": "net",
+   "cat_label": "Redes y accesorios",
+   "prio": 7,
+   "refurb": false,
+   "checked_at": "2026-12-05T00:52:17+00:00",
+   "real_price": 199.0,
+   "real_old": 578.0,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20475864&tid=20475864&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=1e3c6d2cf04611f1a93016be54e573f1&au=6485a6ceae384a518737aca04da2db82&action_source=Deal+Details+-+Sticky+Bar+CTA"
   },
   {
    "id": "t88f1cf7062b",
@@ -12272,8 +12333,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20461512&pno=1381797&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=7639598cf04511f195b6d65233186d6c&au=0188bc1f73a047508d5d7419f20633c2&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-05T00:47:35+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20461512&pno=1381797&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=1f605222f04611f18d26f6746466fa5f&au=4bf757be69eb4f8e8592ebb25ab65f67&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-05T00:52:19+00:00",
    "real_price": 4.99,
    "real_old": 13.99
   },
@@ -12371,9 +12432,6 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
-   "code": "ACER740BF",
-   "code_until": null,
-   "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20411220&pno=1381782&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=d003dd66eff511f1becba21ed98ee532&au=fe553fc35ae84ef2995ffa6e66167fa4&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-04T15:17:27+00:00",
    "real_price": 29.99,
@@ -12489,7 +12547,7 @@
    "prio": 20,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/158063228",
-   "checked_at": "2026-12-05T00:47:38+00:00",
+   "checked_at": "2026-12-05T00:52:21+00:00",
    "real_price": 3.64,
    "real_old": 14.57
   },
@@ -13942,8 +14000,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=7920bc8af04511f18fde061c674681c9&au=7d6399e8b0694b3ab92cd5b4fa337b4e&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-05T00:47:40+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=22092b7af04611f1a7831ee8a4803dca&au=36ad911d25f046b4ba2102c3ae6720cc&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-05T00:52:23+00:00",
    "real_price": 2.48,
    "real_old": 5.79
   },
@@ -14384,8 +14442,8 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=7a50fc46f04511f1a601ea8e94a29901&au=2ecac721d7e8483a8266c68f6c29e3d5&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-05T00:47:42+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=235dd570f04611f1aa973ab0458f8f1d&au=ed891fe9756f4e979a0df4a5d8ec1912&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-05T00:52:26+00:00",
    "real_price": 4.67,
    "real_old": 18.66
   },
@@ -15348,8 +15406,8 @@
    "code": "ADLBM628",
    "code_until": null,
    "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20469156&tid=20469156&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=7b95a660f04511f1a1e1a2946d75136e&au=0281353085fc49c7898586d3ccbbf07a&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-05T00:47:44+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20469156&tid=20469156&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=2488101ef04611f1aa75ea8e94a29901&au=f637ac2feae3486db7c63776eb752e1e&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-05T00:52:28+00:00",
    "real_price": 4.99,
    "real_old": 9.99
   },
@@ -15712,45 +15770,36 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Staples&sdtid=20468766&tid=20468766&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=ab73a6d0efea11f1b27cfab049f2dec3&au=07128dfac3894fcb88b6fc95499cc63c&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-04T13:57:41+00:00",
    "real_price": 60.0
-  },
-  {
-   "id": "t81ded284a31",
-   "title": "Ryobi ONE+ 18V 2.0 Ah Lithium Battery 30th Anniversary $29.97",
-   "price": 29.97,
-   "old_price": 89.97,
-   "store": "Home Depot",
-   "url": "https://slickdeals.net/f/20468757-ryobi-one-18v-2-0-ah-lithium-battery-30th-anniversary-29-97?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/3/4/5/6/0/3/7/8/300x300/22764264.thumb",
-   "posted": "2026-12-03T17:45:34+00:00",
-   "cat": "home",
-   "cat_label": "Hogar",
-   "prio": 20,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20468757&tid=20468757&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=3ab4f24eef8811f1a790d684b36e19f7&au=d84410307a454cfa909ff2bad746f7c4&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-04T02:13:00+00:00",
-   "real_price": 29.97,
-   "real_old": 89.97
-  },
-  {
-   "id": "t32b3a9b88ad",
-   "title": "Apple AirPods 4 $89",
-   "price": 89.0,
-   "old_price": 129.99,
-   "store": "Walmart",
-   "url": "https://slickdeals.net/f/20468652-apple-airpods-4-89?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/7/9/3/8/8/9/1/300x300/22763895.thumb",
-   "posted": "2026-12-03T17:22:19+00:00",
-   "cat": "audio",
-   "cat_label": "Audio",
-   "prio": 6,
-   "refurb": false,
-   "store_url": "https://www.walmart.com/ip/11381374703",
-   "checked_at": "2026-12-03T17:51:55+00:00",
-   "real_price": 89.0,
-   "real_old": 129.99
   }
  ],
  "tech": [
+  {
+   "id": "tdc274b36622",
+   "title": "HP HyperX OMEN 15.3\" 2K 165Hz Ryzen 7 8745HX RTX 5060 16GB 1TB - Walmart",
+   "price": 1199.0,
+   "old_price": 1899.0,
+   "store": "Walmart",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20477973&tid=20477973&prop=diavail-true%7Cdincp-1%7Cdinpd-6%7Cdipgavail-true&pv=1be87822f04611f1aeb0a636bf7953d8&au=25b8873774ef475fb83b7c01fffa7308&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20477973&tid=20477973&prop=diavail-true%7Cdincp-1%7Cdinpd-6%7Cdipgavail-true&pv=1be87822f04611f1aeb0a636bf7953d8&au=25b8873774ef475fb83b7c01fffa7308&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/3/4/1/4/5/2/0/2/300x300/22788906.thumb",
+   "posted": "2026-12-05T00:20:10+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "pc",
+   "cat_label": "Computadoras",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Walmart",
+     "price": 1199.0,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20477973&tid=20477973&prop=diavail-true%7Cdincp-1%7Cdinpd-6%7Cdipgavail-true&pv=1be87822f04611f1aeb0a636bf7953d8&au=25b8873774ef475fb83b7c01fffa7308&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
   {
    "id": "ta23d8790575",
    "title": "Apple AirPods 5 True Wireless Active Noise Cancelling Earbuds + Free S&H",
@@ -16361,6 +16410,33 @@
    ]
   },
   {
+   "id": "tcceca6c697e",
+   "title": "Makita 18-Volt LXT Lithium-Ion Battery and Rapid Optimum Charger Starter Pack (5. 0Ah) with 18V LXT Lithium-Ion 6.0 Ah Battery",
+   "price": 199.0,
+   "old_price": 578.0,
+   "store": "Home Depot",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20475864&tid=20475864&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=1e3c6d2cf04611f1a93016be54e573f1&au=6485a6ceae384a518737aca04da2db82&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20475864&tid=20475864&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=1e3c6d2cf04611f1a93016be54e573f1&au=6485a6ceae384a518737aca04da2db82&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/1/1/9/9/5/2/5/2/300x300/22783284.thumb",
+   "posted": "2026-12-04T17:48:13+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "net",
+   "cat_label": "Redes y accesorios",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Home Depot",
+     "price": 199.0,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20475864&tid=20475864&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=1e3c6d2cf04611f1a93016be54e573f1&au=6485a6ceae384a518737aca04da2db82&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
+  {
    "id": "t88f1cf7062b",
    "title": "FS AMAZON Sceptre 32-inch 4K UHD 3840 x 2160 Monitor 70Hz DisplayPort x2 HDMI x2 100% sRGB Build-in Speakers",
    "price": 60.0,
@@ -16943,7 +17019,7 @@
    "cat_label": "Redes y accesorios",
    "refurb": false,
    "glitch": false,
-   "code": "ACER740BF",
+   "code": null,
    "code_until": null,
    "promo": null,
    "offers": [
@@ -18244,8 +18320,8 @@
    "price": 2.48,
    "old_price": 5.79,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=7920bc8af04511f18fde061c674681c9&au=7d6399e8b0694b3ab92cd5b4fa337b4e&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=7920bc8af04511f18fde061c674681c9&au=7d6399e8b0694b3ab92cd5b4fa337b4e&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=22092b7af04611f1a7831ee8a4803dca&au=36ad911d25f046b4ba2102c3ae6720cc&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=22092b7af04611f1a7831ee8a4803dca&au=36ad911d25f046b4ba2102c3ae6720cc&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/1/5/9/4/1/5/9/300x300/22770513.thumb",
    "posted": "2026-12-04T02:43:34+00:00",
    "kind": "tech",
@@ -18261,7 +18337,7 @@
     {
      "store": "Amazon",
      "price": 2.48,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=7920bc8af04511f18fde061c674681c9&au=7d6399e8b0694b3ab92cd5b4fa337b4e&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&tid=20471328&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=22092b7af04611f1a7831ee8a4803dca&au=36ad911d25f046b4ba2102c3ae6720cc&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18757,8 +18833,8 @@
    "price": 4.67,
    "old_price": 18.66,
    "store": "Walmart",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=7a50fc46f04511f1a601ea8e94a29901&au=2ecac721d7e8483a8266c68f6c29e3d5&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=7a50fc46f04511f1a601ea8e94a29901&au=2ecac721d7e8483a8266c68f6c29e3d5&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=235dd570f04611f1aa973ab0458f8f1d&au=ed891fe9756f4e979a0df4a5d8ec1912&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=235dd570f04611f1aa973ab0458f8f1d&au=ed891fe9756f4e979a0df4a5d8ec1912&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/2/7/3/8/6/3/8/7/300x300/22768581.thumb",
    "posted": "2026-12-03T23:28:03+00:00",
    "kind": "tech",
@@ -18774,7 +18850,7 @@
     {
      "store": "Walmart",
      "price": 4.67,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=7a50fc46f04511f1a601ea8e94a29901&au=2ecac721d7e8483a8266c68f6c29e3d5&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20470428&tid=20470428&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=235dd570f04611f1aa973ab0458f8f1d&au=ed891fe9756f4e979a0df4a5d8ec1912&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18912,55 +18988,7 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20468334&pno=1381440&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=b1d5f1e8ef6a11f183cc6ac1f34939a5&au=b74154c111ad44b3b84cdeb7025c0f2e&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
-  },
-  {
-   "id": "tad1ae7a4c87",
-   "title": "adidas Extra Savings on Select Styles: 15% Off + 50% Off + Free S&H",
-   "price": null,
-   "old_price": null,
-   "store": "adidas",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+adidas&sdtid=20468838&pno=1381431&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=0e7850b0ef6811f1b2833e11292bf545&au=9a9d7245639e4d7ea53adb7190f611e0&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+adidas&sdtid=20468838&pno=1381431&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=0e7850b0ef6811f1b2833e11292bf545&au=9a9d7245639e4d7ea53adb7190f611e0&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/1/8/6/3/2/3/2/300x300/22768053.thumb",
-   "posted": "2026-12-03T22:17:25+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "cupones",
-   "cat_label": "Códigos de tienda",
-   "refurb": false,
-   "glitch": false,
-   "code": "SD15",
-   "code_until": null,
-   "promo": "15% Off",
-   "offers": []
-  },
-  {
-   "id": "t15403a6361e",
-   "title": "NIIMBOT D110 Bluetooth Label Printer Machine (White)",
-   "price": 7.59,
-   "old_price": 15.99,
-   "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20468178&pno=1381428&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=645a63c2ef6511f1b240d25948b300c3&au=b03d5d0575c24cb08d8fc909791588b3&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20468178&pno=1381428&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=645a63c2ef6511f1b240d25948b300c3&au=b03d5d0575c24cb08d8fc909791588b3&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/3/1/1/9/6/7/1/6/300x300/22762584.thumb",
-   "posted": "2026-12-03T21:59:30+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "net",
-   "cat_label": "Redes y accesorios",
-   "refurb": false,
-   "glitch": false,
-   "code": "W1NJFJ3O",
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 7.59,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20468178&pno=1381428&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=645a63c2ef6511f1b240d25948b300c3&au=b03d5d0575c24cb08d8fc909791588b3&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
   }
  ],
- "updated": "2026-12-05T00:48:31+00:00"
+ "updated": "2026-12-05T00:53:06+00:00"
 }
