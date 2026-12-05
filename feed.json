@@ -269,7 +269,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20481060&tid=20481060&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=165eca9cf0d111f1abdb0680ddb1f3d6&au=4ff505482c11456385f0e0477ba65258&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-05T17:27:04+00:00",
+   "checked_at": "2026-12-05T23:34:04+00:00",
    "real_price": 58.65,
    "real_old": 69.99,
    "category_ok": true
@@ -2275,7 +2275,7 @@
    "needs_cat": false,
    "refurb": false,
    "code": "SUPER20",
-   "code_until": "2026-11-30",
+   "code_until": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20460489&pno=1381038&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a8b7897aeef011f1bfdc1e6a4baf9119&au=baabdb6fc7514c408110c05cd5018fcb&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
@@ -4080,6 +4080,31 @@
    "refurb": false,
    "glitch": false,
    "code": null,
+   "code_until": null
+  },
+  {
+   "id": "2873da40824a",
+   "title": "Paper Mario: The Thousand-Year Door (Nintendo Switch) + Free S&H",
+   "price": 35.99,
+   "old_price": 59.99,
+   "store": "Woot!",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20460489&pno=1381038&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a8b7897aeef011f1bfdc1e6a4baf9119&au=baabdb6fc7514c408110c05cd5018fcb&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20460489&pno=1381038&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a8b7897aeef011f1bfdc1e6a4baf9119&au=baabdb6fc7514c408110c05cd5018fcb&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "offers": [
+    {
+     "store": "Woot!",
+     "price": 35.99,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20460489&pno=1381038&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a8b7897aeef011f1bfdc1e6a4baf9119&au=baabdb6fc7514c408110c05cd5018fcb&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ],
+   "image": "https://static.slickdealscdn.com/attachment/8/6/6/3/0/300x300/22757244.thumb",
+   "kind": "game",
+   "collector": false,
+   "posted": "2026-12-03T08:05:27+00:00",
+   "digital": null,
+   "refurb": false,
+   "glitch": false,
+   "code": "SUPER20",
    "code_until": null
   },
   {
@@ -11175,6 +11200,27 @@
  ],
  "raw_tech": [
   {
+   "id": "t75809de66fe",
+   "title": "Extra Savings on Select Men's Coats & Jackets: 30% Off",
+   "price": null,
+   "old_price": null,
+   "store": "Macy's",
+   "url": "https://slickdeals.net/f/20479215-extra-savings-on-select-men-s-coats-jackets-30-off?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/1/8/6/3/2/3/2/300x300/22802004.thumb",
+   "posted": "2026-12-05T23:29:55+00:00",
+   "cat": "cupones",
+   "cat_label": "Códigos de tienda",
+   "prio": 16,
+   "refurb": false,
+   "code": "FRIEND",
+   "code_until": null,
+   "promo": "30% Off",
+   "checked_at": "2026-12-05T23:34:55+00:00",
+   "real_price": 59.0,
+   "real_old": null,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Macy%27s&sdtid=20479215&pno=1382487&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=7a1aae1af10411f1b08f4a4ee2ba6040&au=56ffeea43d2347adaab1cbe51a0aab58&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "t73d2eaddfef",
    "title": "Apple AirPods 5 Wireless Earbuds with Active Noise Cancellation $89",
    "price": 89.0,
@@ -11187,10 +11233,10 @@
    "cat_label": "Audio",
    "prio": 6,
    "refurb": false,
+   "store_url": "https://www.walmart.com/ip/20951672018",
    "checked_at": "2026-12-05T23:27:32+00:00",
    "real_price": 89.0,
-   "real_old": 129.0,
-   "store_url": "https://www.walmart.com/ip/20951672018"
+   "real_old": 129.0
   },
   {
    "id": "tae046b4b0f2",
@@ -11320,6 +11366,24 @@
    "checked_at": "2026-12-05T21:36:41+00:00",
    "real_price": 1249.0,
    "real_old": 1679.99
+  },
+  {
+   "id": "t2e4cd86ab63",
+   "title": "Energizer Recharge Pro Rechargeable AAA and AA Battery Charger With 4 NiMh Rechargeable AA Batteries $15.59",
+   "price": 15.59,
+   "old_price": 29.98,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20482554-energizer-recharge-pro-rechargeable-aaa-and-aa-battery-charger-with-4-nimh-rechargeable-aa-batteries-15-59?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/1/1/9/9/5/2/5/2/300x300/22799748.thumb",
+   "posted": "2026-12-05T20:46:34+00:00",
+   "cat": "net",
+   "cat_label": "Redes y accesorios",
+   "prio": 7,
+   "refurb": false,
+   "checked_at": "2026-12-05T23:34:57+00:00",
+   "real_price": 15.59,
+   "real_old": 29.98,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20482554&tid=20482554&prop=diavail-true%7Cdincp-1%7Cdinpd-12%7Cdipgavail-true&pv=7b2f7092f10411f18f0d22d6224d728c&au=acb9fd410efa4a78b5874e931b563400&action_source=Deal+Details+-+Sticky+Bar+CTA"
   },
   {
    "id": "t5a0286fdde2",
@@ -13419,8 +13483,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20476755&pno=1382040&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=72c23c74f10311f1aa4e9e3fe99014ee&au=9a36feedbde54027a10290521144eeba&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-05T23:27:34+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20476755&pno=1382040&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=7c6758bcf10411f18f3f066a0e518644&au=c5479fde90ae4fb983b16fc2253925b9&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-05T23:34:59+00:00",
    "real_price": 1.97,
    "real_old": 4.97
   },
@@ -13670,10 +13734,10 @@
    "cat_label": "Audio",
    "prio": 6,
    "refurb": false,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20478105&tid=20478105&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=73e39512f10311f19fb72e70aba8241a&au=0ea9cd8cdd1749e0acaa68c191b36bfb&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-05T23:27:36+00:00",
    "real_price": 69.99,
-   "real_old": 139.99,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20478105&tid=20478105&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=73e39512f10311f19fb72e70aba8241a&au=0ea9cd8cdd1749e0acaa68c191b36bfb&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_old": 139.99
   },
   {
    "id": "t9c4d432abb9",
@@ -14409,8 +14473,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20476755&pno=1382040&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=74f22c5cf10311f1a38b42a366065242&au=7388102fd13d4dcd91ede44d61e93610&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-05T23:27:37+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20476755&pno=1382040&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=7d818e20f10411f1b500aeb5be1bb417&au=8c5dd216d1144d4c9ad57dc8f6f9a492&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-05T23:35:01+00:00",
    "real_price": 1.97,
    "real_old": 4.97
   },
@@ -15266,8 +15330,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20461512&pno=1381797&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=761a6400f10311f18aec4a64bcb00a53&au=4f2355773c6c453484ce6a6fb0fefa33&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-05T23:27:39+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20461512&pno=1381797&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=7ebf35b2f10411f1886622804908afaa&au=0f293a3f956c4359aedd905a8e4b5675&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-05T23:35:03+00:00",
    "real_price": 4.99,
    "real_old": 13.99
   },
@@ -15601,45 +15665,30 @@
    "checked_at": "2026-12-04T20:42:52+00:00",
    "real_price": 34.99,
    "real_old": 59.99
-  },
-  {
-   "id": "t3d139b0e630",
-   "title": "AOC U27G4XM 27\" 4K Mini-LED 4K 160Hz / FHD 320Hz, HDR1000 $314.99",
-   "price": 314.99,
-   "old_price": 349.99,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20474673-aoc-u27g4xm-27-4k-mini-led-4k-160hz-fhd-320hz-hdr1000-314-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/1/6/0/1/6/4/7/5/300x300/22779381.thumb",
-   "posted": "2026-12-04T14:23:53+00:00",
-   "cat": "tv",
-   "cat_label": "Televisores",
-   "prio": 3,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20474673&tid=20474673&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=7e9687ccf07111f199490284ae37c60b&au=7769577544924d0db285963f4f68baf3&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-05T06:02:47+00:00",
-   "real_price": 314.99,
-   "real_old": 349.99
-  },
-  {
-   "id": "t643ca12c823",
-   "title": "2-Pack Acoyer Replacement Remote Control for Roku TVs $8.97 + Free Shipping w/ Prime or on $35+",
-   "price": 8.97,
-   "old_price": 9.98,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20474661-2-pack-acoyer-replacement-remote-control-for-roku-tvs-8-97-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/2/0/5/3/8/1/8/4/300x300/22779342.thumb",
-   "posted": "2026-12-04T14:22:59+00:00",
-   "cat": "tv",
-   "cat_label": "Televisores",
-   "prio": 3,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20474661&tid=20474661&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=c89394d4f07e11f1bab202526629d6c2&au=b3f1966d82d94b6aa4cf7718ba895c17&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-05T07:37:55+00:00",
-   "real_price": 8.97,
-   "real_old": 9.98
   }
  ],
  "tech": [
+  {
+   "id": "t75809de66fe",
+   "title": "Extra Savings on Select Men's Coats & Jackets: 30% Off",
+   "price": null,
+   "old_price": null,
+   "store": "Macy's",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Macy%27s&sdtid=20479215&pno=1382487&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=7a1aae1af10411f1b08f4a4ee2ba6040&au=56ffeea43d2347adaab1cbe51a0aab58&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Macy%27s&sdtid=20479215&pno=1382487&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=7a1aae1af10411f1b08f4a4ee2ba6040&au=56ffeea43d2347adaab1cbe51a0aab58&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/1/8/6/3/2/3/2/300x300/22802004.thumb",
+   "posted": "2026-12-05T23:29:55+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "cupones",
+   "cat_label": "Códigos de tienda",
+   "refurb": false,
+   "glitch": false,
+   "code": "FRIEND",
+   "code_until": null,
+   "promo": "30% Off",
+   "offers": []
+  },
   {
    "id": "t73d2eaddfef",
    "title": "Apple AirPods 5 Wireless Earbuds with Active Noise Cancellation",
@@ -15745,6 +15794,33 @@
      "store": "Walmart",
      "price": 1249.0,
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20482281&pno=1382427&prop=diavail-true%7Cdincp-1%7Cdinpd-1%7Cdipgavail-true&pv=f57d3c82f0f311f1842a46d0fa676625&au=761418401e1f4028bcaff80865c7de35&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
+  {
+   "id": "t2e4cd86ab63",
+   "title": "Energizer Recharge Pro Rechargeable AAA and AA Battery Charger With 4 NiMh Rechargeable AA Batteries",
+   "price": 15.59,
+   "old_price": 29.98,
+   "store": "Amazon",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20482554&tid=20482554&prop=diavail-true%7Cdincp-1%7Cdinpd-12%7Cdipgavail-true&pv=7b2f7092f10411f18f0d22d6224d728c&au=acb9fd410efa4a78b5874e931b563400&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20482554&tid=20482554&prop=diavail-true%7Cdincp-1%7Cdinpd-12%7Cdipgavail-true&pv=7b2f7092f10411f18f0d22d6224d728c&au=acb9fd410efa4a78b5874e931b563400&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/1/1/9/9/5/2/5/2/300x300/22799748.thumb",
+   "posted": "2026-12-05T20:46:34+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "net",
+   "cat_label": "Redes y accesorios",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 15.59,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20482554&tid=20482554&prop=diavail-true%7Cdincp-1%7Cdinpd-12%7Cdipgavail-true&pv=7b2f7092f10411f18f0d22d6224d728c&au=acb9fd410efa4a78b5874e931b563400&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18783,61 +18859,7 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Micro+Center&sdtid=20475486&tid=20475486&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=142e81eaf00911f19ccd2e49e07f41c7&au=01097f50022d43d1b2ed27d219d9ac49&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
-  },
-  {
-   "id": "t42a49ea6c0f",
-   "title": "2400Dpi Tecknet Slim Travel Bluetooth Rechargeable Silent Wireless Mouse (Silver)",
-   "price": 6.99,
-   "old_price": 16.34,
-   "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20475393&tid=20475393&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=68c79e62f01d11f18432323a0987ac77&au=e83439464c5a4b539aed4e7e81a5fa5f&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20475393&tid=20475393&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=68c79e62f01d11f18432323a0987ac77&au=e83439464c5a4b539aed4e7e81a5fa5f&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/3/5/9/0/8/1/7/9/300x300/22781835.thumb",
-   "posted": "2026-12-04T16:31:43+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "net",
-   "cat_label": "Redes y accesorios",
-   "refurb": false,
-   "glitch": false,
-   "code": "VBEA55GD",
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 6.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20475393&tid=20475393&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=68c79e62f01d11f18432323a0987ac77&au=e83439464c5a4b539aed4e7e81a5fa5f&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
-  },
-  {
-   "id": "tcefbeb974da",
-   "title": "Refurb: Corsair RM750e Fully Modular Low-Noise ATX Power Supply",
-   "price": 44.99,
-   "old_price": 114.99,
-   "store": "Corsair",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Corsair&sdtid=20475342&tid=20475342&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=f7fc33f6f07511f1b8daea7bb417e21e&au=c7092d6f09ea43879dc1fc4c85b3ef27&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Corsair&sdtid=20475342&tid=20475342&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=f7fc33f6f07511f1b8daea7bb417e21e&au=c7092d6f09ea43879dc1fc4c85b3ef27&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/1/6/0/1/6/4/7/5/300x300/22781748.thumb",
-   "posted": "2026-12-04T16:25:38+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "parts",
-   "cat_label": "Componentes",
-   "refurb": true,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Corsair",
-     "price": 44.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Corsair&sdtid=20475342&tid=20475342&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=f7fc33f6f07511f1b8daea7bb417e21e&au=c7092d6f09ea43879dc1fc4c85b3ef27&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
   }
  ],
- "updated": "2026-12-05T23:28:25+00:00"
+ "updated": "2026-12-05T23:35:48+00:00"
 }
