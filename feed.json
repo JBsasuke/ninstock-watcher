@@ -2485,7 +2485,7 @@
    "needs_cat": false,
    "refurb": false,
    "code": "SUPER20",
-   "code_until": "2026-11-30",
+   "code_until": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20460489&pno=1381038&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a8b7897aeef011f1bfdc1e6a4baf9119&au=baabdb6fc7514c408110c05cd5018fcb&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
@@ -3215,7 +3215,7 @@
    "category_ok": true
   }
  ],
- "deku_checked": "2026-12-06T03:29:04+00:00",
+ "deku_checked": "2026-12-06T04:32:58+00:00",
  "deals": [
   {
    "id": "65944795207c",
@@ -4113,6 +4113,31 @@
    "refurb": false,
    "glitch": false,
    "code": null,
+   "code_until": null
+  },
+  {
+   "id": "2873da40824a",
+   "title": "Paper Mario: The Thousand-Year Door (Nintendo Switch) + Free S&H",
+   "price": 35.99,
+   "old_price": 59.99,
+   "store": "Woot!",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20460489&pno=1381038&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a8b7897aeef011f1bfdc1e6a4baf9119&au=baabdb6fc7514c408110c05cd5018fcb&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20460489&pno=1381038&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a8b7897aeef011f1bfdc1e6a4baf9119&au=baabdb6fc7514c408110c05cd5018fcb&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "offers": [
+    {
+     "store": "Woot!",
+     "price": 35.99,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20460489&pno=1381038&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a8b7897aeef011f1bfdc1e6a4baf9119&au=baabdb6fc7514c408110c05cd5018fcb&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ],
+   "image": "https://static.slickdealscdn.com/attachment/8/6/6/3/0/300x300/22757244.thumb",
+   "kind": "game",
+   "collector": false,
+   "posted": "2026-12-03T08:05:27+00:00",
+   "digital": null,
+   "refurb": false,
+   "glitch": false,
+   "code": "SUPER20",
    "code_until": null
   },
   {
@@ -8601,7 +8626,7 @@
      "url": "https://www.walmart.com/ip/20659203331"
     }
    ],
-   "offers_checked": "2026-12-05T22:21:47+00:00",
+   "offers_checked": "2026-12-06T04:33:14+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "PQube",
    "digital": {
@@ -8675,7 +8700,7 @@
      "url": "https://www.amazon.com/dp/B0GWB28TPR"
     }
    ],
-   "offers_checked": "2026-12-05T22:21:47+00:00",
+   "offers_checked": "2026-12-06T04:33:14+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Gameloft",
    "digital": {
@@ -8707,7 +8732,7 @@
      "url": "https://www.gamestop.com/products/ratatan/445476.html"
     }
    ],
-   "offers_checked": "2026-12-05T22:21:47+00:00",
+   "offers_checked": "2026-12-06T04:33:14+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Game Source Entertainment",
    "digital": {
@@ -8738,7 +8763,7 @@
      "url": "https://www.gamestop.com/products/the-witchs-bakery/442058.html"
     }
    ],
-   "offers_checked": "2026-12-05T22:21:47+00:00",
+   "offers_checked": "2026-12-06T04:33:14+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Silver Lining Interactive",
    "digital": {
@@ -8765,11 +8790,6 @@
      "url": "https://www.amazon.com/dp/B0H8B9BG5C"
     },
     {
-     "store": "Best Buy",
-     "price": 49.99,
-     "url": "https://www.bestbuy.com/site/6686261.p?skuId=6686261"
-    },
-    {
      "store": "GameStop",
      "price": 49.99,
      "url": "https://www.gamestop.com/products/dragons-dogma-2-dark-arisen/448863.html"
@@ -8778,9 +8798,14 @@
      "store": "Target",
      "price": 49.99,
      "url": "https://www.target.com/p/-/A-1012539829"
+    },
+    {
+     "store": "Best Buy",
+     "price": 49.99,
+     "url": "https://www.bestbuy.com/site/6686261.p?skuId=6686261"
     }
    ],
-   "offers_checked": "2026-12-05T22:21:47+00:00",
+   "offers_checked": "2026-12-06T04:33:14+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "CAPCOM",
    "digital": {
@@ -8827,7 +8852,7 @@
      "url": "https://www.walmart.com/ip/21254752741"
     }
    ],
-   "offers_checked": "2026-12-05T22:21:47+00:00",
+   "offers_checked": "2026-12-06T04:33:14+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Arc Games",
    "digital": {
@@ -8858,7 +8883,7 @@
      "url": "https://www.gamestop.com/products/dave-the-diver-complete-edition/444293.html"
     }
    ],
-   "offers_checked": "2026-12-05T22:21:47+00:00",
+   "offers_checked": "2026-12-06T04:33:14+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -8874,7 +8899,7 @@
    "release_date": "2026-10-08",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-05T22:21:47+00:00",
+   "offers_checked": "2026-12-06T04:33:14+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "digital": null,
    "game_key": true,
@@ -8891,7 +8916,7 @@
    "release_date": "2026-10-08",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-05T22:21:47+00:00",
+   "offers_checked": "2026-12-06T04:33:14+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "LiTMUS",
    "digital": {
@@ -8913,11 +8938,6 @@
    "collector": false,
    "offers": [
     {
-     "store": "Walmart",
-     "price": 39.97,
-     "url": "https://www.walmart.com/ip/20507609509"
-    },
-    {
      "store": "Target",
      "price": 39.99,
      "url": "https://www.target.com/p/-/A-1012539313"
@@ -8933,7 +8953,7 @@
      "url": "https://www.gamestop.com/products/the-crew-motorfest/448804.html"
     }
    ],
-   "offers_checked": "2026-12-05T22:21:47+00:00",
+   "offers_checked": "2026-12-06T04:33:14+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Ubisoft",
    "digital": {
@@ -8954,7 +8974,7 @@
    "release_date": "2026-10-08",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-05T22:21:47+00:00",
+   "offers_checked": "2026-12-06T04:33:14+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Bandai Namco Entertainment",
    "digital": {
@@ -8996,7 +9016,7 @@
      "url": "https://www.target.com/p/-/A-1014334839"
     }
    ],
-   "offers_checked": "2026-12-05T22:21:47+00:00",
+   "offers_checked": "2026-12-06T04:33:14+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Saber Interactive Incorporated",
    "digital": {
@@ -9033,7 +9053,7 @@
      "url": "https://www.walmart.com/ip/21119362877"
     }
    ],
-   "offers_checked": "2026-12-05T22:21:47+00:00",
+   "offers_checked": "2026-12-06T04:33:14+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Nacon",
    "digital": {
@@ -9060,7 +9080,7 @@
      "url": "https://www.amazon.com/dp/B0HN4W45QG"
     }
    ],
-   "offers_checked": "2026-12-05T22:21:47+00:00",
+   "offers_checked": "2026-12-06T04:33:14+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "D3PUBLISHER",
    "digital": {
@@ -9097,7 +9117,7 @@
      "url": "https://www.target.com/p/-/A-1012070917"
     }
    ],
-   "offers_checked": "2026-12-05T22:21:47+00:00",
+   "offers_checked": "2026-12-06T04:33:14+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "SQUARE ENIX",
    "digital": {
@@ -9118,7 +9138,7 @@
    "release_date": "2026-10-01",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-05T22:21:47+00:00",
+   "offers_checked": "2026-12-06T04:33:14+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Sting",
    "digital": {
@@ -9154,7 +9174,7 @@
      "url": "https://www.walmart.com/ip/21556720768"
     }
    ],
-   "offers_checked": "2026-12-05T22:21:47+00:00",
+   "offers_checked": "2026-12-06T04:33:14+00:00",
    "first_seen": "2026-11-30T19:21:40+00:00",
    "publisher": "Something We Made",
    "digital": {
@@ -9205,7 +9225,7 @@
      "url": "https://www.target.com/p/-/A-1012015062"
     }
    ],
-   "offers_checked": "2026-12-05T22:21:47+00:00",
+   "offers_checked": "2026-12-06T04:33:14+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Nintendo",
    "digital": {
@@ -9236,7 +9256,7 @@
      "url": "https://www.gamestop.com/products/absolum/445287.html"
     }
    ],
-   "offers_checked": "2026-12-05T22:21:47+00:00",
+   "offers_checked": "2026-12-06T04:33:14+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Dotemu",
    "digital": {
@@ -9258,7 +9278,7 @@
    "offers": [
     {
      "store": "Amazon",
-     "price": 51.05,
+     "price": 51.09,
      "url": "https://www.amazon.com/dp/B0GS8TZVCW"
     },
     {
@@ -9277,7 +9297,7 @@
      "url": "https://www.target.com/p/-/A-95296384"
     }
    ],
-   "offers_checked": "2026-12-05T22:21:47+00:00",
+   "offers_checked": "2026-12-06T04:33:14+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "GungHo America",
    "digital": {
@@ -9297,7 +9317,7 @@
    "release_date": "2026-09-17",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-05T22:21:47+00:00",
+   "offers_checked": "2026-12-06T04:33:14+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": true
@@ -9313,7 +9333,7 @@
    "release_date": "2026-09-16",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-05T22:21:47+00:00",
+   "offers_checked": "2026-12-06T04:33:14+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "WRIGHT FLYER STUDIOS",
    "digital": {
@@ -9333,7 +9353,7 @@
    "release_date": "2026-09-09",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-05T22:21:47+00:00",
+   "offers_checked": "2026-12-06T04:33:14+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Alliance Arts",
    "digital": {
@@ -9379,7 +9399,7 @@
      "url": "https://www.walmart.com/ip/20905659951"
     }
    ],
-   "offers_checked": "2026-12-05T22:21:47+00:00",
+   "offers_checked": "2026-12-06T04:33:14+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Nicalis",
    "digital": {
@@ -9425,7 +9445,7 @@
      "url": "https://www.target.com/p/-/A-1012015066"
     }
    ],
-   "offers_checked": "2026-12-03T08:27:26+00:00",
+   "offers_checked": "2026-12-06T04:33:14+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Kepler Interactive",
    "digital": {
@@ -9807,7 +9827,7 @@
    "title": "Star Fox",
    "url": "https://www.dekudeals.com/items/star-fox",
    "image": "https://cdn.dekudeals.com/images/dd00d000f2a310212f9cb8e34628fe602de5f396/w540.jpg",
-   "price": 59.0,
+   "price": 59.88,
    "old_price": null,
    "release": "June 25, 2026",
    "release_date": "2026-06-25",
@@ -10299,7 +10319,7 @@
    "title": "Sonic Racing: CrossWorlds",
    "url": "https://www.dekudeals.com/items/sonic-racing-crossworlds",
    "image": "https://cdn.dekudeals.com/images/e5f71d94e22dc3b55b3202f6873e2648f128d8f8/w540.jpg",
-   "price": 56.0,
+   "price": 56.99,
    "old_price": 69.99,
    "release": "December 3, 2025",
    "release_date": "2025-12-03",
@@ -10363,20 +10383,6 @@
    "offers": [],
    "first_seen": "2026-11-29T18:48:14+00:00",
    "nintendo": true
-  },
-  {
-   "id": "deku-yooka-replaylee",
-   "title": "Yooka-Replaylee",
-   "url": "https://www.dekudeals.com/items/yooka-replaylee",
-   "image": "https://cdn.dekudeals.com/images/e88abcb3d3a5cb6d699707051fede259280ef5c6/w540.jpg",
-   "price": 41.99,
-   "old_price": 49.99,
-   "release": "October 9, 2025",
-   "release_date": "2025-10-09",
-   "collector": false,
-   "offers": [],
-   "first_seen": "2026-11-29T18:48:14+00:00",
-   "nintendo": false
   },
   {
    "id": "deku-daemon-x-machina-titanic-scion",
@@ -11170,6 +11176,27 @@
    "real_old": 12.52
   },
   {
+   "id": "t6178d6b2686",
+   "title": "WWB 100W GaN USB-C Wall Charger w/ 10' 100W USB-C Cable $12.99 + Free Shipping w/ Prime or on $35+",
+   "price": 12.99,
+   "old_price": 32.99,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20484483-wwb-100w-gan-usb-c-wall-charger-w-10-100w-usb-c-cable-12-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/1/1/3/3/5/6/0/300x300/22804548.thumb",
+   "posted": "2026-12-06T03:55:24+00:00",
+   "cat": "net",
+   "cat_label": "Redes y accesorios",
+   "prio": 7,
+   "refurb": false,
+   "code": "K4SHYLFT",
+   "code_until": null,
+   "promo": null,
+   "checked_at": "2026-12-06T04:35:00+00:00",
+   "real_price": 12.99,
+   "real_old": 32.99,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20484483&tid=20484483&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=659f9b2ef12e11f196d246561a256d73&au=80666da4273149b5972161dd8f20f751&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "t7bd0ceb8ba8",
    "title": "DeWALT 20V MAX XR Brushless 3-Speed 1/4\" Impact Driver (Tool Only) $99 + Free S&H on $150+",
    "price": 99.0,
@@ -11240,6 +11267,27 @@
    "checked_at": "2026-12-06T03:15:40+00:00",
    "real_price": 79.0,
    "real_old": 129.99
+  },
+  {
+   "id": "t47b165d76ab",
+   "title": "Niveaya 2 Pack Waterproof Fanny Pack cell phone dry bag - $7.49 after coupon",
+   "price": 7.49,
+   "old_price": 14.99,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20484174-niveaya-2-pack-waterproof-fanny-pack-cell-phone-dry-bag-7-49-after-coupon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/4/2/9/6/9/300x300/22803699.thumb",
+   "posted": "2026-12-06T02:44:07+00:00",
+   "cat": "otros",
+   "cat_label": "Otros",
+   "prio": 15,
+   "refurb": false,
+   "code": "1TSWXP60",
+   "code_until": "2026-12-31",
+   "promo": null,
+   "checked_at": "2026-12-06T04:35:02+00:00",
+   "real_price": 7.49,
+   "real_old": 14.99,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20484174&tid=20484174&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=66c1a48ef12e11f1b04892c84fcde135&au=1658dd56fa9c45b28ccafc3a26151fb8&action_source=Deal+Details+-+Sticky+Bar+CTA"
   },
   {
    "id": "t9837badeea1",
@@ -11513,6 +11561,24 @@
    "real_old": 12.52
   },
   {
+   "id": "t87e43f7bcc2",
+   "title": "3-Piece Keyli Laptop Tote Bag (Beige-black-brown) $10.92",
+   "price": 10.92,
+   "old_price": 21.84,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20483286-3-piece-keyli-laptop-tote-bag-beige-black-brown-10-92?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22801686.thumb",
+   "posted": "2026-12-05T23:14:29+00:00",
+   "cat": "pc",
+   "cat_label": "Computadoras",
+   "prio": 1,
+   "refurb": false,
+   "checked_at": "2026-12-06T04:35:04+00:00",
+   "real_price": 10.92,
+   "real_old": 21.84,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20483286&tid=20483286&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=67d8d98cf12e11f193716a6adae080f9&au=a95c564f556f4f678a6b0314967b21e1&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "tbabd692811d",
    "title": "BestBuy YMMV Microsoft - Surface Pro - Copilot+ PC - 13” Touchscreen - Snapdragon X Plus - 16GB Memory - 512GB SSD - Device Only (11th Ed) - Sapphire OPEN BOX FAIR $572.99",
    "price": 572.99,
@@ -11751,6 +11817,24 @@
    "checked_at": "2026-12-05T21:36:41+00:00",
    "real_price": 1249.0,
    "real_old": 1679.99
+  },
+  {
+   "id": "t3d1d9778896",
+   "title": "JBL EON712 1300W 12-inch Powered PA Speaker | Portable PA speaker with 1300W output, 12 inch woofer, Bluetooth and 3CH mixer $419.99",
+   "price": 419.99,
+   "old_price": 549.0,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20482566-jbl-eon712-1300w-12-inch-powered-pa-speaker-portable-pa-speaker-with-1300w-output-12-inch-woofer-bluetooth-and-3ch-mixer-419-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/1/1/1/4/0/3/1/6/300x300/22799814.thumb",
+   "posted": "2026-12-05T20:54:59+00:00",
+   "cat": "audio",
+   "cat_label": "Audio",
+   "prio": 6,
+   "refurb": false,
+   "checked_at": "2026-12-06T04:35:06+00:00",
+   "real_price": 419.99,
+   "real_old": 549.0,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20482566&tid=20482566&prop=diavail-true%7Cdincp-2%7Cdinpd-0%7Cdipgavail-true&pv=68f15aecf12e11f19d3f7e73b41fddfa&au=bec293b0bd86411d827fde4fa5f23403&action_source=Deal+Details+-+Sticky+Bar+CTA"
   },
   {
    "id": "t2e4cd86ab63",
@@ -13938,8 +14022,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20476755&pno=1382040&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=fa87806ef12c11f183450eac4b1bb620&au=41b4935a442b475a83fec0b82a0be45b&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-06T04:24:51+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20476755&pno=1382040&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=6a143606f12e11f1aef356b0967d94a6&au=2970bc8d3301435fa9ea3a4cbda2f25d&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-06T04:35:08+00:00",
    "real_price": 1.97,
    "real_old": 4.97
   },
@@ -14946,8 +15030,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20476755&pno=1382040&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=fba36846f12c11f19c473600f033ec25&au=8346d8275eed4103b4ebb385ba8e8de6&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-06T04:24:53+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20476755&pno=1382040&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=6b32f23ef12e11f1a9d74614750280a2&au=a35c524bced24677b2f04828eb01ab6f&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-06T04:35:09+00:00",
    "real_price": 1.97,
    "real_old": 4.97
   },
@@ -15501,87 +15585,36 @@
    "checked_at": "2026-12-05T07:01:25+00:00",
    "real_price": 429.0,
    "real_old": 718.0
-  },
-  {
-   "id": "tc2f71dfa889",
-   "title": "18\" Dr. Air Queen Air Mattress w/ Built-In Pump $62.99 + Free Shipping",
-   "price": 62.99,
-   "old_price": 115.99,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20475789-18-dr-air-queen-air-mattress-w-built-in-pump-62-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/2/7/3/8/6/3/8/7/300x300/22782945.thumb",
-   "posted": "2026-12-04T17:30:40+00:00",
-   "cat": "home",
-   "cat_label": "Hogar",
-   "prio": 20,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20475789&tid=20475789&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=efc48a34f01211f1808136892aef4e81&au=960a3a29836f401da5a514a80b501912&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-04T18:45:55+00:00",
-   "real_price": 62.99,
-   "real_old": 115.99
-  },
-  {
-   "id": "t0481f7fedff",
-   "title": "Klipsch Nashville IP67 Portable Bluetooth 5.3 Speaker w/ 360° Audio & 24-Hour Battery $79.99 + Free Shipping",
-   "price": 79.99,
-   "old_price": 159.0,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20475762-klipsch-nashville-ip67-portable-bluetooth-5-3-speaker-w-360-audio-24-hour-battery-79-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/22782885.thumb",
-   "posted": "2026-12-04T17:27:10+00:00",
-   "cat": "audio",
-   "cat_label": "Audio",
-   "prio": 6,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20475762&tid=20475762&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=b775a1a6f00b11f1a3a39677f68ddee6&au=f1ee37b3be02459baeab517797621671&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-04T17:54:14+00:00",
-   "real_price": 79.99,
-   "real_old": 159.0
-  },
-  {
-   "id": "t28713238243",
-   "title": "wegear TW9 Hybrid Active Noise Cancelling Wireless Earbuds (Black or White) $8.50",
-   "price": 8.5,
-   "old_price": 29.99,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20468577-wegear-tw9-hybrid-anc-wireless-earbuds-w-6-mic-ai-clear-calls-12mm-drivers-30h-playtime-8-50-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/8/3/9/2/300x300/22763637.thumb",
-   "posted": "2026-12-04T17:26:21+00:00",
-   "cat": "audio",
-   "cat_label": "Audio",
-   "prio": 6,
-   "refurb": false,
-   "code": "OJ7C3ASP",
-   "code_until": null,
-   "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20468577&pno=1381818&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=0061b700f00811f19982ce8d29a6c6b0&au=e1532337d93e45ba90807487b9dc4a68&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-04T17:27:38+00:00",
-   "real_price": 8.5,
-   "real_old": 29.99
-  },
-  {
-   "id": "tf4992615ae8",
-   "title": "wegear TW9 Hybrid Active Noise Cancelling Wireless Earbuds (White) $8.50",
-   "price": 8.5,
-   "old_price": 29.99,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20468577-wegear-tw9-hybrid-active-noise-cancelling-wireless-earbuds-white-8-50?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/8/3/9/2/300x300/22763637.thumb",
-   "posted": "2026-12-04T17:26:21+00:00",
-   "cat": "audio",
-   "cat_label": "Audio",
-   "prio": 6,
-   "refurb": false,
-   "code": "OJ7C3ASP",
-   "code_until": null,
-   "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20468577&pno=1381818&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=bde2a4f0f04a11f19a74ea8e94a29901&au=99c9edb93ce842f0811236bd96cd34a1&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-05T01:25:23+00:00",
-   "real_price": 8.5,
-   "real_old": 29.99
   }
  ],
  "tech": [
+  {
+   "id": "t6178d6b2686",
+   "title": "WWB 100W GaN USB-C Wall Charger",
+   "price": 12.99,
+   "old_price": 32.99,
+   "store": "Amazon",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20484483&tid=20484483&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=659f9b2ef12e11f196d246561a256d73&au=80666da4273149b5972161dd8f20f751&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20484483&tid=20484483&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=659f9b2ef12e11f196d246561a256d73&au=80666da4273149b5972161dd8f20f751&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/1/1/3/3/5/6/0/300x300/22804548.thumb",
+   "posted": "2026-12-06T03:55:24+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "net",
+   "cat_label": "Redes y accesorios",
+   "refurb": false,
+   "glitch": false,
+   "code": "K4SHYLFT",
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 12.99,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20484483&tid=20484483&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=659f9b2ef12e11f196d246561a256d73&au=80666da4273149b5972161dd8f20f751&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
   {
    "id": "t415549bc72c",
    "title": "ASUS ROG Desktop: Ryzen 9 9950X3D, RX 9070 XT 16GB, 64GB DDR5, 2TB SSD + Free S&H",
@@ -15660,6 +15693,33 @@
      "store": "Walmart",
      "price": 79.0,
      "url": "https://www.walmart.com/ip/20951672018"
+    }
+   ]
+  },
+  {
+   "id": "t47b165d76ab",
+   "title": "Niveaya 2 Pack Waterproof Fanny Pack cell phone dry bag - after coupon",
+   "price": 7.49,
+   "old_price": 14.99,
+   "store": "Amazon",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20484174&tid=20484174&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=66c1a48ef12e11f1b04892c84fcde135&au=1658dd56fa9c45b28ccafc3a26151fb8&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20484174&tid=20484174&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=66c1a48ef12e11f1b04892c84fcde135&au=1658dd56fa9c45b28ccafc3a26151fb8&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/4/2/9/6/9/300x300/22803699.thumb",
+   "posted": "2026-12-06T02:44:07+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "otros",
+   "cat_label": "Otros",
+   "refurb": false,
+   "glitch": false,
+   "code": "1TSWXP60",
+   "code_until": "2026-12-31",
+   "promo": null,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 7.49,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20484174&tid=20484174&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=66c1a48ef12e11f1b04892c84fcde135&au=1658dd56fa9c45b28ccafc3a26151fb8&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -15874,6 +15934,33 @@
    "offers": []
   },
   {
+   "id": "t87e43f7bcc2",
+   "title": "3-Piece Keyli Laptop Tote Bag (Beige-black-brown)",
+   "price": 10.92,
+   "old_price": 21.84,
+   "store": "Amazon",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20483286&tid=20483286&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=67d8d98cf12e11f193716a6adae080f9&au=a95c564f556f4f678a6b0314967b21e1&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20483286&tid=20483286&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=67d8d98cf12e11f193716a6adae080f9&au=a95c564f556f4f678a6b0314967b21e1&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22801686.thumb",
+   "posted": "2026-12-05T23:14:29+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "pc",
+   "cat_label": "Computadoras",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 10.92,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20483286&tid=20483286&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=67d8d98cf12e11f193716a6adae080f9&au=a95c564f556f4f678a6b0314967b21e1&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
+  {
    "id": "tbabd692811d",
    "title": "BestBuy YMMV Microsoft - Surface Pro - Copilot+ PC - 13” Touchscreen - Snapdragon X Plus - 16GB Memory - 512GB SSD - Device Only (11th Ed) - Sapphire OPEN BOX FAIR",
    "price": 572.99,
@@ -16059,6 +16146,33 @@
      "store": "Walmart",
      "price": 1249.0,
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20482281&pno=1382427&prop=diavail-true%7Cdincp-1%7Cdinpd-1%7Cdipgavail-true&pv=f57d3c82f0f311f1842a46d0fa676625&au=761418401e1f4028bcaff80865c7de35&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
+  {
+   "id": "t3d1d9778896",
+   "title": "JBL EON712 1300W 12-inch Powered PA Speaker | Portable PA speaker with 1300W output, 12 inch woofer, Bluetooth and 3CH mixer",
+   "price": 419.99,
+   "old_price": 549.0,
+   "store": "Amazon",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20482566&tid=20482566&prop=diavail-true%7Cdincp-2%7Cdinpd-0%7Cdipgavail-true&pv=68f15aecf12e11f19d3f7e73b41fddfa&au=bec293b0bd86411d827fde4fa5f23403&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20482566&tid=20482566&prop=diavail-true%7Cdincp-2%7Cdinpd-0%7Cdipgavail-true&pv=68f15aecf12e11f19d3f7e73b41fddfa&au=bec293b0bd86411d827fde4fa5f23403&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/1/1/1/4/0/3/1/6/300x300/22799814.thumb",
+   "posted": "2026-12-05T20:54:59+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "audio",
+   "cat_label": "Audio",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 419.99,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20482566&tid=20482566&prop=diavail-true%7Cdincp-2%7Cdinpd-0%7Cdipgavail-true&pv=68f15aecf12e11f19d3f7e73b41fddfa&au=bec293b0bd86411d827fde4fa5f23403&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18671,109 +18785,7 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+INIU&sdtid=20476200&tid=20476200&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=783bafacf01b11f1a58496efcb1137af&au=9ca9dfdb0b5e4029a38b592ac98d617f&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
-  },
-  {
-   "id": "t288fab05edf",
-   "title": "JanSport Main Campus 32L Backpack",
-   "price": 20.0,
-   "old_price": 62.0,
-   "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20476098&tid=20476098&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=a313c332f02411f18d4ec65cd1f9a7a8&au=f770556989174edf9a1ce362f12f99ce&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20476098&tid=20476098&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=a313c332f02411f18d4ec65cd1f9a7a8&au=f770556989174edf9a1ce362f12f99ce&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/2/0/5/3/8/1/8/4/300x300/22783848.thumb",
-   "posted": "2026-12-04T18:35:24+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "pc",
-   "cat_label": "Computadoras",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 20.0,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20476098&tid=20476098&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=a313c332f02411f18d4ec65cd1f9a7a8&au=f770556989174edf9a1ce362f12f99ce&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
-  },
-  {
-   "id": "t296cc4224fa",
-   "title": "baleaf Womens Fleece Lined Leggings with Pockets Thick Pants Dark Gray XXL | High Waisted, Warm Thermal Winter Snow Pant, Insulated, for Cold Weather, Yoga, Workout, Casual",
-   "price": 14.99,
-   "old_price": 40.99,
-   "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20476083&tid=20476083&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=9b9c809af05f11f18c96a27b7eff6689&au=3c2def4547ef4f2abf6da6de887e7549&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20476083&tid=20476083&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=9b9c809af05f11f18c96a27b7eff6689&au=3c2def4547ef4f2abf6da6de887e7549&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/22783827.thumb",
-   "posted": "2026-12-04T18:30:50+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "pc",
-   "cat_label": "Computadoras",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 14.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20476083&tid=20476083&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=9b9c809af05f11f18c96a27b7eff6689&au=3c2def4547ef4f2abf6da6de887e7549&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
-  },
-  {
-   "id": "t02ea62031e6",
-   "title": "Sephora Beauty Insider Sale 20% Off Purchase",
-   "price": null,
-   "old_price": null,
-   "store": "Sephora",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Sephora&sdtid=20476041&tid=20476041&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=0c7541e8f02011f18dd4465b2e5df337&au=71e8fdc64500498f88512a6c9aa5e57c&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Sephora&sdtid=20476041&tid=20476041&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=0c7541e8f02011f18dd4465b2e5df337&au=71e8fdc64500498f88512a6c9aa5e57c&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/1/9/1/2/6/8/2/300x300/22783707.thumb",
-   "posted": "2026-12-04T18:25:12+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "cupones",
-   "cat_label": "Códigos de tienda",
-   "refurb": false,
-   "glitch": false,
-   "code": "BIGDEAL",
-   "code_until": null,
-   "promo": "20% Off",
-   "offers": []
-  },
-  {
-   "id": "t0d29234ffaa",
-   "title": "wegear Rechargeable Silent Wireless Mouse",
-   "price": 6.99,
-   "old_price": 18.99,
-   "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20468340&pno=1381830&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=b5e17d88f00b11f1b4541e976cc1cfe9&au=3b8452594fc8491b9aa62f61d615cce7&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20468340&pno=1381830&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=b5e17d88f00b11f1b4541e976cc1cfe9&au=3b8452594fc8491b9aa62f61d615cce7&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/3/1/7/1/9/9/0/1/300x300/22763100.thumb",
-   "posted": "2026-12-04T17:52:23+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "net",
-   "cat_label": "Redes y accesorios",
-   "refurb": false,
-   "glitch": false,
-   "code": "UEM0RRHQ",
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 6.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20468340&pno=1381830&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=b5e17d88f00b11f1b4541e976cc1cfe9&au=3b8452594fc8491b9aa62f61d615cce7&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
   }
  ],
- "updated": "2026-12-06T04:25:43+00:00"
+ "updated": "2026-12-06T04:35:49+00:00"
 }
