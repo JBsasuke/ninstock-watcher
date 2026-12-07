@@ -2804,7 +2804,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20473617&tid=20473617&prop=diavail-true%7Cdincp-1%7Cdinpd-18%7Cdipgavail-true&pv=c74b11eaefc711f1958182c9a5b0c22f&au=29abda0425604fa6bf678a9298c735cb&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-07T16:11:24+00:00",
+   "checked_at": "2026-12-07T22:12:13+00:00",
    "real_price": 14.97,
    "real_old": 19.93,
    "category_ok": true
@@ -2825,7 +2825,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20473617&tid=20473617&prop=diavail-true%7Cdincp-1%7Cdinpd-18%7Cdipgavail-true&pv=c8562b42efc711f1a627cebb2f5a8a42&au=b48cf9334c69452d9df0342b11f91ffc&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-07T16:11:26+00:00",
+   "checked_at": "2026-12-07T22:12:15+00:00",
    "real_price": 14.97,
    "real_old": 19.93,
    "category_ok": true
@@ -2867,7 +2867,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20473608&tid=20473608&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=c971d88cefc711f18ff41ad26f419282&au=3a77e67630bb40119492fe7026cdcbc2&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-07T16:11:29+00:00",
+   "checked_at": "2026-12-07T22:12:18+00:00",
    "real_price": 14.97,
    "real_old": 19.99,
    "category_ok": true
@@ -2888,7 +2888,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20473608&tid=20473608&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=ca95fbdaefc711f195b1cebb2f5a8a42&au=37b393056e924ab48c876705713c13a4&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-07T16:11:31+00:00",
+   "checked_at": "2026-12-07T22:12:20+00:00",
    "real_price": 14.97,
    "real_old": 19.99,
    "category_ok": true
@@ -3233,7 +3233,7 @@
    "category_ok": true
   }
  ],
- "deku_checked": "2026-12-07T21:09:48+00:00",
+ "deku_checked": "2026-12-07T22:12:21+00:00",
  "deals": [
   {
    "id": "02ebf9a3273c",
@@ -6678,11 +6678,6 @@
      "url": "https://www.amazon.com/dp/B0HHGDQ83K"
     },
     {
-     "store": "Target",
-     "price": 39.99,
-     "url": "https://www.target.com/p/-/A-1013451336"
-    },
-    {
      "store": "Best Buy",
      "price": 49.99,
      "url": "https://www.bestbuy.com/site/6691304.p?skuId=6691304"
@@ -6693,7 +6688,7 @@
      "url": "https://www.gamestop.com/products/metaphor-refantazio-steelbook-edition/451474.html"
     }
    ],
-   "offers_checked": "2026-12-07T16:02:41+00:00",
+   "offers_checked": "2026-12-07T22:12:40+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "digital": null,
    "game_key": true,
@@ -6726,7 +6721,7 @@
      "url": "https://www.walmart.com/ip/21285952515"
     }
    ],
-   "offers_checked": "2026-12-07T16:02:41+00:00",
+   "offers_checked": "2026-12-07T22:12:40+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "PQube",
    "digital": {
@@ -6747,7 +6742,7 @@
    "release_date": "2026-11-12",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-07T15:01:55+00:00",
+   "offers_checked": "2026-12-07T22:12:40+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Shochiku",
    "digital": {
@@ -6784,7 +6779,7 @@
      "url": "https://www.gamestop.com/products/metaphor-refantazio/451476.html"
     }
    ],
-   "offers_checked": "2026-12-07T16:02:41+00:00",
+   "offers_checked": "2026-12-07T22:12:40+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "SEGA",
    "digital": {
@@ -6804,8 +6799,14 @@
    "release": "November 11, 2026",
    "release_date": "2026-11-11",
    "collector": false,
-   "offers": [],
-   "offers_checked": "2026-12-07T16:02:41+00:00",
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 69.99,
+     "url": "https://www.amazon.com/dp/B0HTZCG7KL"
+    }
+   ],
+   "offers_checked": "2026-12-07T22:12:40+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "NIS America",
    "digital": {
@@ -6847,7 +6848,7 @@
      "url": "https://www.amazon.com/dp/B0HRX448GM"
     }
    ],
-   "offers_checked": "2026-12-07T16:02:41+00:00",
+   "offers_checked": "2026-12-07T22:12:40+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Aspyr",
    "digital": {
@@ -6879,7 +6880,7 @@
      "url": "https://www.amazon.com/dp/B0HJDPPY7Q"
     }
    ],
-   "offers_checked": "2026-12-07T16:02:41+00:00",
+   "offers_checked": "2026-12-07T22:12:40+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -6902,7 +6903,7 @@
     },
     {
      "store": "Amazon",
-     "price": 26.66,
+     "price": 26.77,
      "url": "https://www.amazon.com/dp/B0H6H1RPRM"
     },
     {
@@ -6921,7 +6922,7 @@
      "url": "https://www.target.com/p/-/A-1012297500"
     }
    ],
-   "offers_checked": "2026-12-07T16:02:41+00:00",
+   "offers_checked": "2026-12-07T22:12:40+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Outright Games",
    "digital": {
@@ -6973,7 +6974,7 @@
      "url": "https://www.target.com/p/-/A-1012827386"
     }
    ],
-   "offers_checked": "2026-12-07T16:02:41+00:00",
+   "offers_checked": "2026-12-07T22:12:40+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Nintendo",
    "digital": {
@@ -7014,7 +7015,7 @@
      "url": "https://www.walmart.com/ip/20963512878"
     }
    ],
-   "offers_checked": "2026-12-07T16:02:41+00:00",
+   "offers_checked": "2026-12-07T22:12:40+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "SHIFT UP",
    "digital": {
@@ -7048,9 +7049,14 @@
      "store": "GameStop",
      "price": 39.99,
      "url": "https://www.gamestop.com/products/marvels-guardians-of-the-galaxy-encore-edition/451898.html"
+    },
+    {
+     "store": "Target",
+     "price": 39.99,
+     "url": "https://www.target.com/p/-/A-1014334835"
     }
    ],
-   "offers_checked": "2026-12-07T16:02:41+00:00",
+   "offers_checked": "2026-12-07T22:12:40+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "CDE Entertainment",
    "digital": {
@@ -7071,7 +7077,7 @@
    "release_date": "2026-11-04",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-07T16:02:41+00:00",
+   "offers_checked": "2026-12-07T22:12:40+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "FURYU",
    "digital": {
@@ -7113,7 +7119,7 @@
      "url": "https://www.walmart.com/ip/20315570005"
     }
    ],
-   "offers_checked": "2026-12-07T16:02:41+00:00",
+   "offers_checked": "2026-12-07T22:12:40+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Atari",
    "digital": {
@@ -7159,7 +7165,7 @@
      "url": "https://www.walmart.com/ip/21144069234"
     }
    ],
-   "offers_checked": "2026-12-07T16:02:41+00:00",
+   "offers_checked": "2026-12-07T22:12:40+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -7186,7 +7192,7 @@
      "url": "https://www.bestbuy.com/site/6688411.p?skuId=6688411"
     }
    ],
-   "offers_checked": "2026-12-07T16:02:41+00:00",
+   "offers_checked": "2026-12-07T22:12:40+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "THQ Nordic",
    "digital": {
@@ -7207,7 +7213,7 @@
    "release_date": "2026-11-03",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-07T16:02:41+00:00",
+   "offers_checked": "2026-12-07T22:12:40+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "THQ Nordic",
    "digital": {
@@ -7244,7 +7250,7 @@
      "url": "https://www.gamestop.com/products/hello-kitty-party-land-premium-edition/447590.html"
     }
    ],
-   "offers_checked": "2026-12-07T16:02:41+00:00",
+   "offers_checked": "2026-12-07T22:12:40+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "digital": null,
    "game_key": true,
@@ -7287,7 +7293,7 @@
      "url": "https://www.bestbuy.com/site/6680330.p?skuId=6680330"
     }
    ],
-   "offers_checked": "2026-12-07T16:02:41+00:00",
+   "offers_checked": "2026-12-07T22:12:40+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Spike Chunsoft US",
    "digital": {
@@ -7333,7 +7339,7 @@
      "url": "https://www.gamestop.com/products/steins-gate-re-boot-steelbook-edition/447152.html"
     }
    ],
-   "offers_checked": "2026-12-07T16:02:41+00:00",
+   "offers_checked": "2026-12-07T22:12:40+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -7365,7 +7371,7 @@
      "url": "https://www.target.com/p/-/A-1014516338"
     }
    ],
-   "offers_checked": "2026-12-07T16:02:41+00:00",
+   "offers_checked": "2026-12-07T22:12:40+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -7407,7 +7413,7 @@
      "url": "https://www.gamestop.com/products/hello-kitty-party-land/447586.html"
     }
    ],
-   "offers_checked": "2026-12-07T16:02:41+00:00",
+   "offers_checked": "2026-12-07T22:12:40+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Bandai Namco Entertainment",
    "digital": {
@@ -7434,7 +7440,7 @@
      "url": "https://www.amazon.com/dp/B0HQ7JJ5JK"
     }
    ],
-   "offers_checked": "2026-12-07T16:02:41+00:00",
+   "offers_checked": "2026-12-07T22:12:40+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "FURYU",
    "digital": {
@@ -7481,7 +7487,7 @@
      "url": "https://www.walmart.com/ip/21107563569"
     }
    ],
-   "offers_checked": "2026-12-07T16:02:41+00:00",
+   "offers_checked": "2026-12-07T22:12:40+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Raw Fury",
    "digital": {
@@ -7549,7 +7555,7 @@
      "url": "https://www.gamestop.com/products/village-in-the-shade/445455.html"
     }
    ],
-   "offers_checked": "2026-12-07T16:02:41+00:00",
+   "offers_checked": "2026-12-07T22:12:40+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "NIS America",
    "digital": {
@@ -7606,7 +7612,7 @@
      "url": "https://www.target.com/p/-/A-1013027743"
     }
    ],
-   "offers_checked": "2026-12-07T16:02:41+00:00",
+   "offers_checked": "2026-12-07T22:12:40+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Mojang",
    "digital": {
@@ -10031,7 +10037,7 @@
    "title": "Sonic Racing: CrossWorlds",
    "url": "https://www.dekudeals.com/items/sonic-racing-crossworlds",
    "image": "https://cdn.dekudeals.com/images/e5f71d94e22dc3b55b3202f6873e2648f128d8f8/w540.jpg",
-   "price": 54.0,
+   "price": 55.53,
    "old_price": 69.99,
    "release": "December 3, 2025",
    "release_date": "2025-12-03",
@@ -10115,7 +10121,7 @@
    "title": "Daemon X Machina: Titanic Scion",
    "url": "https://www.dekudeals.com/items/daemon-x-machina-titanic-scion",
    "image": "https://cdn.dekudeals.com/images/2d6af0e7c8e0db3729111d722f75e093b9675052/w540.jpg",
-   "price": 44.95,
+   "price": 38.99,
    "old_price": 69.99,
    "release": "September 5, 2025",
    "release_date": "2025-09-05",
@@ -10217,8 +10223,8 @@
     {
      "store": "Amazon",
      "url": "https://www.amazon.com/dp/B0HJ6F8L6V",
-     "status": "disponible",
-     "since": "2026-12-07T22:06:20+00:00"
+     "status": "agotado",
+     "since": "2026-12-07T22:11:05+00:00"
     },
     {
      "store": "Walmart",
@@ -10824,6 +10830,24 @@
   }
  ],
  "raw_tech": [
+  {
+   "id": "t487db96d303",
+   "title": "OtterBox Samsung Galaxy S26 Ultra Defender Series Pro Case (Blue Sentiment, S26 Ultra) $29.39",
+   "price": 29.39,
+   "old_price": 69.99,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20494095-otterbox-samsung-galaxy-s26-ultra-defender-series-pro-case-blue-sentiment-s26-ultra-29-39?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22830345.thumb",
+   "posted": "2026-12-07T21:55:27+00:00",
+   "cat": "tablet",
+   "cat_label": "Tablets y teléfonos",
+   "prio": 5,
+   "refurb": false,
+   "checked_at": "2026-12-07T22:14:34+00:00",
+   "real_price": 29.39,
+   "real_old": 69.99,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20494095&tid=20494095&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=94d284a2f28b11f19031da119eecd402&au=f186beb886244d3da5299ba440c17add&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
   {
    "id": "tcf7f3772815",
    "title": "Open Box Excellent Samsung - Galaxy Buds4 Wireless Earbud Headphones - Black $48.99",
@@ -13155,8 +13179,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&pno=1383186&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=b800593cf28a11f18204ea087f09bda4&au=dd25392d30bc440baea7d3f3aef3376a&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-07T22:08:23+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&pno=1383186&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=96648fb8f28b11f1a8364a8b9f76e90f&au=b23cbca73a254680a1aaf1aca7473a59&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-07T22:14:36+00:00",
    "real_price": 2.48,
    "real_old": 5.79
   },
@@ -13671,8 +13695,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20486166&pno=1383051&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=b9b596acf28a11f1835f7e6ffca01688&au=b41d9d6561074d2a81bd01622f815476&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-07T22:08:26+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20486166&pno=1383051&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=97e952e2f28b11f19c55d24ebdb04f3a&au=252bd484d4a2460a94662cb07caabe00&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-07T22:14:39+00:00",
    "real_price": 2.74,
    "real_old": 3.98
   },
@@ -15249,25 +15273,36 @@
    "checked_at": "2026-12-06T16:09:46+00:00",
    "real_price": 399.0,
    "real_old": 499.0
-  },
-  {
-   "id": "t42de399673a",
-   "title": "XL Mouse Pad, 31.5 x 11.8'' Garden Flower, Tree fiddy ($3.50) @Amazon",
-   "price": 3.49,
-   "old_price": 14.0,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20486238-xl-mouse-pad-31-5-x-11-8-garden-flower-tree-fiddy-3-50-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/3/0/3/8/5/5/0/1/300x300/22809330.thumb",
-   "posted": "2026-12-06T11:39:04+00:00",
-   "cat": "net",
-   "cat_label": "Redes y accesorios",
-   "prio": 7,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Visit+Amazon&sdtid=20486238&pno=1382841&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a13b6034f18b11f181ad8a9066734ad6&au=7a79c096ae1241a695dbf2874a588976&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "expired": true
   }
  ],
  "tech": [
+  {
+   "id": "t487db96d303",
+   "title": "OtterBox Samsung Galaxy S26 Ultra Defender Series Pro Case (Blue Sentiment, S26 Ultra)",
+   "price": 29.39,
+   "old_price": 69.99,
+   "store": "Amazon",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20494095&tid=20494095&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=94d284a2f28b11f19031da119eecd402&au=f186beb886244d3da5299ba440c17add&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20494095&tid=20494095&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=94d284a2f28b11f19031da119eecd402&au=f186beb886244d3da5299ba440c17add&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22830345.thumb",
+   "posted": "2026-12-07T21:55:27+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "tablet",
+   "cat_label": "Tablets y teléfonos",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 29.39,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20494095&tid=20494095&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=94d284a2f28b11f19031da119eecd402&au=f186beb886244d3da5299ba440c17add&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
   {
    "id": "tcf7f3772815",
    "title": "Open Box Excellent Samsung - Galaxy Buds4 Wireless Earbud Headphones - Black",
@@ -17638,8 +17673,8 @@
    "price": 2.48,
    "old_price": 5.79,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&pno=1383186&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=b800593cf28a11f18204ea087f09bda4&au=dd25392d30bc440baea7d3f3aef3376a&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&pno=1383186&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=b800593cf28a11f18204ea087f09bda4&au=dd25392d30bc440baea7d3f3aef3376a&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&pno=1383186&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=96648fb8f28b11f1a8364a8b9f76e90f&au=b23cbca73a254680a1aaf1aca7473a59&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&pno=1383186&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=96648fb8f28b11f1a8364a8b9f76e90f&au=b23cbca73a254680a1aaf1aca7473a59&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/1/5/9/4/1/5/9/300x300/22770513.thumb",
    "posted": "2026-12-07T03:04:32+00:00",
    "kind": "tech",
@@ -17655,7 +17690,7 @@
     {
      "store": "Amazon",
      "price": 2.48,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&pno=1383186&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=b800593cf28a11f18204ea087f09bda4&au=dd25392d30bc440baea7d3f3aef3376a&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&pno=1383186&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=96648fb8f28b11f1a8364a8b9f76e90f&au=b23cbca73a254680a1aaf1aca7473a59&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18450,34 +18485,7 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20374509&pno=1382973&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=88f13912f1af11f18062224b823a6456&au=e455fcbf937c459fb1a70d6109734e70&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
-  },
-  {
-   "id": "t301f886a29c",
-   "title": "Apple Watch Series 12 Smartwatch: 46mm (GPS + Cellular) 42mm (GPS) + Free S&H",
-   "price": 299.0,
-   "old_price": 399.0,
-   "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20374509&pno=1382973&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=2aca1010f1b011f1b593e2ba7c5a0984&au=4fafbdc105214323b3458fbc0c4d5eae&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20374509&pno=1382973&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=2aca1010f1b011f1b593e2ba7c5a0984&au=4fafbdc105214323b3458fbc0c4d5eae&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/1/8/6/3/2/3/2/300x300/22812705.thumb",
-   "posted": "2026-12-06T19:57:54+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "tablet",
-   "cat_label": "Tablets y teléfonos",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 299.0,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20374509&pno=1382973&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=2aca1010f1b011f1b593e2ba7c5a0984&au=4fafbdc105214323b3458fbc0c4d5eae&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
   }
  ],
- "updated": "2026-12-07T22:09:23+00:00"
+ "updated": "2026-12-07T22:15:34+00:00"
 }
