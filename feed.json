@@ -1829,7 +1829,7 @@
    "store_url": "https://www.walmart.com/ip/20678969790",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-07T14:06:11+00:00",
+   "checked_at": "2026-12-07T20:08:25+00:00",
    "real_price": 34.97,
    "real_old": 69.0,
    "category_ok": true
@@ -2909,7 +2909,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20473608&tid=20473608&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=75504df8efe811f188a8961b7f1c825a&au=76a8cafa64ad4e2289c7df95732d257b&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-07T14:06:13+00:00",
+   "checked_at": "2026-12-07T20:08:28+00:00",
    "real_price": 14.97,
    "real_old": 19.99,
    "category_ok": true
@@ -3233,7 +3233,7 @@
    "category_ok": true
   }
  ],
- "deku_checked": "2026-12-07T19:06:39+00:00",
+ "deku_checked": "2026-12-07T20:08:29+00:00",
  "deals": [
   {
    "id": "02ebf9a3273c",
@@ -4314,12 +4314,12 @@
    "release_date": null,
    "collector": false,
    "offers": [],
+   "offers_checked": "2026-12-07T19:06:58+00:00",
    "first_seen": "2026-12-07T19:06:39+00:00",
-   "game_key": true,
-   "nintendo": false,
-   "digital": null,
    "publisher": "KOEI TECMO GAMES",
-   "offers_checked": "2026-12-07T19:06:58+00:00"
+   "digital": null,
+   "game_key": true,
+   "nintendo": false
   },
   {
    "id": "deku-hello-kitty-and-friends-freeze-tag-party",
@@ -4892,7 +4892,7 @@
      "url": "https://www.gamestop.com/products/tomb-raider-legacy-of-atlantis-collectors-edition/447337.html"
     }
    ],
-   "offers_checked": "2026-12-07T12:53:28+00:00",
+   "offers_checked": "2026-12-07T20:08:47+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "digital": null,
    "game_key": true,
@@ -4930,7 +4930,7 @@
      "url": "https://www.target.com/p/-/A-95076259"
     }
    ],
-   "offers_checked": "2026-12-07T13:57:36+00:00",
+   "offers_checked": "2026-12-07T20:08:47+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -4946,7 +4946,7 @@
    "release_date": "2027-05-20",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-07T13:57:36+00:00",
+   "offers_checked": "2026-12-07T20:08:47+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "SEGA of America",
    "digital": null,
@@ -4964,7 +4964,7 @@
    "release_date": "2027-05-13",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-07T13:57:36+00:00",
+   "offers_checked": "2026-12-07T20:08:47+00:00",
    "first_seen": "2026-12-02T08:29:05+00:00",
    "publisher": "NIS America",
    "digital": {
@@ -5011,7 +5011,7 @@
      "url": "https://www.walmart.com/ip/20934158284"
     }
    ],
-   "offers_checked": "2026-12-07T13:57:36+00:00",
+   "offers_checked": "2026-12-07T20:08:47+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "digital": null,
    "game_key": true,
@@ -5054,7 +5054,7 @@
      "url": "https://www.walmart.com/ip/20954464637"
     }
    ],
-   "offers_checked": "2026-12-07T13:57:36+00:00",
+   "offers_checked": "2026-12-07T20:08:47+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "SQUARE ENIX",
    "digital": {
@@ -5076,6 +5076,11 @@
    "collector": true,
    "offers": [
     {
+     "store": "Amazon",
+     "price": 89.99,
+     "url": "https://www.amazon.com/dp/B0H4NH233M"
+    },
+    {
      "store": "GameStop",
      "price": 89.99,
      "url": "https://www.gamestop.com/products/muramasa-revenant-blades-limited-edition/448059.html"
@@ -5086,7 +5091,7 @@
      "url": "https://www.target.com/p/-/A-1012070913"
     }
    ],
-   "offers_checked": "2026-12-07T13:57:36+00:00",
+   "offers_checked": "2026-12-07T20:08:47+00:00",
    "first_seen": "2026-11-12T21:57:49+00:00",
    "digital": null,
    "nintendo": false
@@ -5118,7 +5123,7 @@
      "url": "https://www.target.com/p/-/A-95076256"
     }
    ],
-   "offers_checked": "2026-12-07T13:57:36+00:00",
+   "offers_checked": "2026-12-07T20:08:47+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -5134,7 +5139,7 @@
    "release_date": "2027-03-20",
    "collector": true,
    "offers": [],
-   "offers_checked": "2026-12-07T13:57:36+00:00",
+   "offers_checked": "2026-12-07T20:08:47+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -5150,7 +5155,7 @@
    "release_date": "2027-03-20",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-07T13:57:36+00:00",
+   "offers_checked": "2026-12-07T20:08:47+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -5192,7 +5197,7 @@
      "url": "https://www.target.com/p/-/A-94948513"
     }
    ],
-   "offers_checked": "2026-12-07T13:57:36+00:00",
+   "offers_checked": "2026-12-07T20:08:47+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "IO Interactive",
    "digital": {
@@ -5239,7 +5244,7 @@
      "url": "https://www.walmart.com/ip/20969569759"
     }
    ],
-   "offers_checked": "2026-12-07T13:57:36+00:00",
+   "offers_checked": "2026-12-07T20:08:47+00:00",
    "first_seen": "2026-11-12T21:57:49+00:00",
    "publisher": "Marvelous USA (XSEED)",
    "digital": null,
@@ -5282,7 +5287,7 @@
      "url": "https://www.target.com/p/-/A-1015843562"
     }
    ],
-   "offers_checked": "2026-12-07T13:57:36+00:00",
+   "offers_checked": "2026-12-07T20:08:47+00:00",
    "first_seen": "2026-12-01T14:48:29+00:00",
    "publisher": "Nintendo",
    "digital": {
@@ -5324,7 +5329,7 @@
      "url": "https://www.walmart.com/ip/21127017185"
     }
    ],
-   "offers_checked": "2026-12-07T13:57:36+00:00",
+   "offers_checked": "2026-12-07T20:08:47+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -5366,7 +5371,7 @@
      "url": "https://www.target.com/p/-/A-1013551453"
     }
    ],
-   "offers_checked": "2026-12-07T13:57:36+00:00",
+   "offers_checked": "2026-12-07T20:08:47+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Nintendo",
    "digital": {
@@ -5408,7 +5413,7 @@
      "url": "https://www.gamestop.com/products/ys-viii-lacrimosa-of-dana/454366.html"
     }
    ],
-   "offers_checked": "2026-12-07T13:57:36+00:00",
+   "offers_checked": "2026-12-07T20:08:47+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "NIS America",
    "digital": {
@@ -5450,7 +5455,7 @@
      "url": "https://www.walmart.com/ip/20983303920"
     }
    ],
-   "offers_checked": "2026-12-07T13:57:36+00:00",
+   "offers_checked": "2026-12-07T20:08:47+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -5487,7 +5492,7 @@
      "url": "https://www.walmart.com/ip/20944173701"
     }
    ],
-   "offers_checked": "2026-12-07T13:57:36+00:00",
+   "offers_checked": "2026-12-07T20:08:47+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -5524,7 +5529,7 @@
      "url": "https://www.walmart.com/ip/20958523571"
     }
    ],
-   "offers_checked": "2026-12-07T13:57:36+00:00",
+   "offers_checked": "2026-12-07T20:08:47+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "KONAMI",
    "digital": {
@@ -5571,7 +5576,7 @@
      "url": "https://www.walmart.com/ip/20299574937"
     }
    ],
-   "offers_checked": "2026-12-07T13:57:36+00:00",
+   "offers_checked": "2026-12-07T20:08:47+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Amazon Games",
    "digital": {
@@ -5618,7 +5623,7 @@
      "url": "https://www.walmart.com/ip/20354268698"
     }
    ],
-   "offers_checked": "2026-12-07T13:57:36+00:00",
+   "offers_checked": "2026-12-07T20:08:47+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Amazon Games",
    "digital": {
@@ -5665,7 +5670,7 @@
      "url": "https://www.walmart.com/ip/20926366396"
     }
    ],
-   "offers_checked": "2026-12-07T13:57:36+00:00",
+   "offers_checked": "2026-12-07T20:08:47+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "SQUARE ENIX",
    "digital": {
@@ -5712,7 +5717,7 @@
      "url": "https://www.target.com/p/-/A-1013551450"
     }
    ],
-   "offers_checked": "2026-12-07T13:57:36+00:00",
+   "offers_checked": "2026-12-07T20:08:47+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Nintendo",
    "digital": {
@@ -5736,9 +5741,14 @@
      "store": "Best Buy",
      "price": 119.99,
      "url": "https://www.bestbuy.com/site/6691935.p?skuId=6691935"
+    },
+    {
+     "store": "Nintendo",
+     "price": 119.99,
+     "url": "https://www.nintendo.com/us/store/products/metroid-ravenous-special-edition-128115/"
     }
    ],
-   "offers_checked": "2026-12-07T13:57:36+00:00",
+   "offers_checked": "2026-12-07T20:08:47+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": true
@@ -5826,7 +5836,7 @@
      "url": "https://www.walmart.com/ip/20980064944"
     }
    ],
-   "offers_checked": "2026-12-07T13:57:36+00:00",
+   "offers_checked": "2026-12-07T20:08:47+00:00",
    "first_seen": "2026-11-12T21:57:49+00:00",
    "digital": null,
    "nintendo": false
@@ -6011,7 +6021,7 @@
    "title": "Shikhondo: Blue Pieta",
    "url": "https://www.dekudeals.com/items/shikhondo-blue-pieta",
    "image": "https://cdn.dekudeals.com/images/fcd6ac5db0a48c12a231f7e01f8c7d5861c376a2/w540.jpg",
-   "price": null,
+   "price": 59.99,
    "old_price": null,
    "release": "December 10, 2026",
    "release_date": "2026-12-10",
@@ -6096,7 +6106,7 @@
    "title": "Ninja Baseball League-Man: Bases Loaded",
    "url": "https://www.dekudeals.com/items/ninja-baseball-league-man-bases-loaded",
    "image": "https://cdn.dekudeals.com/images/6f43aba3c3390c35c2f8e918c34c7d52eb4e8d89/w540.jpg",
-   "price": null,
+   "price": 59.99,
    "old_price": null,
    "release": "December 9, 2026",
    "release_date": "2026-12-09",
@@ -10014,7 +10024,7 @@
    "title": "Sonic Racing: CrossWorlds",
    "url": "https://www.dekudeals.com/items/sonic-racing-crossworlds",
    "image": "https://cdn.dekudeals.com/images/e5f71d94e22dc3b55b3202f6873e2648f128d8f8/w540.jpg",
-   "price": 39.99,
+   "price": 43.55,
    "old_price": 69.99,
    "release": "December 3, 2025",
    "release_date": "2025-12-03",
@@ -10126,7 +10136,7 @@
    "title": "Cyberpunk 2077: Ultimate Edition",
    "url": "https://www.dekudeals.com/items/cyberpunk-2077-phantom-liberty-bundle",
    "image": "https://cdn.dekudeals.com/images/f1d37235840e4e1ee56d70e4d391ecc60bcf2015/w540.jpg",
-   "price": 54.04,
+   "price": 53.6,
    "old_price": 69.99,
    "release": "June 5, 2025",
    "release_date": "2025-06-05",
@@ -10392,6 +10402,18 @@
   }
  ],
  "news": [
+  {
+   "id": "3c8daf8b453a",
+   "date_ok": true,
+   "seeded": true,
+   "title": "The Eldin region, piping-hot peaks inhabited by the Gorons. 🌋",
+   "summary": "Journey throughout The Legend of Zelda: Breath of the Wild – Nintendo Switch 2 Edition.​",
+   "lang": "en",
+   "source": "Nintendo",
+   "url": "https://www.youtube.com/shorts/00OsuP1Xv6k",
+   "image": "https://i.ytimg.com/vi/00OsuP1Xv6k/hqdefault.jpg",
+   "posted": "2026-12-07T20:00:32+00:00"
+  },
   {
    "id": "0c86c78d7a04",
    "date_ok": true,
@@ -10827,18 +10849,6 @@
    "url": "https://www.youtube.com/watch?v=59x5jVcbm7c",
    "image": "https://i.ytimg.com/vi/59x5jVcbm7c/hqdefault.jpg",
    "posted": "2026-11-29T19:27:38+00:00"
-  },
-  {
-   "id": "a5e0c0e6d34c",
-   "date_ok": true,
-   "seeded": true,
-   "title": "Absolutely ZONKED out after that meal.",
-   "summary": "",
-   "lang": "en",
-   "source": "Nintendo",
-   "url": "https://www.youtube.com/shorts/O_C2DgDlC90",
-   "image": "https://i.ytimg.com/vi/O_C2DgDlC90/hqdefault.jpg",
-   "posted": "2026-11-26T23:00:29+00:00"
   }
  ],
  "raw_tech": [
@@ -11013,6 +11023,24 @@
    "real_old": 29.99
   },
   {
+   "id": "t7bfd3d6c77c",
+   "title": "4-Pack 1Kg PLA/PETG 1.75mm 3D Printer Filament Spool Bundles(Various Colors) From $35.99 + Free Shipping",
+   "price": 35.99,
+   "old_price": 42.99,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20492694-4-pack-1kg-pla-petg-1-75mm-3d-printer-filament-spool-bundles-various-colors-from-35-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/4/0/4/0/3/4/4/300x300/22825380.thumb",
+   "posted": "2026-12-07T18:08:48+00:00",
+   "cat": "net",
+   "cat_label": "Redes y accesorios",
+   "prio": 7,
+   "refurb": false,
+   "checked_at": "2026-12-07T20:10:42+00:00",
+   "real_price": 35.99,
+   "real_old": 42.99,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20492694&tid=20492694&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=474a63c8f27a11f18750ced65910fd19&au=23c615f6000145b3b90343fe830e3da5&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "tc24a3e51cab",
    "title": "Cassini 1000mm x 120mm Reflector Telescope w/ Smartphone Adapter & Electronic Finderscope $84.99 + Free Shipping w/ Prime or $6 Fee per Order",
    "price": 84.99,
@@ -11157,10 +11185,10 @@
    "code": "WR3J2184",
    "code_until": null,
    "promo": null,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20492235&tid=20492235&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=6cd6bb2ef27911f194d3324aed4c3ce8&au=40248c4632594ddfa1808bd9612f71fe&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-07T20:04:36+00:00",
    "real_price": 129.99,
-   "real_old": 339.99,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20492235&tid=20492235&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=6cd6bb2ef27911f194d3324aed4c3ce8&au=40248c4632594ddfa1808bd9612f71fe&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_old": 339.99
   },
   {
    "id": "tb1cabfbec5c",
@@ -12279,6 +12307,9 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
+   "code": "7RFNS26E",
+   "code_until": null,
+   "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20478873&pno=1382640&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=2d50b480f21211f194979e58eade4473&au=c63348c608364b8dbbe86f4b4c280eb8&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-07T07:45:31+00:00",
    "real_price": 9.99,
@@ -12858,8 +12889,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&pno=1383186&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=6e1c6ac4f27911f1a5bd16b369faccac&au=ec8bc252213b4d049c145a0a141dde73&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-07T20:04:38+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&pno=1383186&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=48da6a6cf27a11f1b86af64685e2af3c&au=dbd9b074a1dc4ffe859781761dacccba&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-07T20:10:45+00:00",
    "real_price": 2.48,
    "real_old": 5.79
   },
@@ -13374,8 +13405,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20486166&pno=1383051&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=6f8e58ccf27911f186996ef179e19ce2&au=1080ffcc20a448d5b3c1802926be1407&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-07T20:04:40+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20486166&pno=1383051&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=4a2c0a2ef27a11f1bf55e676bc21e939&au=bbdbe9f4050e4fd587355916a7806a8a&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-07T20:10:47+00:00",
    "real_price": 2.74,
    "real_old": 3.98
   },
@@ -15035,8 +15066,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20486181&tid=20486181&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=70d66fa8f27911f1b8026ed640e8669a&au=4a046cca59754eec9d7dfe1987896c43&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-07T20:04:42+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20486181&tid=20486181&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=4b631d74f27a11f1a696ced65910fd19&au=b01c25678a254d45ab4184399c434db5&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-07T20:10:49+00:00",
    "real_price": 3.82,
    "real_old": 30.0
   },
@@ -15053,8 +15084,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20486166&pno=1383051&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=72033848f27911f1a9da26daccb7d7cb&au=e72d52e4a6b94b5190f0830da7bbd7c2&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-07T20:04:44+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20486166&pno=1383051&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=4c8c718cf27a11f1a79ab61906222cf0&au=372f4f3ad86a48af9e91f9241d3cf518&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-07T20:10:51+00:00",
    "real_price": 2.74,
    "real_old": 3.98
   },
@@ -15253,24 +15284,6 @@
    "checked_at": "2026-12-06T09:04:52+00:00",
    "real_price": 39.19,
    "real_old": 49.99
-  },
-  {
-   "id": "t56e1f5d4d0b",
-   "title": "5.25\" PreSonus Eris E5 2-Way Near Field Studio Monitor (Single) $80 + Free S&H",
-   "price": 79.99,
-   "old_price": 109.99,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20480718-79-99-5-25-presonus-eris-e5-2-way-near-field-studio-monitor-single-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/3/5/9/4/0/2/8/300x300/22807875.thumb",
-   "posted": "2026-12-06T08:23:15+00:00",
-   "cat": "monitor",
-   "cat_label": "Monitores",
-   "prio": 4,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20480718&pno=1382781&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-false&pv=14e3d49af14f11f1a18ee211a42a8bf1&au=3bc81b2765b84b5bb3938ae2e02f120e&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-06T08:28:58+00:00",
-   "real_price": 79.99,
-   "real_old": 109.99
   }
  ],
  "tech": [
@@ -15508,6 +15521,33 @@
      "store": "Amazon",
      "price": 12.98,
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20492715&tid=20492715&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=2118bb78f27011f18dd19a39328dd9db&au=da1251715f1b43b7990b2a7669ef2793&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
+  {
+   "id": "t7bfd3d6c77c",
+   "title": "4-Pack 1Kg PLA/PETG 1.75mm 3D Printer Filament Spool Bundles(Various Colors) From",
+   "price": 35.99,
+   "old_price": 42.99,
+   "store": "Amazon",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20492694&tid=20492694&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=474a63c8f27a11f18750ced65910fd19&au=23c615f6000145b3b90343fe830e3da5&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20492694&tid=20492694&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=474a63c8f27a11f18750ced65910fd19&au=23c615f6000145b3b90343fe830e3da5&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/4/0/4/0/3/4/4/300x300/22825380.thumb",
+   "posted": "2026-12-07T18:08:48+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "net",
+   "cat_label": "Redes y accesorios",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 35.99,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20492694&tid=20492694&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=474a63c8f27a11f18750ced65910fd19&au=23c615f6000145b3b90343fe830e3da5&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -16790,7 +16830,7 @@
    "cat_label": "Tablets y teléfonos",
    "refurb": false,
    "glitch": false,
-   "code": null,
+   "code": "7RFNS26E",
    "code_until": null,
    "promo": null,
    "offers": [
@@ -17347,8 +17387,8 @@
    "price": 2.48,
    "old_price": 5.79,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&pno=1383186&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=6e1c6ac4f27911f1a5bd16b369faccac&au=ec8bc252213b4d049c145a0a141dde73&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&pno=1383186&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=6e1c6ac4f27911f1a5bd16b369faccac&au=ec8bc252213b4d049c145a0a141dde73&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&pno=1383186&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=48da6a6cf27a11f1b86af64685e2af3c&au=dbd9b074a1dc4ffe859781761dacccba&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&pno=1383186&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=48da6a6cf27a11f1b86af64685e2af3c&au=dbd9b074a1dc4ffe859781761dacccba&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/1/5/9/4/1/5/9/300x300/22770513.thumb",
    "posted": "2026-12-07T03:04:32+00:00",
    "kind": "tech",
@@ -17364,7 +17404,7 @@
     {
      "store": "Amazon",
      "price": 2.48,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&pno=1383186&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=6e1c6ac4f27911f1a5bd16b369faccac&au=ec8bc252213b4d049c145a0a141dde73&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&pno=1383186&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=48da6a6cf27a11f1b86af64685e2af3c&au=dbd9b074a1dc4ffe859781761dacccba&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18456,34 +18496,7 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20468178&pno=1382922&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=f64788acf19d11f19b12768b8b136c33&au=4752289ecedd46d6b5b8f3e8972433aa&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
-  },
-  {
-   "id": "t64758bd8980",
-   "title": "Jamo Speakers: 2x S 809 + 2x S 803 + 2x S 8 ATM + S 81 + S 810 + Free S&H",
-   "price": 399.0,
-   "old_price": 1895.0,
-   "store": "Adorama",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Adorama&sdtid=20445510&pno=1382913&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=14f8d104f19c11f19abec6bf4773c26e&au=c2fc916868bf474eb3d35e2f3bb4defa&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Adorama&sdtid=20445510&pno=1382913&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=14f8d104f19c11f19abec6bf4773c26e&au=c2fc916868bf474eb3d35e2f3bb4defa&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/1/8/6/3/2/3/2/300x300/22811514.thumb",
-   "posted": "2026-12-06T17:38:12+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "audio",
-   "cat_label": "Audio",
-   "refurb": false,
-   "glitch": false,
-   "code": "JHCE9926",
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Adorama",
-     "price": 399.0,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Adorama&sdtid=20445510&pno=1382913&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=14f8d104f19c11f19abec6bf4773c26e&au=c2fc916868bf474eb3d35e2f3bb4defa&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
   }
  ],
- "updated": "2026-12-07T20:05:34+00:00"
+ "updated": "2026-12-07T20:11:42+00:00"
 }
