@@ -315,7 +315,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+eBay&sdtid=20494647&tid=20494647&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=46163362f2aa11f1925c66a581b477cb&au=a1f2ef62a2a2413aa93b175064c1bbf4&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-08T03:57:25+00:00",
+   "checked_at": "2026-12-08T06:01:32+00:00",
    "real_price": 199.99,
    "real_old": 339.99,
    "category_ok": true
@@ -508,7 +508,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AliExpress&sdtid=20491521&pno=1383546&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=9c0883daf27611f1831d5273495d8eaa&au=e996a814d4924596b7ffb5fd52e92237&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-08T03:57:27+00:00",
+   "checked_at": "2026-12-08T06:01:34+00:00",
    "real_price": 404.24,
    "real_old": 499.99,
    "category_ok": true
@@ -865,7 +865,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AliExpress&sdtid=20491521&pno=1383546&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=9d571db4f27611f18e219a39328dd9db&au=fd278f4a9a7b4600be1d63d49c539e87&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-08T03:57:29+00:00",
+   "checked_at": "2026-12-08T06:01:36+00:00",
    "real_price": 404.24,
    "real_old": 499.99,
    "category_ok": true
@@ -2735,7 +2735,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Sam%27s+Club&sdtid=20475345&pno=1382052&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=90537a6ef06d11f19e9a06a8b07274eb&au=103584a177934bb4b81d1d31cc954068&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-08T00:00:21+00:00",
+   "checked_at": "2026-12-08T06:01:27+00:00",
    "real_price": 32.2,
    "real_old": 49.98,
    "category_ok": false
@@ -2894,7 +2894,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Sam%27s+Club&sdtid=20475345&pno=1382052&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=916ccd42f06d11f1b4450a2f853a0646&au=6e2f07154dd44a74baa0f11df10ba680&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-08T00:00:26+00:00",
+   "checked_at": "2026-12-08T06:01:30+00:00",
    "real_price": 32.2,
    "real_old": 49.98,
    "category_ok": false
@@ -10121,8 +10121,8 @@
     {
      "store": "Amazon",
      "url": "https://www.amazon.com/dp/B0HJ6F8L6V",
-     "status": "agotado",
-     "since": "2026-12-07T22:11:05+00:00"
+     "status": "disponible",
+     "since": "2026-12-08T06:04:07+00:00"
     },
     {
      "store": "Walmart",
@@ -10800,10 +10800,10 @@
    "cat_label": "Televisores",
    "prio": 3,
    "refurb": false,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20495964&tid=20495964&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=491d4768f2cc11f18fbbcac856b9aa7c&au=57b710256d5a40e6892779ec16fe89d0&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-08T05:57:44+00:00",
    "real_price": 14.99,
-   "real_old": 29.99,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20495964&tid=20495964&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=491d4768f2cc11f18fbbcac856b9aa7c&au=57b710256d5a40e6892779ec16fe89d0&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_old": 29.99
   },
   {
    "id": "tc663add7e28",
@@ -10858,6 +10858,42 @@
    "checked_at": "2026-12-08T03:53:31+00:00",
    "real_price": 585.99,
    "real_old": 2019.99
+  },
+  {
+   "id": "t0da2dad0da3",
+   "title": "DEWALT 8-Piece Bi-Metal Hole Saw Kit $29.98 + Free Store Pickup at Lowe's or Free Shipping on $35+",
+   "price": 29.98,
+   "old_price": 49.98,
+   "store": "Lowe's",
+   "url": "https://slickdeals.net/f/20495475-dewalt-8-piece-bi-metal-hole-saw-kit-29-98-free-store-pickup-at-lowe-s-or-free-shipping-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/1/3/5/8/6/2/3/300x300/22833429.thumb",
+   "posted": "2026-12-08T03:35:29+00:00",
+   "cat": "home",
+   "cat_label": "Hogar",
+   "prio": 20,
+   "refurb": false,
+   "checked_at": "2026-12-08T06:02:32+00:00",
+   "real_price": 29.98,
+   "real_old": 49.98,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Lowe%27s&sdtid=20495475&tid=20495475&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=f4a5378af2cc11f199107e3c2ce67ff6&au=63bbde6eed7540308543bbe13b3dc09a&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
+   "id": "t27f80756e1e",
+   "title": "100-Piece DEWALT Elite Series 1/4\" Impact Driver Bit Set $34.98 + Free Store Pickup at Lowe's",
+   "price": 34.98,
+   "old_price": 49.98,
+   "store": "Lowe's",
+   "url": "https://slickdeals.net/f/20495466-100-piece-dewalt-elite-series-1-4-impact-driver-bit-set-34-98-free-store-pickup-at-lowe-s?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/1/3/5/8/6/2/3/300x300/22833390.thumb",
+   "posted": "2026-12-08T03:33:29+00:00",
+   "cat": "home",
+   "cat_label": "Hogar",
+   "prio": 20,
+   "refurb": false,
+   "checked_at": "2026-12-08T06:02:34+00:00",
+   "real_price": 34.98,
+   "real_old": 49.98,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Lowe%27s&sdtid=20495466&tid=20495466&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=f5cae2d6f2cc11f1899e9a193d5ac8a8&au=0164c7f49c7c4e42abff23c0996f7b88&action_source=Deal+Details+-+Sticky+Bar+CTA"
   },
   {
    "id": "t688f28df0b5",
@@ -11567,7 +11603,7 @@
    "cat_label": "Computadoras",
    "prio": 1,
    "refurb": false,
-   "code": "USAFF42",
+   "code": "42USDEAL",
    "code_until": null,
    "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AliExpress&sdtid=20491395&pno=1383681&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=847ea5d0f29611f1a44dd2c8c9057c3c&au=57800f6ea9514345a88583216143f995&action_source=Deal+Details+-+Sticky+Bar+CTA",
@@ -11610,7 +11646,7 @@
    "prio": 20,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/18016970116",
-   "checked_at": "2026-12-08T05:57:46+00:00",
+   "checked_at": "2026-12-08T06:02:36+00:00",
    "real_price": 2.75,
    "real_old": 10.99
   },
@@ -11734,6 +11770,9 @@
    "cat_label": "Audio",
    "prio": 6,
    "refurb": false,
+   "code": "FREESHIP",
+   "code_until": null,
+   "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Morningsave.com&sdtid=20491908&pno=1383657&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=f58aa79ef28f11f1a63e628da095d0ee&au=50070fd9617149939b301c03a899a36d&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-07T22:45:54+00:00",
    "real_price": 34.99,
@@ -14669,8 +14708,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&pno=1383186&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=4b96615af2cc11f196f04a536412b453&au=e3df1aca972043edb6d817824e1c9ea1&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-08T05:57:48+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&pno=1383186&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=f81b6178f2cc11f1ab73daee42a62059&au=28769713d16949408738bbf49a4a3732&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-08T06:02:37+00:00",
    "real_price": 2.48,
    "real_old": 5.79
   },
@@ -15172,41 +15211,6 @@
    "checked_at": "2026-12-08T01:05:27+00:00",
    "real_price": 198.0,
    "real_old": 269.99
-  },
-  {
-   "id": "t6db15c5ebfa",
-   "title": "11\" 128GB Apple iPad Air Wi-Fi Tablet w/ M4 $599.99 + FS @ Amazon",
-   "price": 60.0,
-   "old_price": null,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20488713-11-128gb-apple-ipad-air-wi-fi-tablet-w-m4-599-99-fs-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/3/8/8/1/8/1/300x300/22814205.thumb",
-   "posted": "2026-12-06T23:16:20+00:00",
-   "cat": "tablet",
-   "cat_label": "Tablets y teléfonos",
-   "prio": 5,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20488713&tid=20488713&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=0f42fd96f1d011f1b8aa0afb665a7b6c&au=6a26c4bf4e5049b68f63ba4b7ef3432c&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-06T23:52:14+00:00",
-   "real_price": 60.0
-  },
-  {
-   "id": "td220bb1b92f",
-   "title": "HexClad 7\" Hybrid Nonstick Frying Pan, Dishwasher & Induction Safe $65",
-   "price": 65.0,
-   "old_price": 109.0,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20488704-hexclad-7-hybrid-nonstick-frying-pan-dishwasher-induction-safe-65?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/22814175.thumb",
-   "posted": "2026-12-06T23:14:05+00:00",
-   "cat": "home",
-   "cat_label": "Hogar",
-   "prio": 20,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20488704&tid=20488704&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=5babdb1cf20711f18cabd682ce4cea0f&au=d328fc95ef0f4aeb89ee8c54344501e6&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-07T06:28:04+00:00",
-   "real_price": 65.0,
-   "real_old": 109.0
   }
  ],
  "tech": [
@@ -15841,7 +15845,7 @@
    "cat_label": "Audio",
    "refurb": false,
    "glitch": false,
-   "code": null,
+   "code": "FREESHIP",
    "code_until": null,
    "promo": null,
    "offers": [
@@ -18433,5 +18437,5 @@
    ]
   }
  ],
- "updated": "2026-12-08T05:58:37+00:00"
+ "updated": "2026-12-08T06:05:04+00:00"
 }
