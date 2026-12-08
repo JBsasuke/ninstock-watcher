@@ -35,13 +35,13 @@
    "posted": "2026-12-08T10:56:43+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-12-08T11:01:43+00:00",
-   "category_ok": true,
-   "real_price": 11.99,
-   "real_old": 14.99,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20496852&tid=20496852&prop=diavail-true%7Cdincp-2%7Cdinpd-2%7Cdipgavail-true&pv=c0d407c2f2f611f1b1bee20099a2d042&au=a186ef17d9b4479785e98347fcf56f84&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-12-08T11:01:43+00:00",
+   "real_price": 11.99,
+   "real_old": 14.99,
+   "category_ok": true
   },
   {
    "id": "eb07134230b2",
@@ -2872,7 +2872,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Micro+Center&sdtid=20481621&tid=20481621&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=3361af52f0cb11f1b14dc6d2fa5e5c0d&au=56830430abc747bb8c3d9b110a9193af&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-08T05:06:07+00:00",
+   "checked_at": "2026-12-08T11:06:18+00:00",
    "real_price": 479.0,
    "real_old": 499.99,
    "category_ok": true
@@ -2893,7 +2893,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Micro+Center&sdtid=20481621&tid=20481621&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=34a01264f0cb11f1b41f16c8a294c4d5&au=148dbb11a9d64a5096522a672cf0d794&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-08T05:06:09+00:00",
+   "checked_at": "2026-12-08T11:06:20+00:00",
    "real_price": 479.0,
    "real_old": 499.99,
    "category_ok": true
@@ -10786,6 +10786,24 @@
  ],
  "raw_tech": [
   {
+   "id": "tf883170715b",
+   "title": "Ryobi One+ HP 18V Brushless Cordless Compact Router (Tool Only) $79 + Free S&H",
+   "price": 79.0,
+   "old_price": 129.0,
+   "store": "Home Depot",
+   "url": "https://slickdeals.net/f/20494656-ryobi-one-hp-18v-brushless-cordless-compact-router-tool-only-79-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/1/3/5/8/6/2/3/300x300/22831824.thumb",
+   "posted": "2026-12-08T11:06:00+00:00",
+   "cat": "home",
+   "cat_label": "Hogar",
+   "prio": 20,
+   "refurb": false,
+   "checked_at": "2026-12-08T11:07:11+00:00",
+   "real_price": 79.0,
+   "real_old": 129.0,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20494656&pno=1383990&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=839dc1d0f2f711f1af412275b1577b86&au=a3f81930bd974dad934aba35560171ff&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "t17dd19f9454",
    "title": "AMD Ryzen 5 5500F Wraith Stealth Processor + Gigabyte B550 Eagle WiFi 6 AMD MB $150 + $6 S&H",
    "price": 149.98,
@@ -12062,7 +12080,7 @@
    "prio": 20,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/18016970116",
-   "checked_at": "2026-12-08T11:02:37+00:00",
+   "checked_at": "2026-12-08T11:07:13+00:00",
    "real_price": 2.75,
    "real_old": 10.99
   },
@@ -12186,6 +12204,9 @@
    "cat_label": "Audio",
    "prio": 6,
    "refurb": false,
+   "code": "FREESHIP",
+   "code_until": null,
+   "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Morningsave.com&sdtid=20491908&pno=1383657&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=f58aa79ef28f11f1a63e628da095d0ee&au=50070fd9617149939b301c03a899a36d&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-07T22:45:54+00:00",
    "real_price": 34.99,
@@ -15214,24 +15235,6 @@
    "checked_at": "2026-12-07T03:11:26+00:00",
    "real_price": 242.99,
    "real_old": 599.99
-  },
-  {
-   "id": "td1a3514a7eb",
-   "title": "Select Accounts: 100-Ct Nature Made Zinc 30mg Immune Health Tablets $2.50 w/ S&S",
-   "price": 2.48,
-   "old_price": 5.79,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20471328-100-count-nature-made-zinc-30-mg-immune-health-tablets-2-48-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/3/1/5/9/4/1/5/9/300x300/22770513.thumb",
-   "posted": "2026-12-07T03:04:32+00:00",
-   "cat": "tablet",
-   "cat_label": "Tablets y teléfonos",
-   "prio": 5,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&pno=1383186&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=e1f46618f2f611f184132275b1577b86&au=182b75d4e91544e892af87ff06fc09c6&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-08T11:02:39+00:00",
-   "real_price": 2.48,
-   "real_old": 5.79
   }
  ],
  "tech": [
@@ -16109,7 +16112,7 @@
    "cat_label": "Audio",
    "refurb": false,
    "glitch": false,
-   "code": null,
+   "code": "FREESHIP",
    "code_until": null,
    "promo": null,
    "offers": [
@@ -18458,5 +18461,5 @@
    ]
   }
  ],
- "updated": "2026-12-08T11:03:31+00:00"
+ "updated": "2026-12-08T11:08:01+00:00"
 }
