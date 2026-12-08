@@ -581,8 +581,8 @@
   {
    "id": "b215659ca378",
    "title": "SteelSeries - Arctis GameBuds True Wireless In-Ear Gaming Buds - 2.4GHz/Bluetooth for XBOX One, XBOX X/S, PS5/PS4, PC, Switch/Switch 2 - Black $119.99 Bestbuy.com",
-   "price": 60.0,
-   "old_price": null,
+   "price": 119.99,
+   "old_price": 199.99,
    "store": "Best Buy",
    "kind": "game",
    "collector": false,
@@ -594,9 +594,9 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20496165&tid=20496165&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=834ca872f2cf11f1a4dc2648dc3d2031&au=0be2a57989d3410088c8d7b50e626457&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-08T12:23:01+00:00",
-   "real_price": 60.0,
-   "real_old": null,
+   "checked_at": "2026-12-08T18:27:20+00:00",
+   "real_price": 119.99,
+   "real_old": 199.99,
    "category_ok": true
   },
   {
@@ -2176,7 +2176,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20490027&tid=20490027&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=8590f83ef20411f1844936666a613373&au=682546b289ff45caa5871dc38e60a14a&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-08T12:23:09+00:00",
+   "checked_at": "2026-12-08T18:27:27+00:00",
    "real_price": 24.99,
    "real_old": 39.99,
    "category_ok": true
@@ -2239,7 +2239,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20490015&tid=20490015&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=833fae04f20411f1aef41e2b202b1147&au=3e963241b599472b9f049ac4246144d3&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-08T12:23:04+00:00",
+   "checked_at": "2026-12-08T18:27:22+00:00",
    "real_price": 459.0,
    "real_old": 499.99,
    "category_ok": true
@@ -2260,7 +2260,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20490015&tid=20490015&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=845bb18ef20411f187990ae3e6c259da&au=ad4023c70c9648fcb0dd7379ecf4df75&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-08T12:23:06+00:00",
+   "checked_at": "2026-12-08T18:27:24+00:00",
    "real_price": 459.0,
    "real_old": 499.99,
    "category_ok": true
@@ -10743,6 +10743,27 @@
  ],
  "raw_tech": [
   {
+   "id": "t0923999088b",
+   "title": "3-Port Joyroom Up to 175W Car Charger w/ 4' 100W USB-C Cable $12.50",
+   "price": 12.5,
+   "old_price": 24.99,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20495418-joyroom-3-port-up-to-175w-car-charger-w-4-100w-usb-c-cable-12-50-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/9/5/3/2/3/300x300/22833324.thumb",
+   "posted": "2026-12-08T18:22:07+00:00",
+   "cat": "net",
+   "cat_label": "Redes y accesorios",
+   "prio": 7,
+   "refurb": false,
+   "code": "JOYROOM001",
+   "code_until": null,
+   "promo": null,
+   "checked_at": "2026-12-08T18:28:22+00:00",
+   "real_price": 12.5,
+   "real_old": 24.99,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20495418&pno=1384182&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=25c0b53ef33511f1bfce16feedcdc5a3&au=b6aa2d5a9eda4eb3907439068e1478f2&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "t39f3b1e2db6",
    "title": "94-Key wegear Pastel Wireless Tri-Mode Keyboard w/ Media Knob (3 Colors) $13",
    "price": 12.99,
@@ -10832,10 +10853,10 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
+   "store_url": "https://www.bestbuy.com/site/reviews/1/B0HJB15D6L",
    "checked_at": "2026-12-08T18:23:36+00:00",
    "real_price": 599.0,
-   "real_old": 699.0,
-   "store_url": "https://www.bestbuy.com/site/reviews/1/B0HJB15D6L"
+   "real_old": 699.0
   },
   {
    "id": "tee943a73f92",
@@ -11815,8 +11836,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&tid=20496519&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=7ccc1414f33411f186fb9ee74dc0dd18&au=06a8ec0796ce4052a616280fca42f99b&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-08T18:23:38+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&tid=20496519&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=271e44bef33511f1a14d668cb554e585&au=b707cce799f84d0ea114b238532cf265&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-08T18:28:24+00:00",
    "real_price": 4.99,
    "real_old": 19.81
   },
@@ -13274,9 +13295,27 @@
    "prio": 20,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/18016970116",
-   "checked_at": "2026-12-08T18:23:40+00:00",
+   "checked_at": "2026-12-08T18:28:26+00:00",
    "real_price": 2.75,
    "real_old": 10.99
+  },
+  {
+   "id": "t5b14063b350",
+   "title": "JBL Professional AWC15LF-BK All-Weather Compact Low-Frequency Subwoofer with 15-Inch LF, Black $844.95",
+   "price": 844.95,
+   "old_price": 1265.0,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20494389-jbl-professional-awc15lf-bk-all-weather-compact-low-frequency-subwoofer-with-15-inch-lf-black-844-95?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/1/1/1/4/0/3/1/6/300x300/22831083.thumb",
+   "posted": "2026-12-07T23:13:47+00:00",
+   "cat": "audio",
+   "cat_label": "Audio",
+   "prio": 6,
+   "refurb": false,
+   "checked_at": "2026-12-08T18:28:28+00:00",
+   "real_price": 844.95,
+   "real_old": 1265.0,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20494389&tid=20494389&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=295812a0f33511f19edc8e1be7092bb9&au=ddd285437a7642fc8195060b4ba06d63&action_source=Deal+Details+-+Sticky+Bar+CTA"
   },
   {
    "id": "tdea34804d3a",
@@ -15187,51 +15226,36 @@
    "checked_at": "2026-12-07T20:18:34+00:00",
    "real_price": 545.3,
    "real_old": 849.0
-  },
-  {
-   "id": "t1f48b0ff5ef",
-   "title": "Women's Joggers w/ Pockets, Lightweight Yoga Cycling Pants from $6.41 w/ Promo Code + Free Shipping w/ Prime or on $35+",
-   "price": 6.41,
-   "old_price": 24.99,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20491269-women-s-joggers-w-pockets-lightweight-yoga-cycling-pants-from-6-41-w-promo-code-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/2/3/4/4/9/300x300/22820898.thumb",
-   "posted": "2026-12-07T14:03:54+00:00",
-   "cat": "pc",
-   "cat_label": "Computadoras",
-   "prio": 1,
-   "refurb": false,
-   "code": "XTOQG0BA",
-   "code_until": null,
-   "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20491269&tid=20491269&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=4d1a142ef24d11f1953632bd204516ae&au=333f959ddbe2441d87cb89580b090319&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-07T14:48:45+00:00",
-   "real_price": 6.41,
-   "real_old": 24.99
-  },
-  {
-   "id": "t9067a5fb4d6",
-   "title": "Rechargeable Water Ripple Projector Shower Lamp $12.99 w/ Promo Code + Free Shipping w/ Prime or on $35+",
-   "price": 12.99,
-   "old_price": 25.99,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20491263-rechargeable-water-ripple-projector-shower-lamp-12-99-w-promo-code-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/2/3/4/4/9/300x300/22820829.thumb",
-   "posted": "2026-12-07T14:03:14+00:00",
-   "cat": "tv",
-   "cat_label": "Televisores",
-   "prio": 3,
-   "refurb": false,
-   "code": "LAMP50DEAL",
-   "code_until": null,
-   "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20491263&tid=20491263&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=f04d1034f30011f191e0ca5197f91ab8&au=57adc3578b474df38a7aeca1136e37f4&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-08T12:14:38+00:00",
-   "real_price": 12.99,
-   "real_old": 25.99
   }
  ],
  "tech": [
+  {
+   "id": "t0923999088b",
+   "title": "3-Port Joyroom Up to 175W Car Charger",
+   "price": 12.5,
+   "old_price": 24.99,
+   "store": "Amazon",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20495418&pno=1384182&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=25c0b53ef33511f1bfce16feedcdc5a3&au=b6aa2d5a9eda4eb3907439068e1478f2&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20495418&pno=1384182&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=25c0b53ef33511f1bfce16feedcdc5a3&au=b6aa2d5a9eda4eb3907439068e1478f2&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/9/5/3/2/3/300x300/22833324.thumb",
+   "posted": "2026-12-08T18:22:07+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "net",
+   "cat_label": "Redes y accesorios",
+   "refurb": false,
+   "glitch": false,
+   "code": "JOYROOM001",
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 12.5,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20495418&pno=1384182&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=25c0b53ef33511f1bfce16feedcdc5a3&au=b6aa2d5a9eda4eb3907439068e1478f2&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
   {
    "id": "t39f3b1e2db6",
    "title": "94-Key wegear Pastel Wireless Tri-Mode Keyboard",
@@ -16042,8 +16066,8 @@
    "price": 4.99,
    "old_price": 19.81,
    "store": "Woot!",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&tid=20496519&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=7ccc1414f33411f186fb9ee74dc0dd18&au=06a8ec0796ce4052a616280fca42f99b&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&tid=20496519&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=7ccc1414f33411f186fb9ee74dc0dd18&au=06a8ec0796ce4052a616280fca42f99b&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&tid=20496519&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=271e44bef33511f1a14d668cb554e585&au=b707cce799f84d0ea114b238532cf265&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&tid=20496519&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=271e44bef33511f1a14d668cb554e585&au=b707cce799f84d0ea114b238532cf265&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/4/0/4/0/3/4/4/300x300/22835709.thumb",
    "posted": "2026-12-08T08:49:25+00:00",
    "kind": "tech",
@@ -16059,7 +16083,7 @@
     {
      "store": "Woot!",
      "price": 4.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&tid=20496519&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=7ccc1414f33411f186fb9ee74dc0dd18&au=06a8ec0796ce4052a616280fca42f99b&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&tid=20496519&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=271e44bef33511f1a14d668cb554e585&au=b707cce799f84d0ea114b238532cf265&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -16972,6 +16996,33 @@
      "store": "Amazon",
      "price": 20.99,
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20494467&tid=20494467&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=f2d0e964f2c111f1a59f32b1dadb34e4&au=a595d23fffde464cb96378cb04293101&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
+  {
+   "id": "t5b14063b350",
+   "title": "JBL Professional AWC15LF-BK All-Weather Compact Low-Frequency Subwoofer with 15-Inch LF, Black",
+   "price": 844.95,
+   "old_price": 1265.0,
+   "store": "Amazon",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20494389&tid=20494389&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=295812a0f33511f19edc8e1be7092bb9&au=ddd285437a7642fc8195060b4ba06d63&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20494389&tid=20494389&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=295812a0f33511f19edc8e1be7092bb9&au=ddd285437a7642fc8195060b4ba06d63&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/1/1/1/4/0/3/1/6/300x300/22831083.thumb",
+   "posted": "2026-12-07T23:13:47+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "audio",
+   "cat_label": "Audio",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 844.95,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20494389&tid=20494389&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=295812a0f33511f19edc8e1be7092bb9&au=ddd285437a7642fc8195060b4ba06d63&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18399,61 +18450,7 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20469318&pno=1383444&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=204a5d74f25111f19e61c6a7f2262058&au=7b369522eb924cf884a75fa7ecbd63e3&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
-  },
-  {
-   "id": "t9555b05c82d",
-   "title": "Swissgear 1900 Scansmart 31L TSA-Friendly 17\" Laptop Backpack (Navy) + Free S&H",
-   "price": 39.0,
-   "old_price": 99.0,
-   "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20490153&pno=1383441&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=68f2d238f24f11f191dc96966a0bdcb2&au=9168452d9228462e9227f50ee79d67c4&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20490153&pno=1383441&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=68f2d238f24f11f191dc96966a0bdcb2&au=9168452d9228462e9227f50ee79d67c4&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/1/3/5/8/6/2/3/300x300/22818045.thumb",
-   "posted": "2026-12-07T15:00:33+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "pc",
-   "cat_label": "Computadoras",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 39.0,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20490153&pno=1383441&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=68f2d238f24f11f191dc96966a0bdcb2&au=9168452d9228462e9227f50ee79d67c4&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
-  },
-  {
-   "id": "t1ad6fac1ab4",
-   "title": "Logitech Pebble Keys 2 K380 Slim Wireless Bluetooth Keyboard (Tonal Graphite)",
-   "price": 28.49,
-   "old_price": 39.99,
-   "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20486763&pno=1383429&prop=diavail-true%7Cdincp-2%7Cdinpd-3%7Cdipgavail-true&pv=6a1d56baf24f11f1ac3396966a0bdcb2&au=0ae098ac8b3341dc92b54d8cae83be04&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20486763&pno=1383429&prop=diavail-true%7Cdincp-2%7Cdinpd-3%7Cdipgavail-true&pv=6a1d56baf24f11f1ac3396966a0bdcb2&au=0ae098ac8b3341dc92b54d8cae83be04&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/8/6/6/3/0/300x300/22822404.thumb",
-   "posted": "2026-12-07T15:00:03+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "net",
-   "cat_label": "Redes y accesorios",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 28.49,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20486763&pno=1383429&prop=diavail-true%7Cdincp-2%7Cdinpd-3%7Cdipgavail-true&pv=6a1d56baf24f11f1ac3396966a0bdcb2&au=0ae098ac8b3341dc92b54d8cae83be04&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
   }
  ],
- "updated": "2026-12-08T18:24:32+00:00"
+ "updated": "2026-12-08T18:29:15+00:00"
 }
