@@ -973,10 +973,10 @@
    "page_checked": true,
    "link_v": 3,
    "checked_at": "2026-12-08T10:03:28+00:00",
+   "expired": true,
    "real_price": 404.24,
    "real_old": 499.99,
-   "category_ok": true,
-   "expired": true
+   "category_ok": true
   },
   {
    "id": "3dce892c3893",
@@ -1108,7 +1108,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20492559&tid=20492559&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=00016390f26611f1af9c66672b794ec9&au=7492852c3e4b449ba497326e9b9b3502&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-08T08:06:27+00:00",
+   "checked_at": "2026-12-08T10:08:01+00:00",
    "real_price": 8.99,
    "real_old": 18.99,
    "category_ok": false
@@ -1131,7 +1131,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20492559&tid=20492559&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=015f67f0f26611f1943d3e4ee4e9968b&au=2de85c0fb50144bfa4f6f7dbebd3364f&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-08T08:06:29+00:00",
+   "checked_at": "2026-12-08T10:08:03+00:00",
    "real_price": 8.99,
    "real_old": 18.99,
    "category_ok": false
@@ -12007,7 +12007,7 @@
    "cat_label": "Computadoras",
    "prio": 1,
    "refurb": false,
-   "code": "USAFF42",
+   "code": "42USDEAL",
    "code_until": null,
    "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AliExpress&sdtid=20491395&pno=1383681&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=847ea5d0f29611f1a44dd2c8c9057c3c&au=57800f6ea9514345a88583216143f995&action_source=Deal+Details+-+Sticky+Bar+CTA",
@@ -12050,7 +12050,7 @@
    "prio": 20,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/18016970116",
-   "checked_at": "2026-12-08T10:04:20+00:00",
+   "checked_at": "2026-12-08T10:08:53+00:00",
    "real_price": 2.75,
    "real_old": 10.99
   },
@@ -12174,9 +12174,6 @@
    "cat_label": "Audio",
    "prio": 6,
    "refurb": false,
-   "code": "FREESHIP",
-   "code_until": null,
-   "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Morningsave.com&sdtid=20491908&pno=1383657&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=f58aa79ef28f11f1a63e628da095d0ee&au=50070fd9617149939b301c03a899a36d&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-07T22:45:54+00:00",
    "real_price": 34.99,
@@ -15201,8 +15198,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&pno=1383186&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=bd84a624f2ee11f1b99032b1dadb34e4&au=36af0aa26dd340efa9d798933cf643d0&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-08T10:04:22+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20471328&pno=1383186&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=60192f7cf2ef11f1833252aa880c7271&au=234d52a04ad145dab6bd2a9ff28f661c&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-08T10:08:55+00:00",
    "real_price": 2.48,
    "real_old": 5.79
   },
@@ -16109,7 +16106,7 @@
    "cat_label": "Audio",
    "refurb": false,
    "glitch": false,
-   "code": "FREESHIP",
+   "code": null,
    "code_until": null,
    "promo": null,
    "offers": [
@@ -18485,5 +18482,5 @@
    ]
   }
  ],
- "updated": "2026-12-08T10:05:14+00:00"
+ "updated": "2026-12-08T10:09:50+00:00"
 }
