@@ -1066,7 +1066,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AliExpress&sdtid=20495808&tid=20495808&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=74358fbef2c211f18b2e12865c92bea4&au=1f53298453fd4146880585b01b5e44de&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-08T23:06:23+00:00",
+   "checked_at": "2026-12-09T01:09:47+00:00",
    "real_price": 41.39,
    "real_old": 59.0,
    "category_ok": true
@@ -2704,10 +2704,11 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20468268&pno=1382748&prop=diavail-true%7Cdincp-1%7Cdinpd-1%7Cdipgavail-true&pv=3708fc62f14011f19b0b6666a369c789&au=66fe167b35fc44f391d72177e12bfcc1&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-08T19:09:36+00:00",
+   "checked_at": "2026-12-09T01:09:45+00:00",
    "real_price": 519.99,
    "real_old": 649.99,
-   "category_ok": true
+   "category_ok": true,
+   "expired": true
   },
   {
    "id": "d2e7b24e5cda",
@@ -3812,31 +3813,6 @@
    "kind": "hardware",
    "collector": false,
    "posted": "2026-12-06T16:22:59+00:00",
-   "digital": null,
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null
-  },
-  {
-   "id": "0a548e981cf9",
-   "title": "6838-Pc LEGO Pokémon Venusaur, Charizard and Blastoise Building Set + Free S&H",
-   "price": 519.99,
-   "old_price": null,
-   "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20468268&pno=1382748&prop=diavail-true%7Cdincp-1%7Cdinpd-1%7Cdipgavail-true&pv=3708fc62f14011f19b0b6666a369c789&au=66fe167b35fc44f391d72177e12bfcc1&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20468268&pno=1382748&prop=diavail-true%7Cdincp-1%7Cdinpd-1%7Cdipgavail-true&pv=3708fc62f14011f19b0b6666a369c789&au=66fe167b35fc44f391d72177e12bfcc1&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 519.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20468268&pno=1382748&prop=diavail-true%7Cdincp-1%7Cdinpd-1%7Cdipgavail-true&pv=3708fc62f14011f19b0b6666a369c789&au=66fe167b35fc44f391d72177e12bfcc1&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ],
-   "image": "https://static.slickdealscdn.com/attachment/3/5/9/4/0/2/8/300x300/22806402.thumb",
-   "kind": "merch",
-   "collector": false,
-   "posted": "2026-12-06T06:39:00+00:00",
    "digital": null,
    "refurb": false,
    "glitch": false,
@@ -10187,6 +10163,18 @@
  ],
  "news": [
   {
+   "id": "871bc885b623",
+   "date_ok": true,
+   "seeded": true,
+   "title": "Minami Lane - Nintendo Switch 2 Edition – Launch Trailer",
+   "summary": "Build your own street in this tiny cozy, casual management sim, featuring enhanced resolution and use of the Joy-Con 2 Mouse Controls!",
+   "lang": "en",
+   "source": "Nintendo",
+   "url": "https://www.youtube.com/watch?v=qcHgZdfqXD8",
+   "image": "https://i.ytimg.com/vi/qcHgZdfqXD8/hqdefault.jpg",
+   "posted": "2026-12-09T01:00:20+00:00"
+  },
+  {
    "id": "710bfa902ccb",
    "date_ok": true,
    "seeded": true,
@@ -10649,18 +10637,6 @@
    "url": "https://www.youtube.com/shorts/thJ2rg5WbzI",
    "image": "https://i.ytimg.com/vi/thJ2rg5WbzI/hqdefault.jpg",
    "posted": "2026-12-03T19:00:34+00:00"
-  },
-  {
-   "id": "f6ac6f12fb63",
-   "date_ok": true,
-   "seeded": true,
-   "title": "Rayman Legends Retold – Launch Trailer – Nintendo Switch 2",
-   "summary": "Rayman returns in a bold reimagining of the legendary platformer! Leap through charming worlds in an adventure full of surprises. Take to the skies on dragonback, get into the groove with brand-new musical stages, and venture into a mysterious sixth realm to face a formidable foe. Play solo or with up to 3 friends in couch co-op!",
-   "lang": "en",
-   "source": "Nintendo",
-   "url": "https://www.youtube.com/watch?v=khTy4HHdH7A",
-   "image": "https://i.ytimg.com/vi/khTy4HHdH7A/hqdefault.jpg",
-   "posted": "2026-12-03T18:00:24+00:00"
   }
  ],
  "raw_tech": [
@@ -10856,6 +10832,9 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
+   "code": "B12EWJ43",
+   "code_until": null,
+   "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20497368&pno=1384263&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=f0f634d6f35811f19a9d46a43bebc50e&au=56dbfe51a9154ce5aeaff5a2b698121a&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-08T22:44:35+00:00",
    "real_price": 8.35,
@@ -11077,10 +11056,10 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20500074&tid=20500074&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=b5e151aaf36c11f1a7f4daf8d01db434&au=f436a9af9250477fbbfb85c749fd9a2d&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-09T01:06:06+00:00",
    "real_price": 19.99,
-   "real_old": 79.98,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20500074&tid=20500074&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=b5e151aaf36c11f1a7f4daf8d01db434&au=f436a9af9250477fbbfb85c749fd9a2d&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_old": 79.98
   },
   {
    "id": "t57b7473e1df",
@@ -12947,8 +12926,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&tid=20496519&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=b6f73942f36c11f1b9a9fee91aa340e2&au=8f7bdd67c7e94c599acb633926515517&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-09T01:06:08+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&tid=20496519&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=57933e8cf36d11f193ea7ac88fba87b5&au=f11bb6e059f04d4fadf5c5eca08a9805&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-09T01:10:37+00:00",
    "real_price": 4.99,
    "real_old": 19.81
   },
@@ -14442,7 +14421,7 @@
    "prio": 20,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/18016970116",
-   "checked_at": "2026-12-09T01:06:10+00:00",
+   "checked_at": "2026-12-09T01:10:39+00:00",
    "real_price": 2.75,
    "real_old": 10.99
   },
@@ -15332,7 +15311,7 @@
    "cat_label": "Redes y accesorios",
    "refurb": false,
    "glitch": false,
-   "code": null,
+   "code": "B12EWJ43",
    "code_until": null,
    "promo": null,
    "offers": [
@@ -17044,8 +17023,8 @@
    "price": 4.99,
    "old_price": 19.81,
    "store": "Woot!",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&tid=20496519&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=b6f73942f36c11f1b9a9fee91aa340e2&au=8f7bdd67c7e94c599acb633926515517&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&tid=20496519&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=b6f73942f36c11f1b9a9fee91aa340e2&au=8f7bdd67c7e94c599acb633926515517&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&tid=20496519&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=57933e8cf36d11f193ea7ac88fba87b5&au=f11bb6e059f04d4fadf5c5eca08a9805&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&tid=20496519&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=57933e8cf36d11f193ea7ac88fba87b5&au=f11bb6e059f04d4fadf5c5eca08a9805&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/4/0/4/0/3/4/4/300x300/22835709.thumb",
    "posted": "2026-12-08T08:49:25+00:00",
    "kind": "tech",
@@ -17061,7 +17040,7 @@
     {
      "store": "Woot!",
      "price": 4.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&tid=20496519&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=b6f73942f36c11f1b9a9fee91aa340e2&au=8f7bdd67c7e94c599acb633926515517&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&tid=20496519&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=57933e8cf36d11f193ea7ac88fba87b5&au=f11bb6e059f04d4fadf5c5eca08a9805&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18356,5 +18335,5 @@
    ]
   }
  ],
- "updated": "2026-12-09T01:06:58+00:00"
+ "updated": "2026-12-09T01:11:28+00:00"
 }
