@@ -721,13 +721,13 @@
    "posted": "2026-12-09T05:13:29+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-12-09T16:13:35+00:00",
-   "category_ok": true,
-   "real_price": 38.99,
-   "real_old": 59.99,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20502273&tid=20502273&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=7c3f1700f3eb11f18afa4654ca1092cf&au=5f9eb72503e24bc7bfa6a881a9dd4449&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-12-09T16:13:35+00:00",
+   "real_price": 38.99,
+   "real_old": 59.99,
+   "category_ok": true
   },
   {
    "id": "12c15df2be2e",
@@ -2783,7 +2783,7 @@
    "store_url": "https://www.walmart.com/ip/309710552",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-09T10:13:47+00:00",
+   "checked_at": "2026-12-09T16:18:25+00:00",
    "real_price": 17.97,
    "real_old": 149.0,
    "category_ok": true
@@ -2804,7 +2804,7 @@
    "store_url": "https://www.walmart.com/ip/309710552",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-09T10:13:49+00:00",
+   "checked_at": "2026-12-09T16:18:27+00:00",
    "real_price": 17.97,
    "real_old": 149.0,
    "category_ok": true
@@ -2867,7 +2867,7 @@
    "store_url": "https://www.walmart.com/ip/55909614",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-09T10:13:52+00:00",
+   "checked_at": "2026-12-09T16:18:29+00:00",
    "real_price": 17.97,
    "real_old": 77.0,
    "category_ok": true
@@ -10896,10 +10896,10 @@
    "code": "VIPDEC2026SAVE8",
    "code_until": null,
    "promo": null,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+eBay&sdtid=20504601&tid=20504601&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a083d222f3eb11f19d00ba47a319993e&au=01df9e20b9b7420989bc64c6891462b3&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-09T16:14:36+00:00",
    "real_price": 390.08,
-   "real_old": 479.0,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+eBay&sdtid=20504601&tid=20504601&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a083d222f3eb11f19d00ba47a319993e&au=01df9e20b9b7420989bc64c6891462b3&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_old": 479.0
   },
   {
    "id": "te1ac8206ac4",
@@ -11073,10 +11073,10 @@
    "cat_label": "Televisores",
    "prio": 3,
    "refurb": false,
+   "store_url": "https://www.walmart.com/ip/20258610909",
    "checked_at": "2026-12-09T16:14:38+00:00",
    "real_price": 168.0,
-   "real_old": 198.0,
-   "store_url": "https://www.walmart.com/ip/20258610909"
+   "real_old": 198.0
   },
   {
    "id": "t16b29b698ce",
@@ -11163,8 +11163,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a2d9d01cf3eb11f1a2c75ebe18a3fae9&au=e9fb564e70194706a223b8c07e4a9ed4&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-09T16:14:40+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=4dea4b8af3ec11f19cf4da101244d807&au=000d6e4bf38d4433bce0e908ff0c213d&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-09T16:19:27+00:00",
    "real_price": 4.99,
    "real_old": 19.81
   },
@@ -11405,6 +11405,24 @@
    "checked_at": "2026-12-09T05:07:05+00:00",
    "real_price": 9.5,
    "real_old": 23.99
+  },
+  {
+   "id": "t9dbe3febf5d",
+   "title": "JBL Cinema SB550 3.1 Channel Soundbar with Wireless Subwoofer, Corded Electric, Bluetooth $159",
+   "price": 159.0,
+   "old_price": 229.0,
+   "store": "Walmart",
+   "url": "https://slickdeals.net/f/20502213-jbl-cinema-sb550-3-1-channel-soundbar-with-wireless-subwoofer-corded-electric-bluetooth-159?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/22852452.thumb",
+   "posted": "2026-12-09T04:55:18+00:00",
+   "cat": "tv",
+   "cat_label": "Televisores",
+   "prio": 3,
+   "refurb": false,
+   "checked_at": "2026-12-09T16:19:29+00:00",
+   "real_price": 159.0,
+   "real_old": 229.0,
+   "store_url": "https://www.walmart.com/ip/8026765563"
   },
   {
    "id": "tb67e07c2b05",
@@ -11698,9 +11716,6 @@
    "cat_label": "Televisores",
    "prio": 3,
    "refurb": false,
-   "code": "BLACKFRIDAY10",
-   "code_until": null,
-   "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+LG+Electronics&sdtid=20492901&pno=1384356&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=c760104cf37111f1a9d33e3b132896cb&au=228c98db738c4b5caa33c6d1adbb52b6&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-09T01:42:23+00:00",
    "real_price": 1529.99,
@@ -14365,8 +14380,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a40de2acf3eb11f1bb54668700498b70&au=2f56615305d346108e8062a21756bc64&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-09T16:14:42+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=50470f76f3ec11f1a1a54654ca1092cf&au=aef8267467994b008311bcb2b587c042&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-09T16:19:31+00:00",
    "real_price": 4.99,
    "real_old": 19.81
   },
@@ -15239,24 +15254,6 @@
    "checked_at": "2026-12-08T02:22:33+00:00",
    "real_price": 35.99,
    "real_old": 42.99
-  },
-  {
-   "id": "t9ccd369a345",
-   "title": "21\" Ego Power+ LM2135 Cordless Push Lawn Mower w/ Select Cut, 56V 7.5Ah Battery & Rapid Charger $449 + Free Shipping",
-   "price": 449.0,
-   "old_price": 659.0,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20495181-21-ego-power-lm2135-cordless-push-lawn-mower-w-select-cut-56v-7-5ah-battery-rapid-charger-449-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/3/1/5/9/4/1/5/9/300x300/22832787.thumb",
-   "posted": "2026-12-08T02:09:28+00:00",
-   "cat": "home",
-   "cat_label": "Hogar",
-   "prio": 20,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20495181&tid=20495181&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=20f6b22cf2b011f19d4bca88dc76ada9&au=5f3ec738c3144cf99604705b338c31e7&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-08T02:36:11+00:00",
-   "real_price": 449.0,
-   "real_old": 659.0
   }
  ],
  "tech": [
@@ -15590,8 +15587,8 @@
    "price": 4.99,
    "old_price": 19.81,
    "store": "Woot!",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a2d9d01cf3eb11f1a2c75ebe18a3fae9&au=e9fb564e70194706a223b8c07e4a9ed4&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a2d9d01cf3eb11f1a2c75ebe18a3fae9&au=e9fb564e70194706a223b8c07e4a9ed4&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=4dea4b8af3ec11f19cf4da101244d807&au=000d6e4bf38d4433bce0e908ff0c213d&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=4dea4b8af3ec11f19cf4da101244d807&au=000d6e4bf38d4433bce0e908ff0c213d&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/4/0/4/0/3/4/4/300x300/22835709.thumb",
    "posted": "2026-12-09T08:50:22+00:00",
    "kind": "tech",
@@ -15607,7 +15604,7 @@
     {
      "store": "Woot!",
      "price": 4.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a2d9d01cf3eb11f1a2c75ebe18a3fae9&au=e9fb564e70194706a223b8c07e4a9ed4&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=4dea4b8af3ec11f19cf4da101244d807&au=000d6e4bf38d4433bce0e908ff0c213d&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -15739,6 +15736,33 @@
    "code_until": null,
    "promo": "Up to 50% Off",
    "offers": []
+  },
+  {
+   "id": "t9dbe3febf5d",
+   "title": "JBL Cinema SB550 3.1 Channel Soundbar with Wireless Subwoofer, Corded Electric, Bluetooth",
+   "price": 159.0,
+   "old_price": 229.0,
+   "store": "Walmart",
+   "store_url": "https://www.walmart.com/ip/8026765563",
+   "url": "https://www.walmart.com/ip/8026765563",
+   "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/22852452.thumb",
+   "posted": "2026-12-09T04:55:18+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "tv",
+   "cat_label": "Televisores",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Walmart",
+     "price": 159.0,
+     "url": "https://www.walmart.com/ip/8026765563"
+    }
+   ]
   },
   {
    "id": "tb67e07c2b05",
@@ -15999,7 +16023,7 @@
    "cat_label": "Televisores",
    "refurb": false,
    "glitch": false,
-   "code": "BLACKFRIDAY10",
+   "code": null,
    "code_until": null,
    "promo": null,
    "offers": [
@@ -18460,34 +18484,7 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20496063&tid=20496063&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=bff1a404f2e211f1b3046ef65878dbe0&au=c89deca40bcf4bd2b5df2afd6ff2c4a9&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
-  },
-  {
-   "id": "tf53b1eba97d",
-   "title": "Motorola Moto Watch Fit Fitness Tracker",
-   "price": 63.7,
-   "old_price": 90.75,
-   "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20492568&pno=1383870&prop=diavail-true%7Cdincp-0%7Cdinpd-8%7Cdipgavail-true&pv=59d06f74f2ca11f192008a5ce5eca8dc&au=1a5a1f6f3303469fa44d269ee5cf12c7&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20492568&pno=1383870&prop=diavail-true%7Cdincp-0%7Cdinpd-8%7Cdipgavail-true&pv=59d06f74f2ca11f192008a5ce5eca8dc&au=1a5a1f6f3303469fa44d269ee5cf12c7&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/4/0/4/0/3/4/4/300x300/22825170.thumb",
-   "posted": "2026-12-08T05:39:56+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "tv",
-   "cat_label": "Televisores",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 63.7,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20492568&pno=1383870&prop=diavail-true%7Cdincp-0%7Cdinpd-8%7Cdipgavail-true&pv=59d06f74f2ca11f192008a5ce5eca8dc&au=1a5a1f6f3303469fa44d269ee5cf12c7&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
   }
  ],
- "updated": "2026-12-09T16:15:32+00:00"
+ "updated": "2026-12-09T16:20:23+00:00"
 }
