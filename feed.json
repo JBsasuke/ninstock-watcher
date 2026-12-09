@@ -14,13 +14,13 @@
    "posted": "2026-12-09T11:09:45+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-12-09T11:11:53+00:00",
-   "category_ok": true,
-   "real_price": 41.99,
-   "real_old": 69.99,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Target&sdtid=20503464&tid=20503464&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=56aa4a52f3c111f1bbd9aa45372fdfd8&au=b37fb19784ed4698b16ae5d730a5e90a&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-12-09T11:11:53+00:00",
+   "real_price": 41.99,
+   "real_old": 69.99,
+   "category_ok": true
   },
   {
    "id": "05ec19750501",
@@ -35,13 +35,13 @@
    "posted": "2026-12-09T11:09:45+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-12-09T11:11:55+00:00",
-   "category_ok": true,
-   "real_price": 41.99,
-   "real_old": 69.99,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Target&sdtid=20503464&tid=20503464&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=57b7c1f4f3c111f1bf77168919ae50cb&au=793a090586434c86922157cd4a7b3001&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-12-09T11:11:55+00:00",
+   "real_price": 41.99,
+   "real_old": 69.99,
+   "category_ok": true
   },
   {
    "id": "4ac69e96c4d3",
@@ -227,7 +227,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20502273&tid=20502273&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=88588046f38f11f1acc97aab5446e99c&au=59cd15d2c2144f9b9e375a8955fa3ac2&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-09T05:15:22+00:00",
+   "checked_at": "2026-12-09T11:16:28+00:00",
    "real_price": 38.99,
    "real_old": 59.99,
    "category_ok": true
@@ -248,7 +248,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20502273&tid=20502273&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=898e3c76f38f11f1b94b968389a32324&au=4ac2aeb40a054550a19329b278fb2a09&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-09T05:15:24+00:00",
+   "checked_at": "2026-12-09T11:16:30+00:00",
    "real_price": 38.99,
    "real_old": 59.99,
    "category_ok": true
@@ -1339,7 +1339,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AliExpress&sdtid=20495808&tid=20495808&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=74358fbef2c211f18b2e12865c92bea4&au=1f53298453fd4146880585b01b5e44de&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-09T09:15:37+00:00",
+   "checked_at": "2026-12-09T11:16:32+00:00",
    "real_price": 41.39,
    "real_old": 59.0,
    "category_ok": true
@@ -10746,8 +10746,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=772eb8a8f3c111f1bae6168919ae50cb&au=a731aec2ab814b7da3d738e3c4999464&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-09T11:12:48+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=1b0a29f8f3c211f1bb25eaf4eb17bea9&au=a8bde1425d5d4846be990fc3b00a91cb&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-09T11:17:23+00:00",
    "real_price": 4.99,
    "real_old": 19.81
   },
@@ -11189,6 +11189,9 @@
    "cat_label": "Televisores",
    "prio": 3,
    "refurb": false,
+   "code": "BLACKFRIDAY10",
+   "code_until": null,
+   "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+LG+Electronics&sdtid=20492901&pno=1384356&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=c760104cf37111f1a9d33e3b132896cb&au=228c98db738c4b5caa33c6d1adbb52b6&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-09T01:42:23+00:00",
    "real_price": 1529.99,
@@ -11655,6 +11658,9 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
+   "code": "B12EWJ43",
+   "code_until": null,
+   "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20497368&pno=1384263&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=f0f634d6f35811f19a9d46a43bebc50e&au=56dbfe51a9154ce5aeaff5a2b698121a&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-08T22:44:35+00:00",
    "real_price": 8.35,
@@ -13815,8 +13821,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=78500ad4f3c111f1a6c52a66fdc67453&au=02e1dd89d93d48428d01d66737b6c6ff&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-09T11:12:50+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=1c174182f3c211f19a36cef0fd54f0f1&au=1753b1a76eb44feb9c372f07155cece4&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-09T11:17:24+00:00",
    "real_price": 4.99,
    "real_old": 19.81
   },
@@ -15199,8 +15205,8 @@
    "price": 4.99,
    "old_price": 19.81,
    "store": "Woot!",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=772eb8a8f3c111f1bae6168919ae50cb&au=a731aec2ab814b7da3d738e3c4999464&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=772eb8a8f3c111f1bae6168919ae50cb&au=a731aec2ab814b7da3d738e3c4999464&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=1b0a29f8f3c211f1bb25eaf4eb17bea9&au=a8bde1425d5d4846be990fc3b00a91cb&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=1b0a29f8f3c211f1bb25eaf4eb17bea9&au=a8bde1425d5d4846be990fc3b00a91cb&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/4/0/4/0/3/4/4/300x300/22835709.thumb",
    "posted": "2026-12-09T08:50:22+00:00",
    "kind": "tech",
@@ -15216,7 +15222,7 @@
     {
      "store": "Woot!",
      "price": 4.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=772eb8a8f3c111f1bae6168919ae50cb&au=a731aec2ab814b7da3d738e3c4999464&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=1b0a29f8f3c211f1bb25eaf4eb17bea9&au=a8bde1425d5d4846be990fc3b00a91cb&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -15527,7 +15533,7 @@
    "cat_label": "Televisores",
    "refurb": false,
    "glitch": false,
-   "code": null,
+   "code": "BLACKFRIDAY10",
    "code_until": null,
    "promo": null,
    "offers": [
@@ -15878,7 +15884,7 @@
    "cat_label": "Redes y accesorios",
    "refurb": false,
    "glitch": false,
-   "code": null,
+   "code": "B12EWJ43",
    "code_until": null,
    "promo": null,
    "offers": [
@@ -18389,5 +18395,5 @@
    ]
   }
  ],
- "updated": "2026-12-09T11:13:43+00:00"
+ "updated": "2026-12-09T11:18:17+00:00"
 }
