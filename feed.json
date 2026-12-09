@@ -14,13 +14,13 @@
    "posted": "2026-12-09T13:16:33+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-12-09T13:20:38+00:00",
-   "category_ok": true,
-   "real_price": 22.99,
-   "real_old": 60.0,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20503908&tid=20503908&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=52c52972f3d311f1bfa11275e5992485&au=3366581aefed4368ae8f21ec41a1d5a7&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-12-09T13:20:38+00:00",
+   "real_price": 22.99,
+   "real_old": 60.0,
+   "category_ok": true
   },
   {
    "id": "5fef74d99d64",
@@ -35,13 +35,13 @@
    "posted": "2026-12-09T13:16:33+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-12-09T13:20:39+00:00",
-   "category_ok": true,
-   "real_price": 22.99,
-   "real_old": 60.0,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20503908&tid=20503908&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=53d9b490f3d311f18cd26efca5bdbe41&au=608cd8a1c8b84e4fafb593b9614ead7e&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-12-09T13:20:39+00:00",
+   "real_price": 22.99,
+   "real_old": 60.0,
+   "category_ok": true
   },
   {
    "id": "bec2449c2e61",
@@ -434,7 +434,7 @@
    "posted": "2026-12-08T16:59:37+00:00",
    "needs_cat": false,
    "refurb": true,
-   "checked_at": "2026-12-09T11:21:03+00:00",
+   "checked_at": "2026-12-09T13:25:20+00:00",
    "category_ok": true,
    "real_price": 11.99,
    "real_old": 25.99,
@@ -455,7 +455,7 @@
    "posted": "2026-12-08T16:59:37+00:00",
    "needs_cat": false,
    "refurb": true,
-   "checked_at": "2026-12-09T11:21:05+00:00",
+   "checked_at": "2026-12-09T13:25:22+00:00",
    "category_ok": true,
    "real_price": 11.99,
    "real_old": 25.99,
@@ -1533,7 +1533,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AliExpress&sdtid=20495808&tid=20495808&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=1ff9595cf2c311f18e899a193d5ac8a8&au=fa268aee45c9488fa1a918266be9ed7d&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-09T11:21:07+00:00",
+   "checked_at": "2026-12-09T13:25:24+00:00",
    "real_price": 41.39,
    "real_old": 59.0,
    "category_ok": true
@@ -10736,6 +10736,27 @@
  ],
  "raw_tech": [
   {
+   "id": "t084628ccdaa",
+   "title": "25000mAh Baseus 145W Laptop Power Bank w/ Built-In Usb-C Cables & Display $44.30 + Free S&H",
+   "price": 44.29,
+   "old_price": 79.99,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20501586-25000mah-baseus-145w-laptop-power-bank-w-built-in-dual-usb-c-cables-digital-display-black-44-29-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/3/1/5/9/4/1/5/9/300x300/22850712.thumb",
+   "posted": "2026-12-09T13:17:45+00:00",
+   "cat": "pc",
+   "cat_label": "Computadoras",
+   "prio": 1,
+   "refurb": false,
+   "code": "GQJWC453",
+   "code_until": null,
+   "promo": null,
+   "checked_at": "2026-12-09T13:26:19+00:00",
+   "real_price": 44.29,
+   "real_old": 79.99,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20501586&pno=1384620&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=1e8de12af3d411f1a39f6efca5bdbe41&au=63d23621ba374e8e87a6a0dac6350269&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "t16b29b698ce",
    "title": "13.6\" Apple MacBook Air Laptop (2026): M5 10-Core Chip, 16GB RAM, 512GB SSD from $998 + Free S&H",
    "price": 998.0,
@@ -10766,10 +10787,10 @@
    "cat_label": "Televisores",
    "prio": 3,
    "refurb": false,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20503521&tid=20503521&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=766fd264f3d311f190ae4654ca1092cf&au=5f1133f0856a45daaa0ec0cf4511b937&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-09T13:21:38+00:00",
    "real_price": 17.99,
-   "real_old": 79.99,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20503521&tid=20503521&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=766fd264f3d311f190ae4654ca1092cf&au=5f1133f0856a45daaa0ec0cf4511b937&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_old": 79.99
   },
   {
    "id": "tb13624f95e2",
@@ -10802,8 +10823,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=77c4e0e6f3d311f1a1bcceff86f8a7d0&au=0c02d06a8c404eed93e0e4e8bedf6c40&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-09T13:21:40+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=1fa88e2af3d411f19710c6f5fd2757f7&au=d10d35751c0e44989a1419207ac1ccf9&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-09T13:26:22+00:00",
    "real_price": 4.99,
    "real_old": 19.81
   },
@@ -11097,7 +11118,7 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
-   "code": "10USDEAL",
+   "code": "USAFF10",
    "code_until": null,
    "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AliExpress&sdtid=20498259&pno=1384416&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=10b46d28f38211f19d8a0211a5a3b8a2&au=970ee24c0a8b4eaaab94ccd0133c4447&action_source=Deal+Details+-+Sticky+Bar+CTA",
@@ -11746,9 +11767,6 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
-   "code": "B12EWJ43",
-   "code_until": null,
-   "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20497368&pno=1384263&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=f0f634d6f35811f19a9d46a43bebc50e&au=56dbfe51a9154ce5aeaff5a2b698121a&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-08T22:44:35+00:00",
    "real_price": 8.35,
@@ -13930,8 +13948,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=78e04a92f3d311f1a0a7ceff86f8a7d0&au=729a56d6c29849e5b0bf6a7900288f9b&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-09T13:21:42+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=20d3da0cf3d411f1a0e4d6769b4d6439&au=3a0b70410dec4dc3ac87fbfaa8493c8f&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-09T13:26:23+00:00",
    "real_price": 4.99,
    "real_old": 19.81
   },
@@ -15170,24 +15188,6 @@
    "checked_at": "2026-12-08T03:40:00+00:00",
    "real_price": 54.99,
    "real_old": 99.99
-  },
-  {
-   "id": "t3e7ea867796",
-   "title": "50\" VIZIO Quantum 4K QLED Smart TV $187 + Free Shipping w/ Walmart+ or on $35+",
-   "price": 187.0,
-   "old_price": 298.0,
-   "store": "Walmart",
-   "url": "https://slickdeals.net/f/20494605-50-vizio-quantum-4k-qled-smart-tv-187-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/3/0/4/6/9/4/2/0/300x300/22831665.thumb",
-   "posted": "2026-12-08T00:01:09+00:00",
-   "cat": "tv",
-   "cat_label": "Televisores",
-   "prio": 3,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20494605&tid=20494605&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=680c28c6f2b111f1b121929cbb99b91d&au=c1d73ea4dc374617ac6181a11053fdf1&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-08T02:45:19+00:00",
-   "real_price": 187.0,
-   "real_old": 298.0
   }
  ],
  "tech": [
@@ -15278,8 +15278,8 @@
    "price": 4.99,
    "old_price": 19.81,
    "store": "Woot!",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=77c4e0e6f3d311f1a1bcceff86f8a7d0&au=0c02d06a8c404eed93e0e4e8bedf6c40&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=77c4e0e6f3d311f1a1bcceff86f8a7d0&au=0c02d06a8c404eed93e0e4e8bedf6c40&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=1fa88e2af3d411f19710c6f5fd2757f7&au=d10d35751c0e44989a1419207ac1ccf9&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=1fa88e2af3d411f19710c6f5fd2757f7&au=d10d35751c0e44989a1419207ac1ccf9&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/4/0/4/0/3/4/4/300x300/22835709.thumb",
    "posted": "2026-12-09T08:50:22+00:00",
    "kind": "tech",
@@ -15295,7 +15295,7 @@
     {
      "store": "Woot!",
      "price": 4.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=77c4e0e6f3d311f1a1bcceff86f8a7d0&au=0c02d06a8c404eed93e0e4e8bedf6c40&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=1fa88e2af3d411f19710c6f5fd2757f7&au=d10d35751c0e44989a1419207ac1ccf9&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -15957,7 +15957,7 @@
    "cat_label": "Redes y accesorios",
    "refurb": false,
    "glitch": false,
-   "code": "B12EWJ43",
+   "code": null,
    "code_until": null,
    "promo": null,
    "offers": [
@@ -18414,5 +18414,5 @@
    ]
   }
  ],
- "updated": "2026-12-09T13:22:32+00:00"
+ "updated": "2026-12-09T13:27:15+00:00"
 }
