@@ -313,7 +313,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20504742&tid=20504742&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=e9963fccf3e611f199ef5ebe18a3fae9&au=d1e7150517b34649a04c2202df48265b&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-09T23:49:40+00:00",
+   "checked_at": "2026-12-10T01:51:30+00:00",
    "real_price": 12.99,
    "real_old": 19.99,
    "category_ok": true
@@ -336,7 +336,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20504742&tid=20504742&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=eacba116f3e611f193d1668700498b70&au=943a8cc4e60d49129d0b54d30c33d6b1&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-09T23:49:42+00:00",
+   "checked_at": "2026-12-10T01:51:33+00:00",
    "real_price": 12.99,
    "real_old": 19.99,
    "category_ok": true
@@ -1832,10 +1832,11 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20496159&tid=20496159&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=dd24b614f2d911f1a9bc5297b8afa512&au=2537de33372b4916a45880d9b0528dca&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-09T19:48:44+00:00",
+   "checked_at": "2026-12-10T01:51:28+00:00",
    "real_price": 29.99,
    "real_old": 44.99,
-   "category_ok": true
+   "category_ok": true,
+   "expired": true
   },
   {
    "id": "05a576976232",
@@ -10994,6 +10995,24 @@
    "real_old": 299.99
   },
   {
+   "id": "t5600d862864",
+   "title": "LG Partner Store: 65 Inch Class LG QNED AI QNED8MB Mini LED 4K Smart TV $399",
+   "price": 399.0,
+   "old_price": 499.99,
+   "store": "LG Electronics",
+   "url": "https://slickdeals.net/f/20507049-lg-partner-store-65-inch-class-lg-qned-ai-qned8mb-mini-led-4k-smart-tv-399?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/3/4/1/1/7/8/5/4/300x300/22867098.thumb",
+   "posted": "2026-12-09T23:29:48+00:00",
+   "cat": "tv",
+   "cat_label": "Televisores",
+   "prio": 3,
+   "refurb": false,
+   "checked_at": "2026-12-10T01:52:27+00:00",
+   "real_price": 399.0,
+   "real_old": 499.99,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+LG+Electronics&sdtid=20507049&tid=20507049&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=59c772def43c11f1b4ef0e8e5a665109&au=69d1f82efbc94d0d96d47839c0237d4a&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "t2c124756357",
    "title": "24W Insignia Dual Usb-A Port Vehicle Charger (Black) $2.99 + Free Store Pickup at Best Buy",
    "price": 2.99,
@@ -11006,8 +11025,8 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507040&tid=20507040&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=b7f536c6f43b11f18bb6221f57ab9206&au=1f68c9cbaa644d4fb247cadd78f8f4a7&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-10T01:47:55+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507040&tid=20507040&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=5ab650a2f43c11f1a9b56eb559a2250b&au=493310ac255c450e9947f88729149ae6&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-10T01:52:28+00:00",
    "real_price": 2.99,
    "real_old": 8.99
   },
@@ -11084,10 +11103,9 @@
    "cat_label": "Audio",
    "prio": 6,
    "refurb": true,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20506926&tid=20506926&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=b8e35392f43b11f1b50c0e5be6bc07b3&au=3e407531e4b441959331112d493623ff&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-10T01:47:57+00:00",
-   "real_price": 60.0,
-   "real_old": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20506926&tid=20506926&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=b8e35392f43b11f1b50c0e5be6bc07b3&au=3e407531e4b441959331112d493623ff&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_price": 60.0
   },
   {
    "id": "t7b67200dc12",
@@ -11447,8 +11465,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20505627&tid=20505627&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-true&pv=b9d57618f43b11f187753a45f6fd2ff2&au=d5e2e668110f4877a7d20d3201bb2ef7&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-10T01:47:58+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20505627&tid=20505627&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-true&pv=5bd5faa0f43c11f1b382ae7415604867&au=2839de1ecf87439a9a1abf67259c56ba&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-10T01:52:30+00:00",
    "real_price": 2.49,
    "real_old": 21.0
   },
@@ -12620,8 +12638,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=bacdba8af43b11f19d1b0e8e5a665109&au=45f6e9deac2041f08a3d03460bed2641&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-10T01:48:00+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=5ce5fa94f43c11f18af29e453c1f8c13&au=0e6172f4345947bb9b717365dd86bb6f&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-10T01:52:32+00:00",
    "real_price": 4.99,
    "real_old": 19.81
   },
@@ -12690,8 +12708,8 @@
    "cat_label": "Audio",
    "prio": 6,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20502978&tid=20502978&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=bbf8c5b2f43b11f199487670fd15dc08&au=0856e2bac20d404aa86ad785f24e8a41&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-10T01:48:04+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20502978&tid=20502978&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=5dec5abef43c11f1939c9e453c1f8c13&au=d3a8c0065be14d67be47d84653cf07ca&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-10T01:52:34+00:00",
    "real_price": 4.99,
    "real_old": 60.0
   },
@@ -13334,9 +13352,6 @@
    "cat_label": "Televisores",
    "prio": 3,
    "refurb": false,
-   "code": "BLACKFRIDAY10",
-   "code_until": null,
-   "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+LG+Electronics&sdtid=20492901&pno=1384356&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=c760104cf37111f1a9d33e3b132896cb&au=228c98db738c4b5caa33c6d1adbb52b6&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-09T01:42:23+00:00",
    "real_price": 1529.99,
@@ -15360,27 +15375,6 @@
    "checked_at": "2026-12-08T16:09:08+00:00",
    "real_price": 119.92,
    "real_old": 239.99
-  },
-  {
-   "id": "ta8cedc53bb6",
-   "title": "wegear C100 1080p USB-A Webcam w/ Dual Mics & Sliding Privacy Cover (Black) $11",
-   "price": 10.99,
-   "old_price": 26.99,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20406789-wegear-c100-1080p-usb-a-webcam-w-dual-mics-sliding-privacy-cover-10-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/3/8/0/3/8/5/8/300x300/22839894.thumb",
-   "posted": "2026-12-08T14:48:33+00:00",
-   "cat": "net",
-   "cat_label": "Redes y accesorios",
-   "prio": 7,
-   "refurb": false,
-   "code": "7N83P2W8",
-   "code_until": null,
-   "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20406789&pno=1384056&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=b6625062f31611f1adac7e63bba01929&au=8774f55b14374173830f0a0de5952411&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-08T14:50:30+00:00",
-   "real_price": 10.99,
-   "real_old": 26.99
   }
  ],
  "tech": [
@@ -15412,13 +15406,40 @@
    ]
   },
   {
+   "id": "t5600d862864",
+   "title": "LG Partner Store: 65 Inch Class LG QNED AI QNED8MB Mini LED 4K Smart TV",
+   "price": 399.0,
+   "old_price": 499.99,
+   "store": "LG Electronics",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+LG+Electronics&sdtid=20507049&tid=20507049&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=59c772def43c11f1b4ef0e8e5a665109&au=69d1f82efbc94d0d96d47839c0237d4a&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+LG+Electronics&sdtid=20507049&tid=20507049&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=59c772def43c11f1b4ef0e8e5a665109&au=69d1f82efbc94d0d96d47839c0237d4a&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/3/4/1/1/7/8/5/4/300x300/22867098.thumb",
+   "posted": "2026-12-09T23:29:48+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "tv",
+   "cat_label": "Televisores",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "LG Electronics",
+     "price": 399.0,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+LG+Electronics&sdtid=20507049&tid=20507049&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=59c772def43c11f1b4ef0e8e5a665109&au=69d1f82efbc94d0d96d47839c0237d4a&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
+  {
    "id": "t2c124756357",
    "title": "24W Insignia Dual Usb-A Port Vehicle Charger (Black)",
    "price": 2.99,
    "old_price": 8.99,
    "store": "Best Buy",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507040&tid=20507040&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=b7f536c6f43b11f18bb6221f57ab9206&au=1f68c9cbaa644d4fb247cadd78f8f4a7&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507040&tid=20507040&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=b7f536c6f43b11f18bb6221f57ab9206&au=1f68c9cbaa644d4fb247cadd78f8f4a7&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507040&tid=20507040&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=5ab650a2f43c11f1a9b56eb559a2250b&au=493310ac255c450e9947f88729149ae6&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507040&tid=20507040&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=5ab650a2f43c11f1a9b56eb559a2250b&au=493310ac255c450e9947f88729149ae6&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/1/5/9/4/1/5/9/300x300/22867029.thumb",
    "posted": "2026-12-09T23:27:48+00:00",
    "kind": "tech",
@@ -15434,7 +15455,7 @@
     {
      "store": "Best Buy",
      "price": 2.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507040&tid=20507040&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=b7f536c6f43b11f18bb6221f57ab9206&au=1f68c9cbaa644d4fb247cadd78f8f4a7&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507040&tid=20507040&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=5ab650a2f43c11f1a9b56eb559a2250b&au=493310ac255c450e9947f88729149ae6&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -16755,8 +16776,8 @@
    "price": 4.99,
    "old_price": 19.81,
    "store": "Woot!",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=bacdba8af43b11f19d1b0e8e5a665109&au=45f6e9deac2041f08a3d03460bed2641&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=bacdba8af43b11f19d1b0e8e5a665109&au=45f6e9deac2041f08a3d03460bed2641&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=5ce5fa94f43c11f18af29e453c1f8c13&au=0e6172f4345947bb9b717365dd86bb6f&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=5ce5fa94f43c11f18af29e453c1f8c13&au=0e6172f4345947bb9b717365dd86bb6f&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/4/0/4/0/3/4/4/300x300/22835709.thumb",
    "posted": "2026-12-09T08:50:22+00:00",
    "kind": "tech",
@@ -16772,7 +16793,7 @@
     {
      "store": "Woot!",
      "price": 4.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=bacdba8af43b11f19d1b0e8e5a665109&au=45f6e9deac2041f08a3d03460bed2641&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20496519&pno=1384542&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=5ce5fa94f43c11f18af29e453c1f8c13&au=0e6172f4345947bb9b717365dd86bb6f&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -16836,8 +16857,8 @@
    "price": 4.99,
    "old_price": 60.0,
    "store": "Woot!",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20502978&tid=20502978&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=bbf8c5b2f43b11f199487670fd15dc08&au=0856e2bac20d404aa86ad785f24e8a41&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20502978&tid=20502978&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=bbf8c5b2f43b11f199487670fd15dc08&au=0856e2bac20d404aa86ad785f24e8a41&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20502978&tid=20502978&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=5dec5abef43c11f1939c9e453c1f8c13&au=d3a8c0065be14d67be47d84653cf07ca&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20502978&tid=20502978&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=5dec5abef43c11f1939c9e453c1f8c13&au=d3a8c0065be14d67be47d84653cf07ca&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/4/0/4/0/3/4/4/300x300/22854531.thumb",
    "posted": "2026-12-09T07:48:33+00:00",
    "kind": "tech",
@@ -16853,7 +16874,7 @@
     {
      "store": "Woot!",
      "price": 4.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20502978&tid=20502978&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=bbf8c5b2f43b11f199487670fd15dc08&au=0856e2bac20d404aa86ad785f24e8a41&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20502978&tid=20502978&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=5dec5abef43c11f1939c9e453c1f8c13&au=d3a8c0065be14d67be47d84653cf07ca&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -17353,7 +17374,7 @@
    "cat_label": "Televisores",
    "refurb": false,
    "glitch": false,
-   "code": "BLACKFRIDAY10",
+   "code": null,
    "code_until": null,
    "promo": null,
    "offers": [
@@ -18578,34 +18599,7 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20491344&pno=1384161&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=f5a17492f32f11f18001ae6c1ab86ba5&au=620b99429ea444f9aed4711d9bfb50ed&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
-  },
-  {
-   "id": "t809177e63f2",
-   "title": "Apple Watch Series 12 GPS + Cellular 42mm Smartwatch (2 Colors)",
-   "price": 599.0,
-   "old_price": 699.0,
-   "store": "Best Buy",
-   "store_url": "https://www.amazon.com/dp/B0HJB15D6L",
-   "url": "https://www.amazon.com/dp/B0HJB15D6L",
-   "image": "https://static.slickdealscdn.com/attachment/1/5/5/7/3/6/2/300x300/22812204.thumb",
-   "posted": "2026-12-08T17:39:29+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "tablet",
-   "cat_label": "Tablets y teléfonos",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Best Buy",
-     "price": 599.0,
-     "url": "https://www.amazon.com/dp/B0HJB15D6L"
-    }
-   ]
   }
  ],
- "updated": "2026-12-10T01:48:39+00:00"
+ "updated": "2026-12-10T01:53:10+00:00"
 }
