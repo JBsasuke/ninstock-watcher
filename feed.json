@@ -14,13 +14,13 @@
    "posted": "2026-12-11T22:46:00+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-12-11T22:49:08+00:00",
-   "category_ok": true,
-   "real_price": 105.99,
-   "real_old": 199.99,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Meijer&sdtid=20518380&tid=20518380&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=12ea06eaf5b511f1a7a0a633c0f59981&au=10d8df6de8c145608b8611ced0c35b23&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-12-11T22:49:08+00:00",
+   "real_price": 105.99,
+   "real_old": 199.99,
+   "category_ok": true
   },
   {
    "id": "8a722a1cd85d",
@@ -35,13 +35,13 @@
    "posted": "2026-12-11T22:46:00+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-12-11T22:49:09+00:00",
-   "category_ok": true,
-   "real_price": 105.99,
-   "real_old": 199.99,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Meijer&sdtid=20518380&tid=20518380&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=13d250d0f5b511f194715e555ef77737&au=3bf3361441eb4b64b6fd7fa8910bd772&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-12-11T22:49:09+00:00",
+   "real_price": 105.99,
+   "real_old": 199.99,
+   "category_ok": true
   },
   {
    "id": "1d0fe3150975",
@@ -1556,10 +1556,11 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20508375&pno=1385145&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=8897d442f48611f19494be98d0d29fe1&au=038a83895c3e4cdd8e212e189c80d2bc&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-11T16:53:08+00:00",
+   "checked_at": "2026-12-11T22:53:51+00:00",
    "real_price": 9.49,
    "real_old": 14.99,
-   "category_ok": true
+   "category_ok": true,
+   "expired": true
   },
   {
    "id": "6b18f9279f12",
@@ -1682,7 +1683,7 @@
    "store_url": "https://www.walmart.com/ip/639494950",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-11T16:53:03+00:00",
+   "checked_at": "2026-12-11T22:53:46+00:00",
    "real_price": 17.97,
    "real_old": 29.99,
    "category_ok": true
@@ -2228,7 +2229,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20508072&tid=20508072&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=c688eeccf45311f1973f22f1118625f2&au=522004bd1a764df49c30a0b75c179124&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-11T16:53:11+00:00",
+   "checked_at": "2026-12-11T22:53:53+00:00",
    "real_price": 24.8,
    "real_old": 26.95,
    "category_ok": true
@@ -2396,7 +2397,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507862&tid=20507862&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=2a6ace52f45311f1a0a0b2b2d087e61c&au=f8b06a3f75dc44d585280a2cac5ddd3f&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-11T16:53:05+00:00",
+   "checked_at": "2026-12-11T22:53:48+00:00",
    "real_price": 29.99,
    "real_old": 59.99,
    "category_ok": true
@@ -2417,7 +2418,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507862&tid=20507862&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=2b4d2db0f45311f1b396768f4455a3ad&au=9b084f370a8b4ffcb7a8bca9a0b984fb&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-11T16:53:06+00:00",
+   "checked_at": "2026-12-11T22:53:49+00:00",
    "real_price": 29.99,
    "real_old": 59.99,
    "category_ok": true
@@ -3736,31 +3737,6 @@
    "code_until": null
   },
   {
-   "id": "33d08b665f18",
-   "title": "Mario + Rabbids Kingdom Battle and Sparks of Hope Bundle - Nintendo Switch",
-   "price": 9.49,
-   "old_price": 14.99,
-   "store": "Best Buy",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20508375&pno=1385145&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=8897d442f48611f19494be98d0d29fe1&au=038a83895c3e4cdd8e212e189c80d2bc&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20508375&pno=1385145&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=8897d442f48611f19494be98d0d29fe1&au=038a83895c3e4cdd8e212e189c80d2bc&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "offers": [
-    {
-     "store": "Best Buy",
-     "price": 9.49,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20508375&pno=1385145&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=8897d442f48611f19494be98d0d29fe1&au=038a83895c3e4cdd8e212e189c80d2bc&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ],
-   "image": "https://static.slickdealscdn.com/attachment/8/6/6/3/0/300x300/22872573.thumb",
-   "kind": "hardware",
-   "collector": false,
-   "posted": "2026-12-10T10:42:19+00:00",
-   "digital": null,
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null
-  },
-  {
    "id": "1c9274071bfc",
    "title": "Nickelodeon Extreme Tennis: Next! (Nintendo Switch)",
    "price": 17.0,
@@ -3829,6 +3805,31 @@
    "kind": "game",
    "collector": false,
    "posted": "2026-12-10T08:37:09+00:00",
+   "digital": null,
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null
+  },
+  {
+   "id": "adff4fbe1a85",
+   "title": "Mario + Rabbids Kingdom Battle and Sparks of Hope Bundle - Nintendo Switch",
+   "price": 9.49,
+   "old_price": 14.99,
+   "store": "Best Buy",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20508375&tid=20508375&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=51f628a2f45f11f193e0ae5091ecc0dd&au=07237600029249e3918c9fdee87d1f9e&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20508375&tid=20508375&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=51f628a2f45f11f193e0ae5091ecc0dd&au=07237600029249e3918c9fdee87d1f9e&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "offers": [
+    {
+     "store": "Best Buy",
+     "price": 9.49,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20508375&tid=20508375&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=51f628a2f45f11f193e0ae5091ecc0dd&au=07237600029249e3918c9fdee87d1f9e&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ],
+   "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/22870707.thumb",
+   "kind": "hardware",
+   "collector": false,
+   "posted": "2026-12-10T06:01:56+00:00",
    "digital": null,
    "refurb": false,
    "glitch": false,
@@ -10718,6 +10719,41 @@
  ],
  "news": [
   {
+   "id": "aldia-2a181c61ba",
+   "title": "Delibird llega a Pokémon Pokopia con un evento navideño de intercambio de regalos",
+   "summary": "Delibird regresa a Pokémon Pokopia con un evento navideño de dos partes que va desde diciembre de 2026 hasta enero de 2027. Hay cajas de regalo, fiestas y fuegos artificiales.",
+   "lang": "es",
+   "source": "Pokemon.com",
+   "url": "https://aldiard.com/n/2a181c61ba.html",
+   "image": "https://mcdn.pokemon.com/pokemon-prod/image/upload/c_limit,w_1920/f_auto/v1/live/pcom-cms/static-assets/cms3/us/img/video-games/tiles/pokemon-pokopia/2026/12/11/pokemon-pokopia-169-en.png",
+   "posted": "2026-12-11T22:53:44.089061+00:00",
+   "video": "https://www.youtube.com/watch?v=iYrGXvFK0Ro",
+   "es": {
+    "title": "Delibird llega a Pokémon Pokopia con un evento navideño de intercambio de regalos",
+    "summary": "Delibird regresa a Pokémon Pokopia con un evento navideño de dos partes que va desde diciembre de 2026 hasta enero de 2027. Hay cajas de regalo, fiestas y fuegos artificiales.",
+    "body": [
+     "Según Pokemon.com, Pokémon Pokopia recibe un evento navideño con Delibird, el Pokémon que trae regalos en la temporada festiva. La actividad se divide en dos partes: la primera va del 11 de diciembre de 2026 al 26 de diciembre de 2026, y la segunda del 26 de diciembre de 2026 al 10 de enero de 2027.",
+     "Durante el evento, los jugadores navegan con Drifloon hasta una Isla de Ensueño. Allí pueden recolectar cajas de regalo blancas y rojas. En la primera parte del evento estarán disponibles ambos tipos, pero en la segunda solo se encontrarán las rojas. Con suficientes cajas, hay que visitar el Centro Pokémon, donde Delibird las cambia por artículos y decoraciones festivas.",
+     "El evento también permite organizar fiestas. Al inicio, Delibird entrega una olla especial con forma de copo de nieve para preparar un plato junto a los Pokémon amigos. La primera vez que se organiza una fiesta para Delibird, el jugador recibe un lanzador de fuegos artificiales de cuenta regresiva que puede instalar en el pueblo.",
+     "Después de que termine el evento, Delibird se queda en el pueblo, y los objetos y muebles reunidos sirven para construirle un hábitat. Delibird no aparecerá en las Islas Nube ni en Bubbly Basin.",
+     "Para participar, el juego debe tener la versión 3.0.0 o superior. Además, la primera vez que se juega el evento, la Nintendo Switch 2 debe estar conectada a internet. La tienda del Pokémon Center también vende figuras, peluches y decoración de Delibird, según la misma fuente."
+    ],
+    "url": "https://aldiard.com/n/2a181c61ba.html"
+   },
+   "en": {
+    "title": "Delibird Arrives in Pokémon Pokopia With a Holiday Gift Swap Event",
+    "summary": "Delibird returns to Pokémon Pokopia with a two-part holiday event running from December 2026 to January 2027. Gift boxes, parties and fireworks are part of the fun.",
+    "body": [
+     "According to Pokemon.com, Pokémon Pokopia is getting a holiday event featuring Delibird, the Pokémon known for delivering gifts during the festive season. The event is split into two parts: the first runs from December 11, 2026, to December 26, 2026, and the second from December 26, 2026, to January 10, 2027.",
+     "During the event, players sail with Drifloon to a Dream Island, where they can collect white and red gift boxes. Both types will be available during the first part, but only red boxes will be found in the second. Once players have a stack of boxes, they visit the Pokémon Center, where Delibird swaps them for festive items and decor.",
+     "The event also lets players host parties. At the start, Delibird gives players a special snowflake cooking pot to prepare a dish with their Pokémon friends. The first time a party is hosted for Delibird, players receive a countdown fireworks launcher that can be set up in town.",
+     "After the event ends, Delibird stays in town, and the items and furniture collected can be used to build a habitat for it. Delibird will not appear on Cloud Islands or in Bubbly Basin.",
+     "To participate, the game must be version 3.0.0 or higher. Additionally, the Nintendo Switch 2 must be connected to the internet the first time the event is played. According to the same source, the Pokémon Center store also sells Delibird figures, plush toys and decor."
+    ],
+    "url": "https://aldiard.com/en/n/2a181c61ba.html"
+   }
+  },
+  {
    "id": "5091ac2f09ec",
    "date_ok": true,
    "seeded": true,
@@ -10818,18 +10854,6 @@
     ],
     "url": "https://aldiard.com/en/n/5f63e536d0.html"
    }
-  },
-  {
-   "id": "2c20d8e2caa0",
-   "date_ok": true,
-   "seeded": true,
-   "title": "Pokémon Pokopia Two-Part Event: Delibird’s Gift Swap | Trailer",
-   "summary": "Delibird, the Delivery Pokémon, is coming to town! 🎁❄️ During this two-part event: 🔹Collect special white gift boxes and red gift boxes and exchange them for festive items, including holiday-themed furniture. 🤍❤️ 🔹Use the snowflake party cooking pot to host a party and receive a countdown fireworks launcher—the perfect item to help ring in the new year! 🎆🎇 Part 1: December 11 – December 26 Part 2: December 26, 2026 – January 10, 2027",
-   "lang": "en",
-   "source": "Pokémon",
-   "url": "https://www.youtube.com/watch?v=iYrGXvFK0Ro",
-   "image": "https://i.ytimg.com/vi/iYrGXvFK0Ro/hqdefault.jpg",
-   "posted": "2026-12-11T17:00:20+00:00"
   },
   {
    "id": "9a40728bb1ca",
@@ -11412,10 +11436,10 @@
    "cat_label": "Computadoras",
    "prio": 1,
    "refurb": false,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20518122&tid=20518122&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=39b81a28f5b511f1a8029a018678b621&au=3aaf51d7704248838f4ba1d2a9c4112c&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-11T22:50:13+00:00",
    "real_price": 1849.99,
-   "real_old": 2549.99,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20518122&tid=20518122&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=39b81a28f5b511f1a8029a018678b621&au=3aaf51d7704248838f4ba1d2a9c4112c&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_old": 2549.99
   },
   {
    "id": "t36083e33f28",
@@ -11496,8 +11520,8 @@
    "code": "8KMOMHAW",
    "code_until": null,
    "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511603&pno=1386021&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=3a9f64e6f5b511f1bad99e0dec41187c&au=1209df7e05b54e29b7e41a48b394528b&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-11T22:50:15+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511603&pno=1386021&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=dd5485fef5b511f18c0cf63810532238&au=de51e645e0474e5089cd618b51129758&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-11T22:54:48+00:00",
    "real_price": 4.99,
    "real_old": 9.99
   },
@@ -11753,8 +11777,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20514807&pno=1385976&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=3b9009f0f5b511f19d468e3e2a556d26&au=3056f85c521b40438405142497b72f89&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-11T22:50:17+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20514807&pno=1385976&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=de630c04f5b511f18dbc8e3e2a556d26&au=73571a606b964fd0a12ecb7e6e649c16&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-11T22:54:50+00:00",
    "real_price": 2.49,
    "real_old": 49.97
   },
@@ -12487,8 +12511,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20514942&tid=20514942&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=3cc16044f5b511f185eb4e43d8e365be&au=86bb646884b04e9e9cb541d114b87a23&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-11T22:50:18+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20514942&tid=20514942&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=df70f926f5b511f1a6a766831d9c6d12&au=a1d57542cbf64c42ad8e1c7c3f19de8b&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-11T22:54:51+00:00",
    "real_price": 0.5,
    "real_old": 3.5
   },
@@ -12686,8 +12710,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20514807&pno=1385976&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=3db4f38af5b511f192d29a018678b621&au=00ca15b6c80542e7ba667f03a7dcf87e&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-11T22:50:20+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20514807&pno=1385976&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=e064da82f5b511f1ba7a66831d9c6d12&au=09f4921b2eb543278569170b1fb37a5d&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-11T22:54:53+00:00",
    "real_price": 2.49,
    "real_old": 49.97
   },
@@ -12722,8 +12746,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20505627&pno=1385778&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-true&pv=3ebd4174f5b511f1b7a99a018678b621&au=6ad47c93906a4b0bbe55623d10d3f42d&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-11T22:50:21+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20505627&pno=1385778&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-true&pv=e162a7f2f5b511f1b6c79a018678b621&au=44fcef92b3a546da8b7cee1989d15a4e&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-11T22:54:54+00:00",
    "real_price": 2.49,
    "real_old": 21.0
   },
@@ -14466,8 +14490,8 @@
    "code": "8KMOMHAW",
    "code_until": null,
    "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511603&pno=1386021&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=3faea92ef5b511f18810a2bbb1600cc9&au=00da50817a9f483b997d71c1ba5ed923&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-11T22:50:23+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511603&pno=1386021&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=e25511aef5b511f19b140e8313df46e6&au=5682da5f1c8c4fb6b5a13a423990ebc1&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-11T22:54:56+00:00",
    "real_price": 4.99,
    "real_old": 9.99
   },
@@ -15499,7 +15523,7 @@
    "prio": 20,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/18016970116",
-   "checked_at": "2026-12-11T22:50:25+00:00",
+   "checked_at": "2026-12-11T22:54:58+00:00",
    "real_price": 2.75,
    "real_old": 10.99
   },
@@ -15974,8 +15998,8 @@
    "price": 4.99,
    "old_price": 9.99,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511603&pno=1386021&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=3a9f64e6f5b511f1bad99e0dec41187c&au=1209df7e05b54e29b7e41a48b394528b&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511603&pno=1386021&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=3a9f64e6f5b511f1bad99e0dec41187c&au=1209df7e05b54e29b7e41a48b394528b&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511603&pno=1386021&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=dd5485fef5b511f18c0cf63810532238&au=de51e645e0474e5089cd618b51129758&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511603&pno=1386021&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=dd5485fef5b511f18c0cf63810532238&au=de51e645e0474e5089cd618b51129758&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/2/0/3/1/1/5/0/300x300/22880247.thumb",
    "posted": "2026-12-11T21:14:21+00:00",
    "kind": "tech",
@@ -15991,7 +16015,7 @@
     {
      "store": "Amazon",
      "price": 4.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511603&pno=1386021&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=3a9f64e6f5b511f1bad99e0dec41187c&au=1209df7e05b54e29b7e41a48b394528b&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511603&pno=1386021&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=dd5485fef5b511f18c0cf63810532238&au=de51e645e0474e5089cd618b51129758&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18668,8 +18692,8 @@
    "price": 4.99,
    "old_price": 9.99,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511603&pno=1386021&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=3faea92ef5b511f18810a2bbb1600cc9&au=00da50817a9f483b997d71c1ba5ed923&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511603&pno=1386021&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=3faea92ef5b511f18810a2bbb1600cc9&au=00da50817a9f483b997d71c1ba5ed923&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511603&pno=1386021&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=e25511aef5b511f19b140e8313df46e6&au=5682da5f1c8c4fb6b5a13a423990ebc1&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511603&pno=1386021&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=e25511aef5b511f19b140e8313df46e6&au=5682da5f1c8c4fb6b5a13a423990ebc1&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/2/0/3/1/1/5/0/300x300/22880247.thumb",
    "posted": "2026-12-10T19:45:10+00:00",
    "kind": "tech",
@@ -18685,7 +18709,7 @@
     {
      "store": "Amazon",
      "price": 4.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511603&pno=1386021&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=3faea92ef5b511f18810a2bbb1600cc9&au=00da50817a9f483b997d71c1ba5ed923&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511603&pno=1386021&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=e25511aef5b511f19b140e8313df46e6&au=5682da5f1c8c4fb6b5a13a423990ebc1&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -19041,5 +19065,5 @@
    ]
   }
  ],
- "updated": "2026-12-11T22:50:57+00:00"
+ "updated": "2026-12-11T22:55:34+00:00"
 }
