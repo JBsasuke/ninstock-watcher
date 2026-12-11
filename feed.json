@@ -140,13 +140,13 @@
    "posted": "2026-12-11T02:15:22+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-12-11T02:24:37+00:00",
-   "category_ok": true,
-   "real_price": 49.99,
-   "real_old": 57.0,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20512947&tid=20512947&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=02bdafc0f50a11f1942e9ecd3ae5810f&au=b18c6439bd074f98b49aa9e92e6ae47f&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-12-11T02:24:37+00:00",
+   "real_price": 49.99,
+   "real_old": 57.0,
+   "category_ok": true
   },
   {
    "id": "ea58bfdd5147",
@@ -161,13 +161,13 @@
    "posted": "2026-12-11T02:15:22+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-12-11T02:24:38+00:00",
-   "category_ok": true,
-   "real_price": 49.99,
-   "real_old": 57.0,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20512947&tid=20512947&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=03a39b70f50a11f19ad9f637a2e864c8&au=0f6fbb1188c5405aade15ccc3cf967d7&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-12-11T02:24:38+00:00",
+   "real_price": 49.99,
+   "real_old": 57.0,
+   "category_ok": true
   },
   {
    "id": "d73cf94aba1c",
@@ -1637,7 +1637,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20506290&tid=20506290&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=d0a0b0e8f40d11f192f4565af8e69b77&au=c4eb7e59f75c4cc7901b6a1bd99216b2&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-10T20:27:16+00:00",
+   "checked_at": "2026-12-11T02:29:16+00:00",
    "real_price": 20.99,
    "real_old": 29.99,
    "category_ok": true
@@ -1658,7 +1658,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20506290&tid=20506290&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=d18b8c4ef40d11f1a5ba6e6cff8b6f98&au=cbef5e8091554f688a1f701b67b8f345&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-10T20:27:17+00:00",
+   "checked_at": "2026-12-11T02:29:17+00:00",
    "real_price": 20.99,
    "real_old": 29.99,
    "category_ok": true
@@ -10999,6 +10999,24 @@
  ],
  "raw_tech": [
   {
+   "id": "td02e369c1b7",
+   "title": "Samsung EPP/EDU: 24\" Samsung Odyssey G3 G30H 1080p IPS 200Hz Monitor $80 + Free S&H",
+   "price": 79.99,
+   "old_price": 159.99,
+   "store": "Samsung",
+   "url": "https://slickdeals.net/f/20511690-samsung-epp-edu-24-samsung-odyssey-g3-g30h-1080p-ips-200hz-gaming-monitor-79-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/2/1/6/8/2/2/0/300x300/22880421.thumb",
+   "posted": "2026-12-11T02:25:28+00:00",
+   "cat": "monitor",
+   "cat_label": "Monitores",
+   "prio": 4,
+   "refurb": false,
+   "checked_at": "2026-12-11T02:30:13+00:00",
+   "real_price": 79.99,
+   "real_old": 159.99,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Samsung&sdtid=20511690&pno=1385607&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=cae38650f50a11f19b11dea0688d1c87&au=8e3f33dc26da46819797c4619fbc7f10&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "t67f757f3cbf",
    "title": "Sony WH-CH530 Wireless Headphones (Various) $38 + Free S&H",
    "price": 38.0,
@@ -11162,6 +11180,24 @@
    "checked_at": "2026-12-11T00:14:48+00:00",
    "real_price": 60.0,
    "real_old": 1100.0
+  },
+  {
+   "id": "t8f68318f306",
+   "title": "Select T-Mobile Accts w/ Qualifying Plans: 256GB Google Pixel 11 Pro Smartphone On Us w/ Trade-in via 36-Monthly Bill Credits",
+   "price": 60.0,
+   "old_price": 1100.0,
+   "store": "T-Mobile",
+   "url": "https://slickdeals.net/f/20509581-select-t-mobile-accts-w-qualifying-plans-256gb-google-pixel-11-pro-smartphone-on-us-w-trade-in-via-36-monthly-bill-credits?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/6/4/2/7/6/7/9/300x300/22874337.thumb",
+   "posted": "2026-12-11T00:12:31+00:00",
+   "cat": "tablet",
+   "cat_label": "Tablets y teléfonos",
+   "prio": 5,
+   "refurb": false,
+   "checked_at": "2026-12-11T02:30:14+00:00",
+   "real_price": 60.0,
+   "real_old": 1100.0,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+T-Mobile&sdtid=20509581&pno=1385556&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=cbc7655af50a11f1b1c1e68c22394480&au=d151c95bbe8547e5899cfa43a0151190&action_source=Deal+Details+-+Sticky+Bar+CTA"
   },
   {
    "id": "ta85c7a1198d",
@@ -11393,6 +11429,9 @@
    "cat_label": "Computadoras",
    "prio": 1,
    "refurb": false,
+   "code": "WBUC3GIL",
+   "code_until": null,
+   "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20493426&pno=1385451&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=9525495af4d711f1a81db66b21e6af51&au=85c7b9cff459432482dda153449b9820&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-10T20:23:38+00:00",
    "real_price": 129.99,
@@ -11471,8 +11510,8 @@
    "code": "8KMOMHAW",
    "code_until": null,
    "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511603&tid=20511603&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=28c79730f50a11f19e897a995376ddd0&au=52cf33134cda46b0adb2cb7e51eeda07&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-11T02:25:41+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511603&tid=20511603&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=cd03d9e4f50a11f1b4fa9a300f9daa60&au=09adbb9f4ad14731be11cd9c73cc42cf&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-11T02:30:16+00:00",
    "real_price": 4.99,
    "real_old": 9.99
   },
@@ -12409,7 +12448,7 @@
    "prio": 20,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/18016970116",
-   "checked_at": "2026-12-11T02:25:42+00:00",
+   "checked_at": "2026-12-11T02:30:18+00:00",
    "real_price": 2.75,
    "real_old": 10.99
   },
@@ -12861,8 +12900,8 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507133&pno=1385091&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=2ac60b3ef50a11f1a9f87a995376ddd0&au=52418c29168943b5afded13ae99eacf8&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-11T02:25:44+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507133&pno=1385091&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=cf1b2624f50a11f193a9dea0688d1c87&au=838cc2196e91470696c8bf066fe62b70&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-11T02:30:20+00:00",
    "real_price": 2.99,
    "real_old": 11.99
   },
@@ -13882,8 +13921,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507133&pno=1385091&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=2bc28f44f50a11f1bd531edfc5dc0e81&au=02c4e05382d14e9181883005a661fa16&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-11T02:25:46+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507133&pno=1385091&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=d015dacef50a11f1af805e0f8d9e5312&au=847874a2964c40ecaa8fd9f7b899d6c5&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-11T02:30:21+00:00",
    "real_price": 2.99,
    "real_old": 11.99
   },
@@ -13918,8 +13957,8 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507040&tid=20507040&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=2ccc54d8f50a11f198c5ae8af4db85a1&au=0c30096fa7974803a5fa3f5586c53888&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-11T02:25:48+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507040&tid=20507040&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=d16095f4f50a11f18fdedea0688d1c87&au=0721fd30636c45f1aa73fcb89624c622&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-11T02:30:24+00:00",
    "real_price": 2.99,
    "real_old": 8.99
   },
@@ -14591,8 +14630,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20505627&tid=20505627&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-true&pv=2e054e7cf50a11f1b7f346ec902ff8b8&au=dbcc507e4c814f239f5cbffbde1c05bd&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-11T02:25:50+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20505627&tid=20505627&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-true&pv=d25f932ef50a11f1bd3c82c74a5cc81e&au=ee05beeaff2f4abfaec0880182389664&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-11T02:30:26+00:00",
    "real_price": 2.49,
    "real_old": 21.0
   },
@@ -15433,51 +15472,36 @@
    "checked_at": "2026-12-09T23:18:44+00:00",
    "real_price": 224.99,
    "real_old": 249.99
-  },
-  {
-   "id": "t13771913b96",
-   "title": "Open Box: DJI Osmo Mobile 7 3-Axis Phone Gimbal w/ ActiveTrack 7.0, Tripod & 10hr Battery $40 + Free Shipping",
-   "price": 40.0,
-   "old_price": 59.0,
-   "store": "AliExpress",
-   "url": "https://slickdeals.net/f/20504310-open-box-dji-osmo-mobile-7-3-axis-phone-gimbal-w-activetrack-7-0-tripod-10hr-battery-40-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/1/6/0/1/6/4/7/5/300x300/22858662.thumb",
-   "posted": "2026-12-09T14:31:25+00:00",
-   "cat": "otros",
-   "cat_label": "Otros",
-   "prio": 15,
-   "refurb": true,
-   "code": "JJY05S",
-   "code_until": null,
-   "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AliExpress&sdtid=20504310&tid=20504310&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=256c0ed8f40411f19b701e796aa74a3b&au=7f52b14a5b40436d9f90053740f96b52&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-09T19:10:07+00:00",
-   "real_price": 40.0,
-   "real_old": 59.0
-  },
-  {
-   "id": "t57cc8df5397",
-   "title": "Meta Quest 3S 128GB Snapdragon XR2 Gen 2 Mixed Reality VR Headset $259.70 + Free Shipping",
-   "price": 259.7,
-   "old_price": 379.0,
-   "store": "AliExpress",
-   "url": "https://slickdeals.net/f/20504265-meta-quest-3s-128gb-snapdragon-xr2-gen-2-mixed-reality-vr-headset-259-70-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/1/6/0/1/6/4/7/5/300x300/22858464.thumb",
-   "posted": "2026-12-09T14:28:39+00:00",
-   "cat": "audio",
-   "cat_label": "Audio",
-   "prio": 6,
-   "refurb": false,
-   "code": "USAFF30",
-   "code_until": null,
-   "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AliExpress&sdtid=20504265&tid=20504265&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=981396fef3f511f18d53f2673d1c00a6&au=0f1554fb33014824bd7fa8e9effe1a16&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-09T17:25:57+00:00",
-   "real_price": 259.7,
-   "real_old": 379.0
   }
  ],
  "tech": [
+  {
+   "id": "td02e369c1b7",
+   "title": "Samsung EPP/EDU: 24\" Samsung Odyssey G3 G30H 1080p IPS 200Hz Monitor + Free S&H",
+   "price": 79.99,
+   "old_price": 159.99,
+   "store": "Samsung",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Samsung&sdtid=20511690&pno=1385607&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=cae38650f50a11f19b11dea0688d1c87&au=8e3f33dc26da46819797c4619fbc7f10&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Samsung&sdtid=20511690&pno=1385607&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=cae38650f50a11f19b11dea0688d1c87&au=8e3f33dc26da46819797c4619fbc7f10&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/2/1/6/8/2/2/0/300x300/22880421.thumb",
+   "posted": "2026-12-11T02:25:28+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "monitor",
+   "cat_label": "Monitores",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Samsung",
+     "price": 79.99,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Samsung&sdtid=20511690&pno=1385607&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=cae38650f50a11f19b11dea0688d1c87&au=8e3f33dc26da46819797c4619fbc7f10&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
   {
    "id": "t67f757f3cbf",
    "title": "Sony WH-CH530 Wireless Headphones (Various) + Free S&H",
@@ -15791,7 +15815,7 @@
    "cat_label": "Computadoras",
    "refurb": false,
    "glitch": false,
-   "code": null,
+   "code": "WBUC3GIL",
    "code_until": null,
    "promo": null,
    "offers": [
@@ -15889,8 +15913,8 @@
    "price": 4.99,
    "old_price": 9.99,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511603&tid=20511603&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=28c79730f50a11f19e897a995376ddd0&au=52cf33134cda46b0adb2cb7e51eeda07&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511603&tid=20511603&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=28c79730f50a11f19e897a995376ddd0&au=52cf33134cda46b0adb2cb7e51eeda07&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511603&tid=20511603&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=cd03d9e4f50a11f1b4fa9a300f9daa60&au=09adbb9f4ad14731be11cd9c73cc42cf&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511603&tid=20511603&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=cd03d9e4f50a11f1b4fa9a300f9daa60&au=09adbb9f4ad14731be11cd9c73cc42cf&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/2/0/3/1/1/5/0/300x300/22880247.thumb",
    "posted": "2026-12-10T19:45:10+00:00",
    "kind": "tech",
@@ -15906,7 +15930,7 @@
     {
      "store": "Amazon",
      "price": 4.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511603&tid=20511603&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=28c79730f50a11f19e897a995376ddd0&au=52cf33134cda46b0adb2cb7e51eeda07&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511603&tid=20511603&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=cd03d9e4f50a11f1b4fa9a300f9daa60&au=09adbb9f4ad14731be11cd9c73cc42cf&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -16984,8 +17008,8 @@
    "price": 2.99,
    "old_price": 11.99,
    "store": "Best Buy",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507133&pno=1385091&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=2ac60b3ef50a11f1a9f87a995376ddd0&au=52418c29168943b5afded13ae99eacf8&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507133&pno=1385091&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=2ac60b3ef50a11f1a9f87a995376ddd0&au=52418c29168943b5afded13ae99eacf8&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507133&pno=1385091&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=cf1b2624f50a11f193a9dea0688d1c87&au=838cc2196e91470696c8bf066fe62b70&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507133&pno=1385091&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=cf1b2624f50a11f193a9dea0688d1c87&au=838cc2196e91470696c8bf066fe62b70&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/8/6/6/3/0/300x300/22873044.thumb",
    "posted": "2026-12-10T12:06:32+00:00",
    "kind": "tech",
@@ -17001,7 +17025,7 @@
     {
      "store": "Best Buy",
      "price": 2.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507133&pno=1385091&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=2ac60b3ef50a11f1a9f87a995376ddd0&au=52418c29168943b5afded13ae99eacf8&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507133&pno=1385091&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=cf1b2624f50a11f193a9dea0688d1c87&au=838cc2196e91470696c8bf066fe62b70&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -17659,8 +17683,8 @@
    "price": 2.99,
    "old_price": 11.99,
    "store": "Best Buy",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507133&pno=1385091&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=2bc28f44f50a11f1bd531edfc5dc0e81&au=02c4e05382d14e9181883005a661fa16&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507133&pno=1385091&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=2bc28f44f50a11f1bd531edfc5dc0e81&au=02c4e05382d14e9181883005a661fa16&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507133&pno=1385091&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=d015dacef50a11f1af805e0f8d9e5312&au=847874a2964c40ecaa8fd9f7b899d6c5&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507133&pno=1385091&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=d015dacef50a11f1af805e0f8d9e5312&au=847874a2964c40ecaa8fd9f7b899d6c5&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/1/5/9/4/1/5/9/300x300/22867323.thumb",
    "posted": "2026-12-10T00:00:54+00:00",
    "kind": "tech",
@@ -17676,7 +17700,7 @@
     {
      "store": "Best Buy",
      "price": 2.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507133&pno=1385091&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=2bc28f44f50a11f1bd531edfc5dc0e81&au=02c4e05382d14e9181883005a661fa16&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507133&pno=1385091&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=d015dacef50a11f1af805e0f8d9e5312&au=847874a2964c40ecaa8fd9f7b899d6c5&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -17713,8 +17737,8 @@
    "price": 2.99,
    "old_price": 8.99,
    "store": "Best Buy",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507040&tid=20507040&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=2ccc54d8f50a11f198c5ae8af4db85a1&au=0c30096fa7974803a5fa3f5586c53888&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507040&tid=20507040&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=2ccc54d8f50a11f198c5ae8af4db85a1&au=0c30096fa7974803a5fa3f5586c53888&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507040&tid=20507040&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=d16095f4f50a11f18fdedea0688d1c87&au=0721fd30636c45f1aa73fcb89624c622&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507040&tid=20507040&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=d16095f4f50a11f18fdedea0688d1c87&au=0721fd30636c45f1aa73fcb89624c622&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/1/5/9/4/1/5/9/300x300/22867029.thumb",
    "posted": "2026-12-09T23:27:48+00:00",
    "kind": "tech",
@@ -17730,7 +17754,7 @@
     {
      "store": "Best Buy",
      "price": 2.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507040&tid=20507040&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=2ccc54d8f50a11f198c5ae8af4db85a1&au=0c30096fa7974803a5fa3f5586c53888&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20507040&tid=20507040&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=d16095f4f50a11f18fdedea0688d1c87&au=0721fd30636c45f1aa73fcb89624c622&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18678,34 +18702,7 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20487657&pno=1384674&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=1a09f42af3e511f1bd4b26a29b70a052&au=7f43aa607d134aa5b617df59fa168d06&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
-  },
-  {
-   "id": "t3c51a82ef99",
-   "title": "3-Port TALIX 12800mAh Portable Power Bank",
-   "price": 19.99,
-   "old_price": 45.99,
-   "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20333676&pno=1384677&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=1b4b2732f3e511f18ef53ea8194b07ce&au=5644b395c3e44132a1e01777c6b6189c&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20333676&pno=1384677&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=1b4b2732f3e511f18ef53ea8194b07ce&au=5644b395c3e44132a1e01777c6b6189c&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/3/6/9/5/2/8/300x300/22859766.thumb",
-   "posted": "2026-12-09T15:22:19+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "net",
-   "cat_label": "Redes y accesorios",
-   "refurb": false,
-   "glitch": false,
-   "code": "KI0U58QG",
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 19.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20333676&pno=1384677&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=1b4b2732f3e511f18ef53ea8194b07ce&au=5644b395c3e44132a1e01777c6b6189c&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
   }
  ],
- "updated": "2026-12-11T02:26:26+00:00"
+ "updated": "2026-12-11T02:30:58+00:00"
 }
