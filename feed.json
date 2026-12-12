@@ -161,13 +161,13 @@
    "posted": "2026-12-12T17:36:08+00:00",
    "needs_cat": true,
    "refurb": false,
-   "checked_at": "2026-12-12T20:27:42+00:00",
-   "category_ok": true,
-   "real_price": 19.99,
-   "real_old": 39.99,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521809&tid=20521809&prop=diavail-true%7Cdincp-1%7Cdinpd-20%7Cdipgavail-true&pv=7b2e663cf66a11f1bc0b2eadac9f6b85&au=852edc353c304ec0a09246901fdfe707&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-12-12T20:27:42+00:00",
+   "real_price": 19.99,
+   "real_old": 39.99,
+   "category_ok": true
   },
   {
    "id": "565d01560f5e",
@@ -3193,7 +3193,7 @@
    "category_ok": true
   }
  ],
- "deku_checked": "2026-12-12T19:31:07+00:00",
+ "deku_checked": "2026-12-12T20:32:08+00:00",
  "deals": [
   {
    "id": "b82d08ada65a",
@@ -6755,7 +6755,7 @@
      "url": "https://www.walmart.com/ip/20932402139"
     }
    ],
-   "offers_checked": "2026-12-12T14:16:24+00:00",
+   "offers_checked": "2026-12-12T20:32:24+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "MY.GAMES",
    "digital": {
@@ -6797,7 +6797,7 @@
    "release_date": "2026-11-26",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-12T14:16:24+00:00",
+   "offers_checked": "2026-12-12T20:32:24+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "digital": null,
    "game_key": true,
@@ -6814,7 +6814,7 @@
    "release_date": "2026-11-25",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-12T14:16:24+00:00",
+   "offers_checked": "2026-12-12T20:32:24+00:00",
    "first_seen": "2026-11-25T17:30:44+00:00",
    "publisher": "Systemsoft beta",
    "digital": {
@@ -6841,7 +6841,7 @@
      "url": "https://www.gamestop.com/products/supermarket-simulator-fully-stocked-edition/449788.html"
     }
    ],
-   "offers_checked": "2026-12-12T14:16:24+00:00",
+   "offers_checked": "2026-12-12T20:32:24+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Silver Lining Interactive",
    "digital": {
@@ -6883,7 +6883,7 @@
      "url": "https://www.walmart.com/ip/20071050463"
     }
    ],
-   "offers_checked": "2026-12-12T14:16:24+00:00",
+   "offers_checked": "2026-12-12T20:32:24+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "THQ NORDIC",
    "digital": null,
@@ -6907,7 +6907,7 @@
      "url": "https://www.target.com/p/-/A-95076257"
     }
    ],
-   "offers_checked": "2026-12-12T14:16:24+00:00",
+   "offers_checked": "2026-12-12T20:32:24+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Nicalis",
    "digital": {
@@ -6927,7 +6927,7 @@
    "release_date": "2026-11-19",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-12T14:16:24+00:00",
+   "offers_checked": "2026-12-12T20:32:24+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "digital": null,
    "game_key": true,
@@ -6975,7 +6975,7 @@
      "url": "https://www.walmart.com/ip/20925116681"
     }
    ],
-   "offers_checked": "2026-12-12T14:16:24+00:00",
+   "offers_checked": "2026-12-12T20:32:24+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Nintendo",
    "digital": {
@@ -7011,7 +7011,7 @@
      "url": "https://www.walmart.com/ip/21285952515"
     }
    ],
-   "offers_checked": "2026-12-12T14:16:24+00:00",
+   "offers_checked": "2026-12-12T20:32:24+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "PQube",
    "digital": {
@@ -7032,7 +7032,7 @@
    "release_date": "2026-11-12",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-12T14:16:24+00:00",
+   "offers_checked": "2026-12-12T20:32:24+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Shochiku",
    "digital": {
@@ -7059,17 +7059,12 @@
      "url": "https://www.amazon.com/dp/B0HHGDQ83K"
     },
     {
-     "store": "Target",
-     "price": 39.99,
-     "url": "https://www.target.com/p/-/A-1013451336"
-    },
-    {
      "store": "Best Buy",
      "price": 49.99,
      "url": "https://www.bestbuy.com/site/6691304.p?skuId=6691304"
     }
    ],
-   "offers_checked": "2026-12-12T14:16:24+00:00",
+   "offers_checked": "2026-12-12T20:32:24+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "digital": null,
    "game_key": true,
@@ -7097,7 +7092,7 @@
      "url": "https://www.bestbuy.com/site/6691303.p?skuId=6691303"
     }
    ],
-   "offers_checked": "2026-12-12T14:16:24+00:00",
+   "offers_checked": "2026-12-12T20:32:24+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "SEGA",
    "digital": {
@@ -7124,7 +7119,7 @@
      "url": "https://www.amazon.com/dp/B0HTZCG7KL"
     }
    ],
-   "offers_checked": "2026-12-12T14:16:24+00:00",
+   "offers_checked": "2026-12-12T20:32:24+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "NIS America",
    "digital": {
@@ -7166,7 +7161,7 @@
      "url": "https://www.walmart.com/ip/21449653848"
     }
    ],
-   "offers_checked": "2026-12-12T14:16:24+00:00",
+   "offers_checked": "2026-12-12T20:32:24+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Aspyr",
    "digital": {
@@ -7193,7 +7188,7 @@
      "url": "https://www.amazon.com/dp/B0HJDPPY7Q"
     }
    ],
-   "offers_checked": "2026-12-12T14:16:24+00:00",
+   "offers_checked": "2026-12-12T20:32:24+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -7216,7 +7211,7 @@
     },
     {
      "store": "Amazon",
-     "price": 29.42,
+     "price": 29.56,
      "url": "https://www.amazon.com/dp/B0H6H1RPRM"
     },
     {
@@ -7235,7 +7230,7 @@
      "url": "https://www.target.com/p/-/A-1012297500"
     }
    ],
-   "offers_checked": "2026-12-12T14:16:24+00:00",
+   "offers_checked": "2026-12-12T20:32:24+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Outright Games",
    "digital": {
@@ -7287,7 +7282,7 @@
      "url": "https://www.target.com/p/-/A-1012827386"
     }
    ],
-   "offers_checked": "2026-12-12T14:16:24+00:00",
+   "offers_checked": "2026-12-12T20:32:24+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Nintendo",
    "digital": {
@@ -7328,7 +7323,7 @@
      "url": "https://www.walmart.com/ip/20963512878"
     }
    ],
-   "offers_checked": "2026-12-12T14:16:24+00:00",
+   "offers_checked": "2026-12-12T20:32:24+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "SHIFT UP",
    "digital": {
@@ -7364,7 +7359,7 @@
      "url": "https://www.target.com/p/-/A-1014334835"
     }
    ],
-   "offers_checked": "2026-12-12T14:16:24+00:00",
+   "offers_checked": "2026-12-12T20:32:24+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "CDE Entertainment",
    "digital": {
@@ -7385,7 +7380,7 @@
    "release_date": "2026-11-04",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-12T14:16:24+00:00",
+   "offers_checked": "2026-12-12T20:32:24+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "FURYU",
    "digital": {
@@ -7412,17 +7407,17 @@
      "url": "https://www.amazon.com/dp/B0H4LLGBGG"
     },
     {
-     "store": "Best Buy",
-     "price": 39.99,
-     "url": "https://www.bestbuy.com/site/6681512.p?skuId=6681512"
-    },
-    {
      "store": "Walmart",
      "price": 39.99,
      "url": "https://www.walmart.com/ip/20315570005"
+    },
+    {
+     "store": "Best Buy",
+     "price": 39.99,
+     "url": "https://www.bestbuy.com/site/6681512.p?skuId=6681512"
     }
    ],
-   "offers_checked": "2026-12-12T14:16:24+00:00",
+   "offers_checked": "2026-12-12T20:32:24+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Atari",
    "digital": {
@@ -7455,7 +7450,7 @@
     {
      "store": "Target",
      "price": 59.99,
-     "url": "https://www.target.com/p/-/A-1014586467"
+     "url": "https://www.target.com/p/-/A-1014586466"
     },
     {
      "store": "Walmart",
@@ -7463,7 +7458,7 @@
      "url": "https://www.walmart.com/ip/21144069234"
     }
    ],
-   "offers_checked": "2026-12-12T14:16:24+00:00",
+   "offers_checked": "2026-12-12T20:32:24+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -7479,7 +7474,7 @@
    "release_date": "2026-11-03",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-12T14:16:24+00:00",
+   "offers_checked": "2026-12-12T20:32:24+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "THQ Nordic",
    "digital": {
@@ -7511,7 +7506,7 @@
      "url": "https://www.bestbuy.com/site/6688411.p?skuId=6688411"
     }
    ],
-   "offers_checked": "2026-12-12T14:16:24+00:00",
+   "offers_checked": "2026-12-12T20:32:24+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "THQ Nordic",
    "digital": {
@@ -7543,7 +7538,7 @@
      "url": "https://www.target.com/p/-/A-1012019659"
     }
    ],
-   "offers_checked": "2026-12-12T14:16:24+00:00",
+   "offers_checked": "2026-12-12T20:32:24+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "digital": null,
    "game_key": true,
@@ -11241,6 +11236,24 @@
    "real_old": 69.99
   },
   {
+   "id": "t16a8d37d0ad",
+   "title": "Nothing Ear (3a) Noise Cancelling Earbuds, 45dB Hybrid ANC $69",
+   "price": 69.0,
+   "old_price": 99.0,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20522013-nothing-ear-3a-noise-cancelling-earbuds-45db-hybrid-anc-69?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/2/9/0/9/7/3/8/5/300x300/22906788.thumb",
+   "posted": "2026-12-12T18:39:34+00:00",
+   "cat": "audio",
+   "cat_label": "Audio",
+   "prio": 6,
+   "refurb": false,
+   "checked_at": "2026-12-12T20:34:17+00:00",
+   "real_price": 69.0,
+   "real_old": 99.0,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20522013&tid=20522013&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=66b32f70f66b11f1b7668640b0dba5d3&au=b6ec9a8079024e09a8ea2444321c54eb&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "ta6c10891c20",
    "title": "40-Pc Pioneer Woman Nonstick Cookware & Bakeware Set (Cream) $97 + Free S&H",
    "price": 97.0,
@@ -12843,8 +12856,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=9c4fcb08f66a11f1a6d08640b0dba5d3&au=f0eac95ff78d47c881501b319d5ce4c3&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-12T20:28:38+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=67e1477ef66b11f1ad955ed6124f4ff7&au=8dd3ab57d8744ce29ff53af1b84e7a7a&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-12T20:34:20+00:00",
    "real_price": 2.73,
    "real_old": 9.48
   },
@@ -14504,8 +14517,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20514942&pno=1386186&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=9d5deafcf66a11f197fc16259bb3a14d&au=916584658e464751af09147742adf64a&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-12T20:28:39+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20514942&pno=1386186&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=698b563cf66b11f1bca916259bb3a14d&au=d1b3b0864dc24b418aa0d8fd490cfa5c&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-12T20:34:22+00:00",
    "real_price": 0.5,
    "real_old": 3.5
   },
@@ -14755,8 +14768,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20505627&pno=1385778&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=9e761cf2f66a11f1a9908640b0dba5d3&au=9b9e46fe5e444fbba6f8d4fa9ad19f34&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-12T20:28:41+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20505627&pno=1385778&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=6a99aa74f66b11f1b4dc8640b0dba5d3&au=2222666b76524c6595f7bbf1245d9342&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-12T20:34:24+00:00",
    "real_price": 2.49,
    "real_old": 21.0
   },
@@ -15508,24 +15521,6 @@
    "checked_at": "2026-12-12T02:43:11+00:00",
    "real_price": 384.99,
    "real_old": 549.99
-  },
-  {
-   "id": "ta07bfcffb23",
-   "title": "Insignia™ - 50\" Class F50 Series LED 4K UHD Smart Fire TV $149.99",
-   "price": 149.99,
-   "old_price": 299.99,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20513919-insignia-50-class-f50-series-led-4k-uhd-smart-fire-tv-149-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/1/6/0/1/6/4/7/5/300x300/22885602.thumb",
-   "posted": "2026-12-11T06:16:48+00:00",
-   "cat": "tv",
-   "cat_label": "Televisores",
-   "prio": 3,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20513919&tid=20513919&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=fe8bbd04f55711f182861ef879eb4810&au=3165b5efac25474896ecd0899ea852d8&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-11T11:42:51+00:00",
-   "real_price": 149.99,
-   "real_old": 299.99
   }
  ],
  "tech": [
@@ -15655,6 +15650,33 @@
      "store": "Amazon",
      "price": 18.0,
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20484303&pno=1386498&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=32bcd864f65d11f1ad3b5646d0f03b9d&au=5081ca7f8ac7478cb6f72944c1bd8bf6&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
+  {
+   "id": "t16a8d37d0ad",
+   "title": "Nothing Ear (3a) Noise Cancelling Earbuds, 45dB Hybrid ANC",
+   "price": 69.0,
+   "old_price": 99.0,
+   "store": "Amazon",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20522013&tid=20522013&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=66b32f70f66b11f1b7668640b0dba5d3&au=b6ec9a8079024e09a8ea2444321c54eb&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20522013&tid=20522013&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=66b32f70f66b11f1b7668640b0dba5d3&au=b6ec9a8079024e09a8ea2444321c54eb&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/2/9/0/9/7/3/8/5/300x300/22906788.thumb",
+   "posted": "2026-12-12T18:39:34+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "audio",
+   "cat_label": "Audio",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 69.0,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20522013&tid=20522013&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=66b32f70f66b11f1b7668640b0dba5d3&au=b6ec9a8079024e09a8ea2444321c54eb&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -17050,8 +17072,8 @@
    "price": 2.73,
    "old_price": 9.48,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=9c4fcb08f66a11f1a6d08640b0dba5d3&au=f0eac95ff78d47c881501b319d5ce4c3&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=9c4fcb08f66a11f1a6d08640b0dba5d3&au=f0eac95ff78d47c881501b319d5ce4c3&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=67e1477ef66b11f1ad955ed6124f4ff7&au=8dd3ab57d8744ce29ff53af1b84e7a7a&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=67e1477ef66b11f1ad955ed6124f4ff7&au=8dd3ab57d8744ce29ff53af1b84e7a7a&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22898115.thumb",
    "posted": "2026-12-11T22:15:24+00:00",
    "kind": "tech",
@@ -17067,7 +17089,7 @@
     {
      "store": "Amazon",
      "price": 2.73,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=9c4fcb08f66a11f1a6d08640b0dba5d3&au=f0eac95ff78d47c881501b319d5ce4c3&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=67e1477ef66b11f1ad955ed6124f4ff7&au=8dd3ab57d8744ce29ff53af1b84e7a7a&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18711,34 +18733,7 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20514360&tid=20514360&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=69995d50f55211f1b73fa617d8216d5a&au=bd3fc4f0a2e3407ea6d1f26a17266615&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
-  },
-  {
-   "id": "t8cc2c0b1588",
-   "title": "Logitech G915 X Lightspeed TKL Wireless Mechanical Gaming Keyboard (Linear, Black)",
-   "price": 139.99,
-   "old_price": 229.99,
-   "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20514357&tid=20514357&prop=diavail-true%7Cdincp-1%7Cdinpd-1%7Cdipgavail-true&pv=27ff1ba2f58211f18c04fa70e14ae90f&au=f243e426b1794964b1af1b2b8515c72c&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20514357&tid=20514357&prop=diavail-true%7Cdincp-1%7Cdinpd-1%7Cdipgavail-true&pv=27ff1ba2f58211f18c04fa70e14ae90f&au=f243e426b1794964b1af1b2b8515c72c&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/4/0/4/0/3/4/4/300x300/22886766.thumb",
-   "posted": "2026-12-11T08:47:21+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "net",
-   "cat_label": "Redes y accesorios",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 139.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20514357&tid=20514357&prop=diavail-true%7Cdincp-1%7Cdinpd-1%7Cdipgavail-true&pv=27ff1ba2f58211f18c04fa70e14ae90f&au=f243e426b1794964b1af1b2b8515c72c&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
   }
  ],
- "updated": "2026-12-12T20:29:23+00:00"
+ "updated": "2026-12-12T20:35:04+00:00"
 }
