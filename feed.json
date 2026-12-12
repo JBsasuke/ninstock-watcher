@@ -14,13 +14,13 @@
    "posted": "2026-12-12T23:46:22+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-12-12T23:49:17+00:00",
-   "category_ok": false,
-   "real_price": 19.89,
-   "real_old": 59.0,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20522055&pno=1386582&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=a4655ccef68611f1bb9fb2deb39e2e54&au=42499c0b7a3d43b2987e33fa76fb04e6&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-12-12T23:49:17+00:00",
+   "real_price": 19.89,
+   "real_old": 59.0,
+   "category_ok": false
   },
   {
    "id": "6e51a5d33c44",
@@ -374,7 +374,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20508990&pno=1386447&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=fb3f9492f65411f187f376cff32d0d68&au=63055f40783a4b2182b69839d05dc0d0&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-12T17:53:48+00:00",
+   "checked_at": "2026-12-12T23:53:50+00:00",
    "real_price": 30.29,
    "real_old": 69.99,
    "category_ok": true
@@ -2502,7 +2502,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20508990&pno=1386447&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=fc315b88f65411f1b8c4563b839cc23a&au=a0fe1c102ad6496bb6d08c1e23aab305&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-12T17:53:49+00:00",
+   "checked_at": "2026-12-12T23:53:52+00:00",
    "real_price": 30.29,
    "real_old": 69.99,
    "category_ok": true
@@ -11052,6 +11052,27 @@
  ],
  "raw_tech": [
   {
+   "id": "t084628ccdaa",
+   "title": "25000mAh Baseus 145W Laptop Power Bank w/ Built-In USB-C Cables & Display $44.30 + Free S&H",
+   "price": 44.29,
+   "old_price": 79.99,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20501586-25000mah-baseus-145w-laptop-power-bank-w-built-in-dual-usb-c-cables-digital-display-black-44-29-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/5/1/4/8/2/1/3/300x300/22908087.thumb",
+   "posted": "2026-12-12T23:51:10+00:00",
+   "cat": "pc",
+   "cat_label": "Computadoras",
+   "prio": 1,
+   "refurb": false,
+   "code": "GQJWC453",
+   "code_until": null,
+   "promo": null,
+   "checked_at": "2026-12-12T23:54:47+00:00",
+   "real_price": 44.29,
+   "real_old": 79.99,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20501586&pno=1386585&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=68ff2c2cf68711f1bce3162f46c4db73&au=d0a59b6158884a5b8d4c5a3d947d7c03&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "t9776fd894b1",
    "title": "55\" TCL QM8CG SQD-Mini LED 4K 144Hz Google TV (2026) $700 + Free S&H",
    "price": 699.99,
@@ -11232,10 +11253,10 @@
    "cat_label": "Computadoras",
    "prio": 1,
    "refurb": false,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20522343&tid=20522343&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=c6e21486f68611f19ad8be0e988732d0&au=cf385720592841e8815a69034a283956&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-12T23:50:15+00:00",
    "real_price": 300.0,
-   "real_old": 500.0,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20522343&tid=20522343&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=c6e21486f68611f19ad8be0e988732d0&au=cf385720592841e8815a69034a283956&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_old": 500.0
   },
   {
    "id": "t9c14896abc3",
@@ -11286,8 +11307,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20522286&tid=20522286&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=c7c242f4f68611f19395162f46c4db73&au=88d6a28e574948a2b47635538f12a5b2&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-12T23:50:16+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20522286&tid=20522286&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=6a1a5de8f68711f1ad9b760e61bca248&au=847c24a75ef6440fb5190de0fe3f6646&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-12T23:54:48+00:00",
    "real_price": 4.97,
    "real_old": 9.97
   },
@@ -11323,7 +11344,7 @@
    "prio": 7,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/19959900540",
-   "checked_at": "2026-12-12T23:50:18+00:00",
+   "checked_at": "2026-12-12T23:54:51+00:00",
    "real_price": 4.99,
    "real_old": 15.98
   },
@@ -11341,7 +11362,7 @@
    "prio": 7,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/19959900540",
-   "checked_at": "2026-12-12T23:50:20+00:00",
+   "checked_at": "2026-12-12T23:54:52+00:00",
    "real_price": 4.99,
    "real_old": 15.98
   },
@@ -12984,7 +13005,7 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
-   "code": "10USDEAL",
+   "code": "JJY10SS",
    "code_until": null,
    "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AliExpress&sdtid=20515224&pno=1386168&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=8921ab66f5d211f1ac32ae964434d19f&au=ead26bcb2e4f4d81837b495759fc1872&action_source=Deal+Details+-+Sticky+Bar+CTA",
@@ -13352,8 +13373,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=cb00ae60f68611f1a4bb8a37f7549ce1&au=5e45318d97fb4bfc8025cc6caf5ac4e7&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-12T23:50:22+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=6d52d120f68711f1bb445abdd1ffaf7d&au=f1230b715ed6493fbc9c7ecc0a0d8649&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-12T23:54:54+00:00",
    "real_price": 2.73,
    "real_old": 9.48
   },
@@ -15031,8 +15052,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20514942&pno=1386186&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=cc26adf8f68611f18103162f46c4db73&au=082c50cba75e4588ba6195476a2ea0e8&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-12T23:50:24+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20514942&pno=1386186&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=6e5a5f5cf68711f18e919a6e9257b436&au=39869e76ebac466e9ed7084479eaadeb&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-12T23:54:56+00:00",
    "real_price": 0.5,
    "real_old": 3.5
   },
@@ -15282,8 +15303,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20505627&pno=1385778&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=cd5338aef68611f1b100162f46c4db73&au=0989a220eba5424badf6b8670fef5a18&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-12T23:50:26+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20505627&pno=1385778&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=6f83885ef68711f19cb25abdd1ffaf7d&au=ee08a55fcd1a4d0cab4128dcd0f26cf2&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-12T23:54:58+00:00",
    "real_price": 2.49,
    "real_old": 21.0
   },
@@ -15456,27 +15477,36 @@
    "checked_at": "2026-12-11T12:58:34+00:00",
    "real_price": 369.99,
    "real_old": 899.99
-  },
-  {
-   "id": "tdcc4e964c23",
-   "title": "CMF by Nothing Watch 3 Pro 1.43\" AMOLED Smartwatch w/ GPS, Bluetooth Calling & 13-Day Battery (Various Colors) $55 + Free Shipping",
-   "price": 55.0,
-   "old_price": 79.0,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20514360-cmf-by-nothing-watch-3-pro-1-43-amoled-smartwatch-w-gps-bluetooth-calling-13-day-battery-various-colors-55-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/4/0/4/0/3/4/4/300x300/22886778.thumb",
-   "posted": "2026-12-11T08:50:13+00:00",
-   "cat": "tablet",
-   "cat_label": "Tablets y teléfonos",
-   "prio": 5,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20514360&tid=20514360&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=69995d50f55211f1b73fa617d8216d5a&au=bd3fc4f0a2e3407ea6d1f26a17266615&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-11T11:02:53+00:00",
-   "real_price": 55.0,
-   "real_old": 79.0
   }
  ],
  "tech": [
+  {
+   "id": "t084628ccdaa",
+   "title": "25000mAh Baseus 145W Laptop Power Bank",
+   "price": 44.29,
+   "old_price": 79.99,
+   "store": "Amazon",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20501586&pno=1386585&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=68ff2c2cf68711f1bce3162f46c4db73&au=d0a59b6158884a5b8d4c5a3d947d7c03&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20501586&pno=1386585&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=68ff2c2cf68711f1bce3162f46c4db73&au=d0a59b6158884a5b8d4c5a3d947d7c03&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/5/1/4/8/2/1/3/300x300/22908087.thumb",
+   "posted": "2026-12-12T23:51:10+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "pc",
+   "cat_label": "Computadoras",
+   "refurb": false,
+   "glitch": false,
+   "code": "GQJWC453",
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 44.29,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20501586&pno=1386585&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=68ff2c2cf68711f1bce3162f46c4db73&au=d0a59b6158884a5b8d4c5a3d947d7c03&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
   {
    "id": "t9776fd894b1",
    "title": "55\" TCL QM8CG SQD-Mini LED 4K 144Hz Google TV (2026) + Free S&H",
@@ -15609,6 +15639,33 @@
      "store": "Amazon",
      "price": 26.59,
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20474934&pno=1386555&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=76deee14f67711f19445564c37844fb8&au=b26ee8c8382f451bbafe98572457a6aa&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
+  {
+   "id": "td6f34062ef1",
+   "title": "Lenovo - IdeaPad Slim 3i 15.6\" Full HD Laptop - Intel Processor N355, 8GB, 128GB",
+   "price": 300.0,
+   "old_price": 500.0,
+   "store": "Best Buy",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20522343&tid=20522343&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=c6e21486f68611f19ad8be0e988732d0&au=cf385720592841e8815a69034a283956&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20522343&tid=20522343&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=c6e21486f68611f19ad8be0e988732d0&au=cf385720592841e8815a69034a283956&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/2/9/0/9/7/3/8/5/300x300/22907439.thumb",
+   "posted": "2026-12-12T21:18:26+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "pc",
+   "cat_label": "Computadoras",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Best Buy",
+     "price": 300.0,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20522343&tid=20522343&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=c6e21486f68611f19ad8be0e988732d0&au=cf385720592841e8815a69034a283956&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -16305,33 +16362,6 @@
      "store": "Target",
      "price": 149.99,
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Target&sdtid=20521362&tid=20521362&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=cd3775dcf65011f1aa678ec168b9b4db&au=6ca936bb1d724db28e6f0056b928c694&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
-  },
-  {
-   "id": "t4d80096297e",
-   "title": "Lenovo IdeaPad Slim 3i 15.6\" Full HD Laptop Intel Processor N150 8GB Memory 128GB Storage - Arctic Grey",
-   "price": 269.99,
-   "old_price": null,
-   "store": "Best Buy",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20521269&tid=20521269&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=443d412af64711f1af5afaa7468e7b93&au=6c2d2d77ffb44590b20c95cf0a0d3512&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20521269&tid=20521269&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=443d412af64711f1af5afaa7468e7b93&au=6c2d2d77ffb44590b20c95cf0a0d3512&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/2/1/9/3/4/6/6/300x300/22904832.thumb",
-   "posted": "2026-12-12T15:19:48+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "pc",
-   "cat_label": "Computadoras",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Best Buy",
-     "price": 269.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20521269&tid=20521269&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=443d412af64711f1af5afaa7468e7b93&au=6c2d2d77ffb44590b20c95cf0a0d3512&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -17403,8 +17433,8 @@
    "price": 2.73,
    "old_price": 9.48,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=cb00ae60f68611f1a4bb8a37f7549ce1&au=5e45318d97fb4bfc8025cc6caf5ac4e7&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=cb00ae60f68611f1a4bb8a37f7549ce1&au=5e45318d97fb4bfc8025cc6caf5ac4e7&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=6d52d120f68711f1bb445abdd1ffaf7d&au=f1230b715ed6493fbc9c7ecc0a0d8649&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=6d52d120f68711f1bb445abdd1ffaf7d&au=f1230b715ed6493fbc9c7ecc0a0d8649&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22898115.thumb",
    "posted": "2026-12-11T22:15:24+00:00",
    "kind": "tech",
@@ -17420,7 +17450,7 @@
     {
      "store": "Amazon",
      "price": 2.73,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=cb00ae60f68611f1a4bb8a37f7549ce1&au=5e45318d97fb4bfc8025cc6caf5ac4e7&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=6d52d120f68711f1bb445abdd1ffaf7d&au=f1230b715ed6493fbc9c7ecc0a0d8649&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18659,34 +18689,7 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20515149&pno=1385823&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=7c4d601cf56c11f18a21925ac4e398f0&au=cb4aecd04df8449cb1cf4e1b3d1882c7&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
-  },
-  {
-   "id": "t8b76a534c47",
-   "title": "16\" MSI Crosshair Laptop: QHD+ 240Hz, i7-14650HX, RTX 5070, 16GB DDR5, 512GB SSD + Free S&H",
-   "price": 1349.0,
-   "old_price": 2199.0,
-   "store": "Walmart",
-   "store_url": "https://www.walmart.com/ip/20572913780",
-   "url": "https://www.walmart.com/ip/20572913780",
-   "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/22882593.thumb",
-   "posted": "2026-12-11T13:51:28+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "pc",
-   "cat_label": "Computadoras",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Walmart",
-     "price": 1349.0,
-     "url": "https://www.walmart.com/ip/20572913780"
-    }
-   ]
   }
  ],
- "updated": "2026-12-12T23:50:59+00:00"
+ "updated": "2026-12-12T23:55:32+00:00"
 }
