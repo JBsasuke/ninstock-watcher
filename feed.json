@@ -2413,7 +2413,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20507862&pno=1385097&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=1b4bb642f45e11f1a2a5ce76598e71b5&au=360e1188521b458ebfa9b3b50cba2d42&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-12T06:09:26+00:00",
+   "checked_at": "2026-12-12T12:10:43+00:00",
    "real_price": 29.99,
    "real_old": 59.99,
    "category_ok": true
@@ -3191,7 +3191,7 @@
    "expired": true
   }
  ],
- "deku_checked": "2026-12-12T11:09:28+00:00",
+ "deku_checked": "2026-12-12T12:10:44+00:00",
  "deals": [
   {
    "id": "2c870a78a143",
@@ -4202,8 +4202,19 @@
    "release": "2027",
    "release_date": null,
    "collector": false,
-   "offers": [],
-   "offers_checked": "2026-12-12T06:00:41+00:00",
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 69.99,
+     "url": "https://www.amazon.com/dp/B0HTPJ4KKW"
+    },
+    {
+     "store": "Best Buy",
+     "price": 69.99,
+     "url": "https://www.bestbuy.com/site/6699473.p?skuId=6699473"
+    }
+   ],
+   "offers_checked": "2026-12-12T12:11:01+00:00",
    "first_seen": "2026-12-11T17:30:25+00:00",
    "publisher": "Bandai Namco Entertainment",
    "digital": null,
@@ -4439,8 +4450,14 @@
    "release": null,
    "release_date": null,
    "collector": true,
-   "offers": [],
-   "offers_checked": "2026-12-12T06:00:41+00:00",
+   "offers": [
+    {
+     "store": "GameStop",
+     "price": 199.99,
+     "url": "https://www.gamestop.com/products/tomb-raider-legacy-of-atlantis-collectors-edition/447337.html"
+    }
+   ],
+   "offers_checked": "2026-12-12T12:11:01+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "digital": null,
    "game_key": true,
@@ -4576,7 +4593,7 @@
    "release_date": null,
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-12T06:00:41+00:00",
+   "offers_checked": "2026-12-12T12:11:01+00:00",
    "first_seen": "2026-12-07T19:06:39+00:00",
    "publisher": "KOEI TECMO GAMES",
    "digital": null,
@@ -5017,8 +5034,29 @@
    "release": "June 30, 2027",
    "release_date": "2027-06-30",
    "collector": false,
-   "offers": [],
-   "offers_checked": "2026-12-12T06:00:41+00:00",
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 49.99,
+     "url": "https://www.amazon.com/dp/B0FWTR58F4"
+    },
+    {
+     "store": "Best Buy",
+     "price": 49.99,
+     "url": "https://www.bestbuy.com/site/6664955.p?skuId=6664955"
+    },
+    {
+     "store": "GameStop",
+     "price": 49.99,
+     "url": "https://www.gamestop.com/products/order-up/436133.html"
+    },
+    {
+     "store": "Target",
+     "price": 49.99,
+     "url": "https://www.target.com/p/-/A-95076259"
+    }
+   ],
+   "offers_checked": "2026-12-12T12:11:01+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -5034,7 +5072,7 @@
    "release_date": "2027-05-20",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-12T06:00:41+00:00",
+   "offers_checked": "2026-12-12T12:11:01+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "SEGA of America",
    "digital": null,
@@ -5052,12 +5090,12 @@
    "release_date": "2027-05-13",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-12T06:00:41+00:00",
+   "offers_checked": "2026-12-12T12:11:01+00:00",
    "first_seen": "2026-12-02T08:29:05+00:00",
    "publisher": "NIS America",
    "digital": {
-    "price": 74.99,
-    "url": "https://www.nintendo.com/en-ca/store/products/the-eminence-in-shadow-phantom-echoes-switch-2/"
+    "price": 59.99,
+    "url": "https://www.nintendo.com/us/store/products/the-eminence-in-shadow-phantom-echoes-switch-2/"
    },
    "game_key": true,
    "nintendo": false
@@ -5121,13 +5159,24 @@
    "release": "April 22, 2027",
    "release_date": "2027-04-22",
    "collector": true,
-   "offers": [],
-   "offers_checked": "2026-12-12T06:00:41+00:00",
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 109.99,
+     "url": "https://www.amazon.com/dp/B0HVQN1229"
+    },
+    {
+     "store": "Best Buy",
+     "price": 109.99,
+     "url": "https://www.bestbuy.com/site/6699516.p?skuId=6699516"
+    }
+   ],
+   "offers_checked": "2026-12-12T12:11:01+00:00",
    "first_seen": "2026-12-11T23:38:45+00:00",
    "publisher": "WB Games",
    "digital": {
-    "price": 139.99,
-    "url": "https://www.nintendo.com/en-ca/store/products/injustice-3-premium-edition-switch-2/"
+    "price": 109.99,
+    "url": "https://www.nintendo.com/us/store/products/injustice-3-premium-edition-switch-2/"
    },
    "game_key": true,
    "nintendo": false
@@ -5145,16 +5194,36 @@
    "offers": [
     {
      "store": "Amazon",
-     "price": 94.96,
-     "url": "https://www.amazon.com/dp/B0HHPC781B"
+     "price": 69.99,
+     "url": "https://www.amazon.com/dp/B0HHNX25KD"
+    },
+    {
+     "store": "Best Buy",
+     "price": 69.99,
+     "url": "https://www.bestbuy.com/site/6691178.p?skuId=6691178"
+    },
+    {
+     "store": "GameStop",
+     "price": 69.99,
+     "url": "https://www.gamestop.com/products/final-fantasy-vii-revelation/451548.html"
+    },
+    {
+     "store": "Target",
+     "price": 69.99,
+     "url": "https://www.target.com/p/-/A-1013467621"
+    },
+    {
+     "store": "Walmart",
+     "price": 69.99,
+     "url": "https://www.walmart.com/ip/20954464637"
     }
    ],
-   "offers_checked": "2026-12-12T06:00:41+00:00",
+   "offers_checked": "2026-12-12T12:11:01+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "SQUARE ENIX",
    "digital": {
-    "price": 93.49,
-    "url": "https://www.nintendo.com/en-ca/store/products/final-fantasy-vii-revelation-switch-2/"
+    "price": 69.99,
+    "url": "https://www.nintendo.com/us/store/products/final-fantasy-vii-revelation-switch-2/"
    },
    "game_key": true,
    "nintendo": false
@@ -5172,11 +5241,31 @@
    "offers": [
     {
      "store": "Amazon",
-     "price": 134.96,
-     "url": "https://www.amazon.com/dp/B0HHPVKF2G"
+     "price": 99.99,
+     "url": "https://www.amazon.com/dp/B0HHQ6YWPC"
+    },
+    {
+     "store": "Best Buy",
+     "price": 99.99,
+     "url": "https://www.bestbuy.com/site/6691183.p?skuId=6691183"
+    },
+    {
+     "store": "GameStop",
+     "price": 99.99,
+     "url": "https://www.gamestop.com/products/final-fantasy-vii-revelation-deluxe-edition/451558.html"
+    },
+    {
+     "store": "Target",
+     "price": 99.99,
+     "url": "https://www.target.com/p/-/A-1013467624"
+    },
+    {
+     "store": "Walmart",
+     "price": 99.99,
+     "url": "https://www.walmart.com/ip/20934158284"
     }
    ],
-   "offers_checked": "2026-12-12T06:00:41+00:00",
+   "offers_checked": "2026-12-12T12:11:01+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "digital": null,
    "game_key": true,
@@ -5195,16 +5284,31 @@
    "offers": [
     {
      "store": "Amazon",
-     "price": 74.99,
-     "url": "https://www.amazon.com/dp/B0HVKTS7NM"
+     "price": 59.99,
+     "url": "https://www.amazon.com/dp/B0HV9DV968"
+    },
+    {
+     "store": "Best Buy",
+     "price": 59.99,
+     "url": "https://www.bestbuy.com/site/6699071.p?skuId=6699071"
+    },
+    {
+     "store": "GameStop",
+     "price": 59.99,
+     "url": "https://www.gamestop.com/products/spyro-a-realm-beyond/455331.html"
+    },
+    {
+     "store": "Target",
+     "price": 59.99,
+     "url": "https://www.target.com/p/-/A-1016376318"
     }
    ],
-   "offers_checked": "2026-12-12T06:00:41+00:00",
+   "offers_checked": "2026-12-12T12:11:01+00:00",
    "first_seen": "2026-12-11T17:30:25+00:00",
    "publisher": "Activision",
    "digital": {
-    "price": 74.99,
-    "url": "https://www.nintendo.com/en-ca/store/products/spyro-a-realm-beyond-switch-2/"
+    "price": 59.99,
+    "url": "https://www.nintendo.com/us/store/products/spyro-a-realm-beyond-switch-2/"
    },
    "game_key": true,
    "nintendo": false
@@ -5221,12 +5325,17 @@
    "collector": true,
    "offers": [
     {
-     "store": "Amazon",
-     "price": 119.99,
-     "url": "https://www.amazon.com/dp/B0H4NH233M"
+     "store": "GameStop",
+     "price": 89.99,
+     "url": "https://www.gamestop.com/products/muramasa-revenant-blades-limited-edition/448059.html"
+    },
+    {
+     "store": "Target",
+     "price": 89.99,
+     "url": "https://www.target.com/p/-/A-1012070913"
     }
    ],
-   "offers_checked": "2026-12-12T06:00:41+00:00",
+   "offers_checked": "2026-12-12T12:11:01+00:00",
    "first_seen": "2026-11-12T21:57:49+00:00",
    "digital": null,
    "nintendo": false
@@ -5241,8 +5350,24 @@
    "release": "March 31, 2027",
    "release_date": "2027-03-31",
    "collector": false,
-   "offers": [],
-   "offers_checked": "2026-12-12T06:00:41+00:00",
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 49.99,
+     "url": "https://www.amazon.com/dp/B0FZNLRKM1"
+    },
+    {
+     "store": "GameStop",
+     "price": 49.99,
+     "url": "https://www.gamestop.com/products/pastry-panic/436129.html"
+    },
+    {
+     "store": "Target",
+     "price": 49.99,
+     "url": "https://www.target.com/p/-/A-95076256"
+    }
+   ],
+   "offers_checked": "2026-12-12T12:11:01+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -5258,7 +5383,7 @@
    "release_date": "2027-03-20",
    "collector": true,
    "offers": [],
-   "offers_checked": "2026-12-12T06:00:41+00:00",
+   "offers_checked": "2026-12-12T12:11:01+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -5274,7 +5399,7 @@
    "release_date": "2027-03-20",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-12T06:00:41+00:00",
+   "offers_checked": "2026-12-12T12:11:01+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -5292,11 +5417,11 @@
    "offers": [
     {
      "store": "Nintendo",
-     "price": 264.99,
-     "url": "https://www.nintendo.com/en-ca/store/products/the-duskbloods-collectors-edition-128779/"
+     "price": 189.99,
+     "url": "https://www.nintendo.com/us/store/products/the-duskbloods-collectors-edition-128779/"
     }
    ],
-   "offers_checked": "2026-12-12T06:00:41+00:00",
+   "offers_checked": "2026-12-12T12:11:01+00:00",
    "first_seen": "2026-12-11T17:30:25+00:00",
    "digital": null,
    "game_key": true,
@@ -5314,20 +5439,35 @@
    "collector": false,
    "offers": [
     {
+     "store": "Amazon",
+     "price": 69.99,
+     "url": "https://www.amazon.com/dp/B0HVR4W7GK"
+    },
+    {
+     "store": "Best Buy",
+     "price": 69.99,
+     "url": "https://www.bestbuy.com/site/6699500.p?skuId=6699500"
+    },
+    {
      "store": "Nintendo",
-     "price": 99.99,
-     "url": "https://www.nintendo.com/en-ca/store/products/the-duskbloods-125665/"
+     "price": 69.99,
+     "url": "https://www.nintendo.com/us/store/products/the-duskbloods-125664/"
+    },
+    {
+     "store": "Target",
+     "price": 69.99,
+     "url": "https://www.target.com/p/-/A-1016446188"
     }
    ],
-   "offers_checked": "2026-12-12T06:00:41+00:00",
+   "offers_checked": "2026-12-12T12:11:01+00:00",
    "first_seen": "2026-12-11T17:30:25+00:00",
-   "publisher": "FromSoftware",
+   "publisher": "Nintendo",
    "digital": {
-    "price": 99.99,
-    "url": "https://www.nintendo.com/en-ca/store/products/the-duskbloods-switch-2/"
+    "price": 69.99,
+    "url": "https://www.nintendo.com/us/store/products/the-duskbloods-switch-2/"
    },
    "game_key": true,
-   "nintendo": false
+   "nintendo": true
   },
   {
    "id": "deku-007-first-light-deluxe-edition",
@@ -5341,17 +5481,37 @@
    "collector": false,
    "offers": [
     {
+     "store": "Walmart",
+     "price": 69.0,
+     "url": "https://www.walmart.com/ip/17791656901"
+    },
+    {
      "store": "Amazon",
-     "price": 89.99,
+     "price": 69.99,
      "url": "https://www.amazon.com/dp/B0FBHRJ5HD"
+    },
+    {
+     "store": "Best Buy",
+     "price": 69.99,
+     "url": "https://www.bestbuy.com/site/6645391.p?skuId=6645391"
+    },
+    {
+     "store": "GameStop",
+     "price": 69.99,
+     "url": "https://www.gamestop.com/products/007-first-light-deluxe-edition/432059.html"
+    },
+    {
+     "store": "Target",
+     "price": 69.99,
+     "url": "https://www.target.com/p/-/A-94948513"
     }
    ],
-   "offers_checked": "2026-12-12T06:00:41+00:00",
+   "offers_checked": "2026-12-12T12:11:01+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "IO Interactive",
    "digital": {
-    "price": 89.99,
-    "url": "https://www.nintendo.com/en-ca/store/products/007-first-light-deluxe-edition-switch-2/"
+    "price": 69.99,
+    "url": "https://www.nintendo.com/us/store/products/007-first-light-deluxe-edition-switch-2/"
    },
    "game_key": true,
    "nintendo": false
@@ -5397,11 +5557,31 @@
    "offers": [
     {
      "store": "Amazon",
-     "price": 79.99,
+     "price": 59.99,
      "url": "https://www.amazon.com/dp/B0HJB75W6D"
+    },
+    {
+     "store": "Best Buy",
+     "price": 59.99,
+     "url": "https://www.bestbuy.com/site/6691961.p?skuId=6691961"
+    },
+    {
+     "store": "GameStop",
+     "price": 59.99,
+     "url": "https://www.gamestop.com/products/eternal-anima/452005.html"
+    },
+    {
+     "store": "Target",
+     "price": 59.99,
+     "url": "https://www.target.com/p/-/A-1013618069"
+    },
+    {
+     "store": "Walmart",
+     "price": 59.99,
+     "url": "https://www.walmart.com/ip/20969569759"
     }
    ],
-   "offers_checked": "2026-12-12T06:00:41+00:00",
+   "offers_checked": "2026-12-12T12:11:01+00:00",
    "first_seen": "2026-11-12T21:57:49+00:00",
    "publisher": "Marvelous USA (XSEED)",
    "digital": null,
@@ -5419,22 +5599,37 @@
    "collector": false,
    "offers": [
     {
-     "store": "Amazon",
-     "price": 109.99,
-     "url": "https://www.amazon.com/dp/B0HTG5C1C1"
+     "store": "Walmart",
+     "price": 69.0,
+     "url": "https://www.walmart.com/ip/21576302410"
+    },
+    {
+     "store": "Best Buy",
+     "price": 79.99,
+     "url": "https://www.bestbuy.com/site/6698560.p?skuId=6698560"
+    },
+    {
+     "store": "GameStop",
+     "price": 79.99,
+     "url": "https://www.gamestop.com/products/kirby-and-the-world-beyond/455022.html"
     },
     {
      "store": "Nintendo",
-     "price": 109.99,
-     "url": "https://www.nintendo.com/en-ca/store/products/kirby-and-the-world-beyond-125704/"
+     "price": 79.99,
+     "url": "https://www.nintendo.com/us/store/products/kirby-and-the-world-beyond-125703/"
+    },
+    {
+     "store": "Target",
+     "price": 79.99,
+     "url": "https://www.target.com/p/-/A-1015843562"
     }
    ],
-   "offers_checked": "2026-12-12T06:00:41+00:00",
+   "offers_checked": "2026-12-12T12:11:01+00:00",
    "first_seen": "2026-12-01T14:48:29+00:00",
    "publisher": "Nintendo",
    "digital": {
-    "price": 99.99,
-    "url": "https://www.nintendo.com/en-ca/store/products/kirby-and-the-world-beyond-switch-2/"
+    "price": 69.99,
+    "url": "https://www.amazon.com/dp/B0HTH17SR6"
    },
    "game_key": true,
    "nintendo": true
@@ -5452,11 +5647,26 @@
    "offers": [
     {
      "store": "Amazon",
-     "price": 59.99,
+     "price": 39.99,
      "url": "https://www.amazon.com/dp/B0HLMF93HM"
+    },
+    {
+     "store": "Best Buy",
+     "price": 39.99,
+     "url": "https://www.bestbuy.com/site/6694673.p?skuId=6694673"
+    },
+    {
+     "store": "Target",
+     "price": 39.99,
+     "url": "https://www.target.com/p/-/A-1014430243"
+    },
+    {
+     "store": "Walmart",
+     "price": 39.99,
+     "url": "https://www.walmart.com/ip/21127017185"
     }
    ],
-   "offers_checked": "2026-12-12T06:00:41+00:00",
+   "offers_checked": "2026-12-12T12:11:01+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -5474,16 +5684,31 @@
    "offers": [
     {
      "store": "Amazon",
-     "price": 69.99,
+     "price": 49.99,
      "url": "https://www.amazon.com/dp/B0HQ844L38"
+    },
+    {
+     "store": "Best Buy",
+     "price": 49.99,
+     "url": "https://www.bestbuy.com/site/6696852.p?skuId=6696852"
+    },
+    {
+     "store": "Walmart",
+     "price": 49.99,
+     "url": "https://www.walmart.com/ip/21330318716"
+    },
+    {
+     "store": "GameStop",
+     "price": 69.99,
+     "url": "https://www.gamestop.com/products/ys-viii-lacrimosa-of-dana/454366.html"
     }
    ],
-   "offers_checked": "2026-12-12T06:00:41+00:00",
+   "offers_checked": "2026-12-12T12:11:01+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "NIS America",
    "digital": {
-    "price": 49.99,
-    "url": "https://www.nintendo.com/en-ca/store/products/ys-viii-lacrimosa-of-dana-switch/"
+    "price": 39.99,
+    "url": "https://www.nintendo.com/us/store/products/ys-viii-lacrimosa-of-dana-switch/"
    },
    "game_key": true,
    "nintendo": false
@@ -5500,22 +5725,37 @@
    "collector": false,
    "offers": [
     {
-     "store": "Amazon",
-     "price": 99.96,
-     "url": "https://www.amazon.com/dp/B0HJBHNNY8"
+     "store": "Walmart",
+     "price": 59.88,
+     "url": "https://www.walmart.com/ip/20917666556"
+    },
+    {
+     "store": "Best Buy",
+     "price": 69.99,
+     "url": "https://www.bestbuy.com/site/6691941.p?skuId=6691941"
+    },
+    {
+     "store": "GameStop",
+     "price": 69.99,
+     "url": "https://www.gamestop.com/products/hyrule-warriors-age-of-calamity-definitive-edition/451619.html"
     },
     {
      "store": "Nintendo",
-     "price": 99.99,
-     "url": "https://www.nintendo.com/en-ca/store/products/hyrule-warriors-age-of-calamity-definitive-edition-128096/"
+     "price": 69.99,
+     "url": "https://www.nintendo.com/us/store/products/hyrule-warriors-age-of-calamity-definitive-edition-128095/"
+    },
+    {
+     "store": "Target",
+     "price": 69.99,
+     "url": "https://www.target.com/p/-/A-1013551453"
     }
    ],
-   "offers_checked": "2026-12-12T06:00:41+00:00",
+   "offers_checked": "2026-12-12T12:11:01+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Nintendo",
    "digital": {
-    "price": 84.99,
-    "url": "https://www.nintendo.com/en-ca/store/products/hyrule-warriors-age-of-calamity-definitive-edition-switch-2/"
+    "price": 59.99,
+    "url": "https://www.amazon.com/dp/B0HJ97RVGY"
    },
    "game_key": true,
    "nintendo": true
@@ -5533,11 +5773,26 @@
    "offers": [
     {
      "store": "Amazon",
-     "price": 84.99,
+     "price": 59.99,
      "url": "https://www.amazon.com/dp/B0HJ6MJMYT"
+    },
+    {
+     "store": "GameStop",
+     "price": 59.99,
+     "url": "https://www.gamestop.com/products/rain-world-anthology/451971.html"
+    },
+    {
+     "store": "Target",
+     "price": 59.99,
+     "url": "https://www.target.com/p/-/A-1013618089"
+    },
+    {
+     "store": "Walmart",
+     "price": 59.99,
+     "url": "https://www.walmart.com/ip/20983303920"
     }
    ],
-   "offers_checked": "2026-12-12T06:00:41+00:00",
+   "offers_checked": "2026-12-12T12:11:01+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -5555,11 +5810,26 @@
    "offers": [
     {
      "store": "Amazon",
-     "price": 169.99,
+     "price": 119.99,
      "url": "https://www.amazon.com/dp/B0HJ6K9CMK"
+    },
+    {
+     "store": "GameStop",
+     "price": 119.99,
+     "url": "https://www.gamestop.com/products/rain-world-anthology-collectors-edition/451975.html"
+    },
+    {
+     "store": "Target",
+     "price": 119.99,
+     "url": "https://www.target.com/p/-/A-1013618092"
+    },
+    {
+     "store": "Walmart",
+     "price": 119.99,
+     "url": "https://www.walmart.com/ip/20944173701"
     }
    ],
-   "offers_checked": "2026-12-12T06:00:41+00:00",
+   "offers_checked": "2026-12-12T12:11:01+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -5577,16 +5847,36 @@
    "offers": [
     {
      "store": "Amazon",
-     "price": 69.96,
+     "price": 49.99,
      "url": "https://www.amazon.com/dp/B0HJ9VBRQP"
+    },
+    {
+     "store": "Best Buy",
+     "price": 49.99,
+     "url": "https://www.bestbuy.com/site/6691970.p?skuId=6691970"
+    },
+    {
+     "store": "GameStop",
+     "price": 49.99,
+     "url": "https://www.gamestop.com/products/yu-gi-oh-tag-force-gx/451780.html"
+    },
+    {
+     "store": "Target",
+     "price": 49.99,
+     "url": "https://www.target.com/p/-/A-1013618083"
+    },
+    {
+     "store": "Walmart",
+     "price": 49.99,
+     "url": "https://www.walmart.com/ip/20958523571"
     }
    ],
-   "offers_checked": "2026-12-12T06:00:41+00:00",
+   "offers_checked": "2026-12-12T12:11:01+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "KONAMI",
    "digital": {
-    "price": 66.99,
-    "url": "https://www.nintendo.com/en-ca/store/products/yu-gi-oh-tag-force-gx-switch-2/"
+    "price": 49.99,
+    "url": "https://www.nintendo.com/us/store/products/yu-gi-oh-tag-force-gx-switch-2/"
    },
    "game_key": true,
    "nintendo": false
@@ -9981,10 +10271,38 @@
    "stores": [
     {
      "store": "Amazon",
-     "url": "https://www.amazon.com/dp/B0HHPC781B",
-     "price": 94.96,
+     "url": "https://www.amazon.com/dp/B0HHNX25KD",
+     "price": 69.99,
      "status": "disponible",
      "since": "2026-11-13T18:01:20+00:00"
+    },
+    {
+     "store": "Best Buy",
+     "url": "https://www.bestbuy.com/site/6691178.p?skuId=6691178",
+     "price": 69.99,
+     "status": "disponible",
+     "since": "2026-11-13T18:01:20+00:00"
+    },
+    {
+     "store": "GameStop",
+     "url": "https://www.gamestop.com/products/final-fantasy-vii-revelation/451548.html",
+     "price": 69.99,
+     "status": "disponible",
+     "since": "2026-11-13T18:01:20+00:00"
+    },
+    {
+     "store": "Target",
+     "url": "https://www.target.com/p/-/A-1013467621",
+     "price": 69.99,
+     "status": "disponible",
+     "since": "2026-11-13T18:01:21+00:00"
+    },
+    {
+     "store": "Walmart",
+     "url": "https://www.walmart.com/ip/20954464637",
+     "price": 69.99,
+     "status": "disponible",
+     "since": "2026-11-13T18:01:21+00:00"
     },
     {
      "store": "GameStop",
@@ -11421,8 +11739,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=913319d2f62411f184636a8d4dad0214&au=e092e9408bda4b7cb0a040cdaebc57d9&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-12T12:07:14+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=5a39c6bef62511f19de76a074b54bbd2&au=f1cd88d1b2d441a28ece30a22860e730&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-12T12:12:51+00:00",
    "real_price": 2.73,
    "real_old": 9.48
   },
@@ -11595,8 +11913,8 @@
    "code": "8KMOMHAW",
    "code_until": null,
    "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511603&pno=1386021&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=9238d86cf62411f1aff26247be4618df&au=c99232a2fb5146c4a4b192dd6dd4a3f0&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-12T12:07:16+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511603&pno=1386021&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=5b53f452f62511f190d42efc80f46b42&au=9d56d707235f4d2ca4b1eecd5d190977&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-12T12:12:53+00:00",
    "real_price": 4.99,
    "real_old": 9.99
   },
@@ -11894,8 +12212,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20514807&pno=1385976&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=932f54bcf62411f198ecb6cb971aeb5e&au=9b6cb2dc086044a7810dc6d7adcc4a85&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-12T12:07:17+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20514807&pno=1385976&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=5c451792f62511f1bd991a0b3e6a8d7d&au=dbfee498a8494c219bf4246f3aa423a1&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-12T12:12:55+00:00",
    "real_price": 2.49,
    "real_old": 49.97
   },
@@ -13011,8 +13329,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20514942&pno=1386186&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=94250ceaf62411f1bdd196217588415a&au=be4f8af9dbf444929e5dc0c39be11137&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-12T12:07:19+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20514942&pno=1386186&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=5d340afaf62511f18d2a7eb6bd8f0716&au=7723165170bf4335a7423590daedcae0&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-12T12:12:56+00:00",
    "real_price": 0.5,
    "real_old": 3.5
   },
@@ -13228,8 +13546,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20514807&pno=1385976&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=95179a50f62411f18f542efc80f46b42&au=3fb7d2a3c7d34aefb47a4d6ccb290729&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-12T12:07:21+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20514807&pno=1385976&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=5e270200f62511f19d479a9fe7feb245&au=cb05748ed47e4c59934a706c9df95ec6&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-12T12:12:58+00:00",
    "real_price": 2.49,
    "real_old": 49.97
   },
@@ -13264,8 +13582,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20505627&pno=1385778&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=961abe64f62411f1a297b6cb971aeb5e&au=de4f777dd0084ec6ad0171aac880539b&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-12T12:07:22+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20505627&pno=1385778&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=5f3a0462f62511f1b61a1a0b3e6a8d7d&au=f345b61d82f14935a4692a2014082b66&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-12T12:13:00+00:00",
    "real_price": 2.49,
    "real_old": 21.0
   },
@@ -15830,8 +16148,8 @@
    "price": 2.73,
    "old_price": 9.48,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=913319d2f62411f184636a8d4dad0214&au=e092e9408bda4b7cb0a040cdaebc57d9&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=913319d2f62411f184636a8d4dad0214&au=e092e9408bda4b7cb0a040cdaebc57d9&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=5a39c6bef62511f19de76a074b54bbd2&au=f1cd88d1b2d441a28ece30a22860e730&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=5a39c6bef62511f19de76a074b54bbd2&au=f1cd88d1b2d441a28ece30a22860e730&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22898115.thumb",
    "posted": "2026-12-11T22:15:24+00:00",
    "kind": "tech",
@@ -15847,7 +16165,7 @@
     {
      "store": "Amazon",
      "price": 2.73,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=913319d2f62411f184636a8d4dad0214&au=e092e9408bda4b7cb0a040cdaebc57d9&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=5a39c6bef62511f19de76a074b54bbd2&au=f1cd88d1b2d441a28ece30a22860e730&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -16046,8 +16364,8 @@
    "price": 4.99,
    "old_price": 9.99,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511603&pno=1386021&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=9238d86cf62411f1aff26247be4618df&au=c99232a2fb5146c4a4b192dd6dd4a3f0&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511603&pno=1386021&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=9238d86cf62411f1aff26247be4618df&au=c99232a2fb5146c4a4b192dd6dd4a3f0&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511603&pno=1386021&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=5b53f452f62511f190d42efc80f46b42&au=9d56d707235f4d2ca4b1eecd5d190977&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511603&pno=1386021&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=5b53f452f62511f190d42efc80f46b42&au=9d56d707235f4d2ca4b1eecd5d190977&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/2/0/3/1/1/5/0/300x300/22880247.thumb",
    "posted": "2026-12-11T21:14:21+00:00",
    "kind": "tech",
@@ -16063,7 +16381,7 @@
     {
      "store": "Amazon",
      "price": 4.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511603&pno=1386021&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=9238d86cf62411f1aff26247be4618df&au=c99232a2fb5146c4a4b192dd6dd4a3f0&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511603&pno=1386021&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=5b53f452f62511f190d42efc80f46b42&au=9d56d707235f4d2ca4b1eecd5d190977&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18297,5 +18615,5 @@
    "offers": []
   }
  ],
- "updated": "2026-12-12T12:07:55+00:00"
+ "updated": "2026-12-12T12:13:37+00:00"
 }
