@@ -14,13 +14,13 @@
    "posted": "2026-12-12T17:26:32+00:00",
    "needs_cat": true,
    "refurb": false,
-   "checked_at": "2026-12-12T17:27:24+00:00",
-   "category_ok": true,
-   "real_price": 16.99,
-   "real_old": 19.99,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20508762&pno=1386429&prop=diavail-true%7Cdincp-1%7Cdinpd-13%7Cdipgavail-true&pv=4b3e7322f65111f1ba428ec168b9b4db&au=95899efbe4344f7cb2e0df15789b3f83&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-12-12T17:27:24+00:00",
+   "real_price": 16.99,
+   "real_old": 19.99,
+   "category_ok": true
   },
   {
    "id": "bbd66f20b1f1",
@@ -608,7 +608,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20516568&tid=20516568&prop=diavail-true%7Cdincp-0%7Cdinpd-15%7Cdipgavail-true&pv=3598ef7cf58711f18ba8daa9d4d38776&au=df12fe626d2045e5a8d265ca8658238e&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-12T11:31:00+00:00",
+   "checked_at": "2026-12-12T17:31:23+00:00",
    "real_price": 92.49,
    "real_old": 149.99,
    "category_ok": false
@@ -1058,10 +1058,11 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20512938&pno=1385655&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=e080b58ef52111f1bd2cda3dfab14f40&au=309eb29cee2e44a3a1083b0956f1ab60&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-12T11:31:02+00:00",
+   "checked_at": "2026-12-12T17:31:26+00:00",
    "real_price": 34.99,
    "real_old": 69.99,
-   "category_ok": true
+   "category_ok": true,
+   "expired": true
   },
   {
    "id": "88d278fa1228",
@@ -11169,6 +11170,27 @@
  ],
  "raw_tech": [
   {
+   "id": "t3fd4d0a73a4",
+   "title": "2-Pack Citelect 65W 3-Port GaN USB-C Wall Charger (Black) $9.60",
+   "price": 9.59,
+   "old_price": 21.99,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20517915-2-pack-citelect-85w-3-port-gan-usb-c-wall-charger-black-9-59-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/3/7/4/7/9/3/300x300/22897314.thumb",
+   "posted": "2026-12-12T17:30:57+00:00",
+   "cat": "net",
+   "cat_label": "Redes y accesorios",
+   "prio": 7,
+   "refurb": false,
+   "code": "BCA9I5QX",
+   "code_until": null,
+   "promo": null,
+   "checked_at": "2026-12-12T17:32:21+00:00",
+   "real_price": 9.59,
+   "real_old": 21.99,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20517915&pno=1386438&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=fc477b50f65111f1b0d43a240425a91d&au=63dc762437b94cea8685cb75522297a8&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "t4528e3c725a",
    "title": "Soundcore Boom 2 Plus Outdoor Speaker BassUp 2.0 USB-C Power Bank 140W|Refurbish $135.99",
    "price": 135.99,
@@ -11181,10 +11203,10 @@
    "cat_label": "Audio",
    "prio": 6,
    "refurb": true,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+eBay&sdtid=20521707&tid=20521707&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=9717a278f65111f19c51da1bc0b42575&au=367a2d9de392402495f2f756f00ea0df&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-12T17:29:31+00:00",
    "real_price": 135.99,
-   "real_old": 249.99,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+eBay&sdtid=20521707&tid=20521707&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=9717a278f65111f19c51da1bc0b42575&au=367a2d9de392402495f2f756f00ea0df&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_old": 249.99
   },
   {
    "id": "t53ca7c2849f",
@@ -12476,8 +12498,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=98741fdef65111f19fc0760e61bca248&au=878806e06d204aa3bfa8639bfc8a39ec&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-12T17:29:34+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=fd60aff2f65111f1b92d0ee428401eb7&au=b27fd0ab97424cf690f4f2007a2af385&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-12T17:32:23+00:00",
    "real_price": 2.73,
    "real_old": 9.48
   },
@@ -12947,8 +12969,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20514807&pno=1385976&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=9971b1c6f65111f1af966200e7a43799&au=7179bc928cff49a1adcd5eca88acc6e3&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-12T17:29:35+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20514807&pno=1385976&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=fe8c6ee8f65111f199ee86c48c608d23&au=8434c20b9440465b906b69870df238a0&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-12T17:32:25+00:00",
    "real_price": 2.49,
    "real_old": 49.97
   },
@@ -14121,8 +14143,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20514942&pno=1386186&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=9a6f2a4af65111f1bdc9aa94ddde2688&au=e80df334235644489d09ec2e9cbef6f3&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-12T17:29:37+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20514942&pno=1386186&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=ff993096f65111f18ac92efc80f46b42&au=ebfea4dbe0db4adba105b47d716abc7b&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-12T17:32:27+00:00",
    "real_price": 0.5,
    "real_old": 3.5
   },
@@ -14338,8 +14360,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20514807&pno=1385976&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=9b7f4384f65111f190a6be0e988732d0&au=db51237e08db472eaa8a7dd6a22ca269&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-12T17:29:39+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20514807&pno=1385976&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=00cabf48f65211f19d0a760e61bca248&au=b1ba18db0e4e4f5c838879670c8a3d3e&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-12T17:32:29+00:00",
    "real_price": 2.49,
    "real_old": 49.97
   },
@@ -14374,8 +14396,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20505627&pno=1385778&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=9c79469af65111f1b92d0ee428401eb7&au=cf4837df17574de3b385800610889809&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-12T17:29:40+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20505627&pno=1385778&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=01d2f040f65211f1a42886c48c608d23&au=57f83dc7851c456ca9091014cfe06325&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-12T17:32:31+00:00",
    "real_price": 2.49,
    "real_old": 21.0
   },
@@ -15558,27 +15580,36 @@
    "checked_at": "2026-12-11T14:45:44+00:00",
    "real_price": 79.99,
    "real_old": 159.99
-  },
-  {
-   "id": "teaddb919b12",
-   "title": "$59.98 FS LOWES CRAFTSMAN Plastic 16-Gallon 6 HP Corded Shop Vacuum with Accessories Included",
-   "price": 139.0,
-   "old_price": 140.0,
-   "store": "Lowe's",
-   "url": "https://slickdeals.net/f/20512890-59-98-fs-lowes-craftsman-plastic-16-gallon-6-hp-corded-shop-vacuum-with-accessories-included?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/1/2/8/0/9/4/300x300/22883124.thumb",
-   "posted": "2026-12-11T02:04:23+00:00",
-   "cat": "home",
-   "cat_label": "Hogar",
-   "prio": 20,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Lowe%27s&sdtid=20512890&tid=20512890&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=5e36a8fef50d11f1936b2ec0151edd83&au=dcc405b2c3de442cab875c50c6a4e1b8&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-11T02:48:39+00:00",
-   "real_price": 139.0,
-   "real_old": 140.0
   }
  ],
  "tech": [
+  {
+   "id": "t3fd4d0a73a4",
+   "title": "2-Pack Citelect 65W 3-Port GaN USB-C Wall Charger (Black)",
+   "price": 9.59,
+   "old_price": 21.99,
+   "store": "Amazon",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20517915&pno=1386438&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=fc477b50f65111f1b0d43a240425a91d&au=63dc762437b94cea8685cb75522297a8&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20517915&pno=1386438&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=fc477b50f65111f1b0d43a240425a91d&au=63dc762437b94cea8685cb75522297a8&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/3/7/4/7/9/3/300x300/22897314.thumb",
+   "posted": "2026-12-12T17:30:57+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "net",
+   "cat_label": "Redes y accesorios",
+   "refurb": false,
+   "glitch": false,
+   "code": "BCA9I5QX",
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 9.59,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20517915&pno=1386438&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=fc477b50f65111f1b0d43a240425a91d&au=63dc762437b94cea8685cb75522297a8&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
   {
    "id": "t53ca7c2849f",
    "title": "5000mAh LISEN Wireless Qi2 15W Ultra Slim MagSafe Power Bank (Ice Grey)",
@@ -16836,8 +16867,8 @@
    "price": 2.73,
    "old_price": 9.48,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=98741fdef65111f19fc0760e61bca248&au=878806e06d204aa3bfa8639bfc8a39ec&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=98741fdef65111f19fc0760e61bca248&au=878806e06d204aa3bfa8639bfc8a39ec&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=fd60aff2f65111f1b92d0ee428401eb7&au=b27fd0ab97424cf690f4f2007a2af385&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=fd60aff2f65111f1b92d0ee428401eb7&au=b27fd0ab97424cf690f4f2007a2af385&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22898115.thumb",
    "posted": "2026-12-11T22:15:24+00:00",
    "kind": "tech",
@@ -16853,7 +16884,7 @@
     {
      "store": "Amazon",
      "price": 2.73,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=98741fdef65111f19fc0760e61bca248&au=878806e06d204aa3bfa8639bfc8a39ec&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=fd60aff2f65111f1b92d0ee428401eb7&au=b27fd0ab97424cf690f4f2007a2af385&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18767,34 +18798,7 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20514015&tid=20514015&prop=diavail-true%7Cdincp-1%7Cdinpd-20%7Cdipgavail-true&pv=2c8a3de6f5a011f18f7e723dcc9b4480&au=50114477480d4f139d6f851a58c89787&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
-  },
-  {
-   "id": "t30d25be46c4",
-   "title": "JLab JBuds Open Wireless Open-Ear Headphones (Black)",
-   "price": 29.99,
-   "old_price": 104.99,
-   "store": "Best Buy",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20514012&tid=20514012&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-true&pv=a640e2f4f55d11f1b5188ec01af4b900&au=adc36bc9d1c841afb045706e8598d5e7&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20514012&tid=20514012&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-true&pv=a640e2f4f55d11f1b5188ec01af4b900&au=adc36bc9d1c841afb045706e8598d5e7&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/4/0/4/0/3/4/4/300x300/22885818.thumb",
-   "posted": "2026-12-11T06:35:08+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "audio",
-   "cat_label": "Audio",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Best Buy",
-     "price": 29.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20514012&tid=20514012&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-true&pv=a640e2f4f55d11f1b5188ec01af4b900&au=adc36bc9d1c841afb045706e8598d5e7&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
   }
  ],
- "updated": "2026-12-12T17:30:17+00:00"
+ "updated": "2026-12-12T17:33:08+00:00"
 }
