@@ -14,13 +14,13 @@
    "posted": "2026-12-13T03:15:20+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-12-13T03:19:57+00:00",
-   "category_ok": true,
-   "real_price": 29.99,
-   "real_old": 39.99,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20523330&tid=20523330&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=12431b7ef6a411f19782be031e176a6a&au=993109094a9640409416da428d131943&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-12-13T03:19:57+00:00",
+   "real_price": 29.99,
+   "real_old": 39.99,
+   "category_ok": true
   },
   {
    "id": "0f9b09b0e7e0",
@@ -35,13 +35,13 @@
    "posted": "2026-12-13T03:15:20+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-12-13T03:19:58+00:00",
-   "category_ok": true,
-   "real_price": 29.99,
-   "real_old": 39.99,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20523330&tid=20523330&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=132649eef6a411f1889fce9afd9c92fb&au=d53f8d0d39534d5784fee9aaae8ee88f&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-12-13T03:19:58+00:00",
+   "real_price": 29.99,
+   "real_old": 39.99,
+   "category_ok": true
   },
   {
    "id": "c29c6d57932d",
@@ -11201,6 +11201,24 @@
  ],
  "raw_tech": [
   {
+   "id": "tfff0267f98b",
+   "title": "Bose QuietComfort Headphones, Bluetooth Over Ear Noise Cancelling Headphones, White Smoke",
+   "price": 124.88,
+   "old_price": 349.0,
+   "store": "Walmart",
+   "url": "https://slickdeals.net/f/20523180-bose-quietcomfort-headphones-bluetooth-over-ear-noise-cancelling-headphones-white-smoke?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/2/6/4/3/0/9/5/9/300x300/22909068.thumb",
+   "posted": "2026-12-13T02:12:33+00:00",
+   "cat": "audio",
+   "cat_label": "Audio",
+   "prio": 6,
+   "refurb": false,
+   "checked_at": "2026-12-13T03:25:16+00:00",
+   "real_price": 124.88,
+   "real_old": 349.0,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20523180&tid=20523180&prop=diavail-true%7Cdincp-0%7Cdinpd-7%7Cdipgavail-true&pv=d0ae25d6f6a411f1b002de96f6884a48&au=e8037fb322e54b76b84144df8a2d3ea2&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "t6808fb95117",
    "title": "15W Max Ouotoo 3-in-1 MagSafe Wireless Charging Station for iPhone $11",
    "price": 10.99,
@@ -11624,8 +11642,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20522286&tid=20522286&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=32f90b1cf6a411f1bcd0de96f6884a48&au=ecb7f6c639f74a91b343fab800b21e15&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-13T03:20:51+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20522286&tid=20522286&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=d1a48228f6a411f19e88be031e176a6a&au=dcbb1c9083904eb9b6467fce24bfcc1a&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-13T03:25:18+00:00",
    "real_price": 4.97,
    "real_old": 9.97
   },
@@ -11661,7 +11679,7 @@
    "prio": 7,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/19959900540",
-   "checked_at": "2026-12-13T03:20:53+00:00",
+   "checked_at": "2026-12-13T03:25:20+00:00",
    "real_price": 4.99,
    "real_old": 15.98
   },
@@ -11679,7 +11697,7 @@
    "prio": 7,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/19959900540",
-   "checked_at": "2026-12-13T03:20:55+00:00",
+   "checked_at": "2026-12-13T03:25:21+00:00",
    "real_price": 4.99,
    "real_old": 15.98
   },
@@ -12100,8 +12118,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20521794&tid=20521794&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=3623be5ef6a411f1b550b6cb971aeb5e&au=a6a60af787ca4a1d9fe328cf70018e56&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-13T03:20:57+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20521794&tid=20521794&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=d4dbfe6cf6a411f191555e2a2f9f9a1e&au=c66e0ccb5d004529bdbc65883a2a00ef&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-13T03:25:23+00:00",
    "real_price": 1.98,
    "real_old": 12.99
   },
@@ -13860,8 +13878,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=3734f510f6a411f1b6195a37dbfaa665&au=c41de1927c8d4cf78937e3c8060f8ecc&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-13T03:20:59+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=d5d8b99af6a411f182cd1697ba480089&au=349dbdc23a034d8ca5d1991aa407cc3b&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-13T03:25:25+00:00",
    "real_price": 2.73,
    "real_old": 9.48
   },
@@ -15592,8 +15610,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20514942&pno=1386186&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=386c6a12f6a411f1b936ce9afd9c92fb&au=9025e601271d42a88ecef74d35f494da&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-13T03:21:01+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20514942&pno=1386186&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=d6ef46aaf6a411f1a31dde96f6884a48&au=e96d95f662b845a588a62a9c64e454c1&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-13T03:25:27+00:00",
    "real_price": 0.5,
    "real_old": 3.5
   },
@@ -15614,26 +15632,36 @@
    "checked_at": "2026-12-11T16:49:27+00:00",
    "real_price": 74.99,
    "real_old": 159.99
-  },
-  {
-   "id": "t4687e4ad72d",
-   "title": "Pink Bose QC Headphones- $29With AMEX Business Platinum Credit",
-   "price": 29.0,
-   "old_price": 359.0,
-   "store": "Dell Technologies",
-   "url": "https://slickdeals.net/f/20514927-pink-bose-qc-headphones-29with-amex-business-platinum-credit?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://slickdeals.net/image-pool/products/deal-image-fallback-bb-1.png",
-   "posted": "2026-12-11T12:53:25+00:00",
-   "cat": "audio",
-   "cat_label": "Audio",
-   "prio": 6,
-   "refurb": false,
-   "checked_at": "2026-12-11T14:18:36+00:00",
-   "real_price": 29.0,
-   "real_old": 359.0
   }
  ],
  "tech": [
+  {
+   "id": "tfff0267f98b",
+   "title": "Bose QuietComfort Headphones, Bluetooth Over Ear Noise Cancelling Headphones, White Smoke",
+   "price": 124.88,
+   "old_price": 349.0,
+   "store": "Walmart",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20523180&tid=20523180&prop=diavail-true%7Cdincp-0%7Cdinpd-7%7Cdipgavail-true&pv=d0ae25d6f6a411f1b002de96f6884a48&au=e8037fb322e54b76b84144df8a2d3ea2&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20523180&tid=20523180&prop=diavail-true%7Cdincp-0%7Cdinpd-7%7Cdipgavail-true&pv=d0ae25d6f6a411f1b002de96f6884a48&au=e8037fb322e54b76b84144df8a2d3ea2&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/2/6/4/3/0/9/5/9/300x300/22909068.thumb",
+   "posted": "2026-12-13T02:12:33+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "audio",
+   "cat_label": "Audio",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Walmart",
+     "price": 124.88,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20523180&tid=20523180&prop=diavail-true%7Cdincp-0%7Cdinpd-7%7Cdipgavail-true&pv=d0ae25d6f6a411f1b002de96f6884a48&au=e8037fb322e54b76b84144df8a2d3ea2&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
   {
    "id": "t6808fb95117",
    "title": "15W Max Ouotoo 3-in-1 MagSafe Wireless Charging Station for iPhone",
@@ -17905,8 +17933,8 @@
    "price": 2.73,
    "old_price": 9.48,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=3734f510f6a411f1b6195a37dbfaa665&au=c41de1927c8d4cf78937e3c8060f8ecc&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=3734f510f6a411f1b6195a37dbfaa665&au=c41de1927c8d4cf78937e3c8060f8ecc&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=d5d8b99af6a411f182cd1697ba480089&au=349dbdc23a034d8ca5d1991aa407cc3b&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=d5d8b99af6a411f182cd1697ba480089&au=349dbdc23a034d8ca5d1991aa407cc3b&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22898115.thumb",
    "posted": "2026-12-11T22:15:24+00:00",
    "kind": "tech",
@@ -17922,7 +17950,7 @@
     {
      "store": "Amazon",
      "price": 2.73,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=3734f510f6a411f1b6195a37dbfaa665&au=c41de1927c8d4cf78937e3c8060f8ecc&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=d5d8b99af6a411f182cd1697ba480089&au=349dbdc23a034d8ca5d1991aa407cc3b&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18810,34 +18838,7 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20378634&pno=1385901&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=235c7464f58211f1b54a22402bb208e8&au=a51742e006db4b199774f10f35c6f973&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
-  },
-  {
-   "id": "t9655b6eda95",
-   "title": "Lenovo Yoga 7i 2-in-1 14\" 2K OLED Touchscreen Laptop Core Ultra 5 322 16GB RAM 512GB SSD Backlit Keyboard - Luna Grey",
-   "price": 749.99,
-   "old_price": null,
-   "store": "Best Buy",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20516547&tid=20516547&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=2984c106f5ce11f1a505de33ad3102fe&au=1ab4636f3c7742bbad9a29af39365dd0&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20516547&tid=20516547&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=2984c106f5ce11f1a505de33ad3102fe&au=1ab4636f3c7742bbad9a29af39365dd0&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/2/1/9/3/4/6/6/300x300/22893783.thumb",
-   "posted": "2026-12-11T16:35:50+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "pc",
-   "cat_label": "Computadoras",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Best Buy",
-     "price": 749.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20516547&tid=20516547&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=2984c106f5ce11f1a505de33ad3102fe&au=1ab4636f3c7742bbad9a29af39365dd0&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
   }
  ],
- "updated": "2026-12-13T03:21:36+00:00"
+ "updated": "2026-12-13T03:26:00+00:00"
 }
