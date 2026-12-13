@@ -434,13 +434,13 @@
    "posted": "2026-12-13T09:24:35+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-12-13T11:37:12+00:00",
-   "category_ok": true,
-   "real_price": 29.83,
-   "real_old": 49.99,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20524287&tid=20524287&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=89b6e2d6f6e911f197e78640b0dba5d3&au=be8e981b643e49c791ca938c54190b61&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-12-13T11:37:12+00:00",
+   "real_price": 29.83,
+   "real_old": 49.99,
+   "category_ok": true
   },
   {
    "id": "714c005f462e",
@@ -455,13 +455,13 @@
    "posted": "2026-12-13T09:24:35+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-12-13T11:37:14+00:00",
-   "category_ok": true,
-   "real_price": 29.83,
-   "real_old": 49.99,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20524287&tid=20524287&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=8aae2f14f6e911f190cd8640b0dba5d3&au=ec3e3695db1a4a6791ab60263be2c937&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-12-13T11:37:14+00:00",
+   "real_price": 29.83,
+   "real_old": 49.99,
+   "category_ok": true
   },
   {
    "id": "ba5f49204b47",
@@ -999,8 +999,8 @@
   {
    "id": "0682ea743985",
    "title": "$59.88 FS Walmart Super Mario Bros.™ Wonder Nintendo Switch™ 2 Edition + Meetup in Bellabel",
-   "price": 60.0,
-   "old_price": null,
+   "price": 39.88,
+   "old_price": 59.0,
    "store": "Walmart",
    "kind": "game",
    "collector": false,
@@ -1012,16 +1012,16 @@
    "store_url": "https://www.walmart.com/ip/19344363585",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-13T05:41:30+00:00",
-   "real_price": 60.0,
-   "real_old": null,
+   "checked_at": "2026-12-13T11:41:44+00:00",
+   "real_price": 39.88,
+   "real_old": 59.0,
    "category_ok": true
   },
   {
    "id": "d8a19256ddcd",
    "title": "$59.88 FS Walmart Super Mario Bros.™ Wonder Nintendo Switch™ 2 Edition + Meetup in Bellabel",
-   "price": 60.0,
-   "old_price": null,
+   "price": 39.88,
+   "old_price": 59.0,
    "store": "Walmart",
    "kind": "game",
    "collector": false,
@@ -1033,9 +1033,9 @@
    "store_url": "https://www.walmart.com/ip/19344363585",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-13T05:41:32+00:00",
-   "real_price": 60.0,
-   "real_old": null,
+   "checked_at": "2026-12-13T11:41:47+00:00",
+   "real_price": 39.88,
+   "real_old": 59.0,
    "category_ok": true
   },
   {
@@ -12409,8 +12409,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20522286&tid=20522286&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=ac5181b6f6e911f1b1926a0eceb8dfd6&au=b963f8113a5b4664b6e648de70188314&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-13T11:38:10+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20522286&tid=20522286&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=4b2ceaa0f6ea11f1b49fba57f4886d3e&au=9aaa0dac0bba4e54885287c545d811df&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-13T11:42:37+00:00",
    "real_price": 4.97,
    "real_old": 9.97
   },
@@ -12446,7 +12446,7 @@
    "prio": 7,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/19959900540",
-   "checked_at": "2026-12-13T11:38:12+00:00",
+   "checked_at": "2026-12-13T11:42:39+00:00",
    "real_price": 4.99,
    "real_old": 15.98
   },
@@ -12464,7 +12464,7 @@
    "prio": 7,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/19959900540",
-   "checked_at": "2026-12-13T11:38:14+00:00",
+   "checked_at": "2026-12-13T11:42:41+00:00",
    "real_price": 4.99,
    "real_old": 15.98
   },
@@ -12903,8 +12903,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20521794&tid=20521794&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=af8324e8f6e911f197336a0eceb8dfd6&au=98cba33036024d46a63fe98d1849f0d4&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-13T11:38:16+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20521794&tid=20521794&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=4e807d20f6ea11f1b08e12ec1ce369f5&au=ca5ea5e7b7f44d1eb004c0fe8739d267&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-13T11:42:42+00:00",
    "real_price": 1.98,
    "real_old": 12.99
   },
@@ -13466,8 +13466,8 @@
    "code": "A5LTU9QB",
    "code_until": null,
    "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=b0846ceef6e911f1bbe46e656983495b&au=a5cabc8b1ecd497f9cc1793940bbb3e8&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-13T11:38:17+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=4f8c4852f6ea11f1aa17960db8d6a7a8&au=a70e2fa3f40149ea99ed525a1b8051c0&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-13T11:42:44+00:00",
    "real_price": 4.99,
    "real_old": 9.99
   },
@@ -14701,8 +14701,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=b1733be4f6e911f197e78640b0dba5d3&au=8743435384a24ed6a038ae9565e9b2ea&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-13T11:38:19+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=509c9350f6ea11f1bcb16e656983495b&au=c94685f950304ba18b38dd20c66411a4&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-13T11:42:46+00:00",
    "real_price": 2.73,
    "real_old": 9.48
   },
@@ -17772,8 +17772,8 @@
    "price": 4.99,
    "old_price": 9.99,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=b0846ceef6e911f1bbe46e656983495b&au=a5cabc8b1ecd497f9cc1793940bbb3e8&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=b0846ceef6e911f1bbe46e656983495b&au=a5cabc8b1ecd497f9cc1793940bbb3e8&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=4f8c4852f6ea11f1aa17960db8d6a7a8&au=a70e2fa3f40149ea99ed525a1b8051c0&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=4f8c4852f6ea11f1aa17960db8d6a7a8&au=a70e2fa3f40149ea99ed525a1b8051c0&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/2/0/3/1/1/5/0/300x300/22904283.thumb",
    "posted": "2026-12-12T14:37:31+00:00",
    "kind": "tech",
@@ -17789,7 +17789,7 @@
     {
      "store": "Amazon",
      "price": 4.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=b0846ceef6e911f1bbe46e656983495b&au=a5cabc8b1ecd497f9cc1793940bbb3e8&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=4f8c4852f6ea11f1aa17960db8d6a7a8&au=a70e2fa3f40149ea99ed525a1b8051c0&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18861,8 +18861,8 @@
    "price": 2.73,
    "old_price": 9.48,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=b1733be4f6e911f197e78640b0dba5d3&au=8743435384a24ed6a038ae9565e9b2ea&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=b1733be4f6e911f197e78640b0dba5d3&au=8743435384a24ed6a038ae9565e9b2ea&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=509c9350f6ea11f1bcb16e656983495b&au=c94685f950304ba18b38dd20c66411a4&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=509c9350f6ea11f1bcb16e656983495b&au=c94685f950304ba18b38dd20c66411a4&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22898115.thumb",
    "posted": "2026-12-11T22:15:24+00:00",
    "kind": "tech",
@@ -18878,7 +18878,7 @@
     {
      "store": "Amazon",
      "price": 2.73,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=b1733be4f6e911f197e78640b0dba5d3&au=8743435384a24ed6a038ae9565e9b2ea&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=509c9350f6ea11f1bcb16e656983495b&au=c94685f950304ba18b38dd20c66411a4&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -19261,5 +19261,5 @@
    ]
   }
  ],
- "updated": "2026-12-13T11:38:54+00:00"
+ "updated": "2026-12-13T11:43:20+00:00"
 }
