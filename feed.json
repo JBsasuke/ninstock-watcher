@@ -275,7 +275,7 @@
    "store_url": "https://www.amazon.com/dp/2290023466",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-13T18:54:49+00:00",
+   "checked_at": "2026-12-13T20:58:08+00:00",
    "real_price": 39.88,
    "real_old": 59.0,
    "category_ok": true
@@ -926,7 +926,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20524710&tid=20524710&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=0e15b064f70511f1956d6e656983495b&au=efa7554910cd4373aa526d63b6d94f81&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-13T14:54:11+00:00",
+   "checked_at": "2026-12-13T20:58:03+00:00",
    "real_price": 29.99,
    "real_old": 49.99,
    "category_ok": true
@@ -1958,10 +1958,11 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+GameStop&sdtid=20524203&tid=20524203&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=2f0941d8f6d211f1a90262e8dae9df1c&au=90af2b9051dd49198790ef851248ce5b&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-13T14:54:12+00:00",
+   "checked_at": "2026-12-13T20:58:05+00:00",
    "real_price": 469.99,
    "real_old": null,
-   "category_ok": true
+   "category_ok": true,
+   "expired": true
   },
   {
    "id": "03ab518b3a0b",
@@ -2021,7 +2022,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20524008&tid=20524008&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=30b8d6cef6d211f190a772520625fe24&au=5e49aacdca87463e9db9ccd88be8d278&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-13T14:54:14+00:00",
+   "checked_at": "2026-12-13T20:58:06+00:00",
    "real_price": 499.99,
    "real_old": 529.99,
    "category_ok": true
@@ -3970,17 +3971,12 @@
   {
    "id": "de57c9dcf048",
    "title": "Nintendo Switch 2 + Nintendo Switch Sports Resort Bundle",
-   "price": 469.99,
+   "price": 499.99,
    "old_price": null,
-   "store": "GameStop",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+GameStop&sdtid=20524203&tid=20524203&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=2f0941d8f6d211f1a90262e8dae9df1c&au=90af2b9051dd49198790ef851248ce5b&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+GameStop&sdtid=20524203&tid=20524203&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=2f0941d8f6d211f1a90262e8dae9df1c&au=90af2b9051dd49198790ef851248ce5b&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store": "Best Buy",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20524008&tid=20524008&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=d8f55820f6bf11f1b5976e5c326e235f&au=e1838b319fc2450fbfb3ca188e94d1d3&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20524008&tid=20524008&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=d8f55820f6bf11f1b5976e5c326e235f&au=e1838b319fc2450fbfb3ca188e94d1d3&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "offers": [
-    {
-     "store": "GameStop",
-     "price": 469.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+GameStop&sdtid=20524203&tid=20524203&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=2f0941d8f6d211f1a90262e8dae9df1c&au=90af2b9051dd49198790ef851248ce5b&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    },
     {
      "store": "Best Buy",
      "price": 499.99,
@@ -3992,10 +3988,10 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20524008&tid=20524008&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=30b8d6cef6d211f190a772520625fe24&au=5e49aacdca87463e9db9ccd88be8d278&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ],
-   "image": "https://static.slickdealscdn.com/attachment/1/5/0/7/0/1/0/300x300/22911303.thumb",
+   "image": "https://static.slickdealscdn.com/attachment/9/4/6/5/6/8/300x300/22910940.thumb",
    "kind": "hardware",
    "collector": false,
-   "posted": "2026-12-13T08:15:28+00:00",
+   "posted": "2026-12-13T06:36:01+00:00",
    "digital": null,
    "refurb": false,
    "glitch": false,
@@ -11502,6 +11498,24 @@
  ],
  "raw_tech": [
   {
+   "id": "t02643362299",
+   "title": "$399.99 Lenovo IdeaPad Slim 3i 15.3\" 2K Touchscreen Laptop Intel Core 5 320 8GB RAM 256GB SSD - Cosmic Blue",
+   "price": 399.99,
+   "old_price": null,
+   "store": "Best Buy",
+   "url": "https://slickdeals.net/f/20526333-399-99-lenovo-ideapad-slim-3i-15-3-2k-touchscreen-laptop-intel-core-5-320-8gb-ram-256gb-ssd-cosmic-blue?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/2/1/9/3/4/6/6/300x300/22915656.thumb",
+   "posted": "2026-12-13T20:30:05+00:00",
+   "cat": "pc",
+   "cat_label": "Computadoras",
+   "prio": 1,
+   "refurb": false,
+   "checked_at": "2026-12-13T20:58:59+00:00",
+   "real_price": 399.99,
+   "real_old": null,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20526333&tid=20526333&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=04b676ecf73811f1a819760e61bca248&au=a1bd1c16a7b34330aab0389964d91131&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "t7813677829a",
    "title": "Select Accs: 50-Ct Nespresso Original Line Ispirazione Espresso Pods (Variety) $27 w/ S&S + Free S&H",
    "price": 27.0,
@@ -11532,8 +11546,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20521794&pno=1386894&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=655fd3aef73711f185036612ec168f7a&au=82bdd9af2aba4d4fbe12d4a1065423f6&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-13T20:54:32+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20521794&pno=1386894&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=059749d8f73811f1a766461bad35cb48&au=e1b8f759ba4f425ea9cb343ea11f471a&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-13T20:59:01+00:00",
    "real_price": 1.98,
    "real_old": 12.99
   },
@@ -11572,6 +11586,24 @@
    "checked_at": "2026-12-13T18:51:19+00:00",
    "real_price": 949.99,
    "real_old": 2499.99
+  },
+  {
+   "id": "t41f9dc40a4b",
+   "title": "Apple Watch Series 11 GPS + Cellular 46mm (Geek Squad Refurbished Good) $279.99",
+   "price": 279.99,
+   "old_price": null,
+   "store": "Best Buy",
+   "url": "https://slickdeals.net/f/20525985-apple-watch-series-11-gps-cellular-46mm-geek-squad-refurbished-good-279-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/3/2/7/7/8/7/4/9/300x300/22914972.thumb",
+   "posted": "2026-12-13T18:35:17+00:00",
+   "cat": "tablet",
+   "cat_label": "Tablets y teléfonos",
+   "prio": 5,
+   "refurb": true,
+   "checked_at": "2026-12-13T20:59:02+00:00",
+   "real_price": 279.99,
+   "real_old": null,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20525985&tid=20525985&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=06845020f73811f1bae4f62cd1afa2ff&au=66ee992bb7044797aab1479db65c2f68&action_source=Deal+Details+-+Sticky+Bar+CTA"
   },
   {
    "id": "t7f002904a64",
@@ -12957,6 +12989,9 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
+   "code": "7RFNS26E",
+   "code_until": null,
+   "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20478873&pno=1386558&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=44093a2ef67911f1a4a6564c37844fb8&au=0a2cb2cce5b246a7a08363ebdcf60570&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-12T22:13:32+00:00",
    "real_price": 9.99,
@@ -13212,8 +13247,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20522286&tid=20522286&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=66488ae0f73711f1997d2e83a1d2b43c&au=455352ca5a1b4c039de9503c1db07fa4&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-13T20:54:34+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20522286&tid=20522286&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=0783636cf73811f19dc2863f907323bc&au=117d0967c65841918950729216268779&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-13T20:59:04+00:00",
    "real_price": 4.97,
    "real_old": 9.97
   },
@@ -13249,7 +13284,7 @@
    "prio": 7,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/19959900540",
-   "checked_at": "2026-12-13T20:54:36+00:00",
+   "checked_at": "2026-12-13T20:59:06+00:00",
    "real_price": 4.99,
    "real_old": 15.98
   },
@@ -13267,7 +13302,7 @@
    "prio": 7,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/19959900540",
-   "checked_at": "2026-12-13T20:54:37+00:00",
+   "checked_at": "2026-12-13T20:59:08+00:00",
    "real_price": 4.99,
    "real_old": 15.98
   },
@@ -13722,8 +13757,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20521794&pno=1386894&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=6949d05af73711f1a912122bbc89d0ba&au=71c4b58524074d9f9eb2eb1e6222dc98&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-13T20:54:39+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20521794&pno=1386894&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=0a964678f73811f1b28d461bad35cb48&au=27b9bd82f94849b98e9ed9c85aed9c3d&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-13T20:59:09+00:00",
    "real_price": 1.98,
    "real_old": 12.99
   },
@@ -14302,8 +14337,8 @@
    "code": "A5LTU9QB",
    "code_until": null,
    "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=6a4bb48cf73711f197d07a629012837f&au=316666f522bb44cebc3973eebfbf39fa&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-13T20:54:40+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=0ba2ddecf73811f18bbc0a9e71987e43&au=61d80efb0b42440cb94b56ea43d6450e&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-13T20:59:11+00:00",
    "real_price": 4.99,
    "real_old": 9.99
   },
@@ -15555,8 +15590,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=6b5c3194f73711f180c4f62cd1afa2ff&au=4b45eeb5c225452c91e89897188c3f30&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-13T20:54:43+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=0c9f8b64f73811f18f49feba9b8b7619&au=10caaec7e19f43ffb1b51f2719b894ad&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-13T20:59:13+00:00",
    "real_price": 2.73,
    "real_old": 9.48
   },
@@ -15866,48 +15901,36 @@
    "checked_at": "2026-12-11T20:56:30+00:00",
    "real_price": 289.99,
    "real_old": 429.99
-  },
-  {
-   "id": "t37666ca88cb",
-   "title": "Lenovo IdeaPad Slim 3i: Core 7 350, 15.3\" 1200p 120Hz Touch, 16GB RAM, 256GB SSD $550 + Free S&H",
-   "price": 549.99,
-   "old_price": 929.99,
-   "store": "Best Buy",
-   "url": "https://slickdeals.net/f/20513943-lenovo-ideapad-slim-3i-core-7-350-15-3-1200p-120hz-touch-16gb-ram-256gb-ssd-550-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/1/6/0/1/6/4/7/5/300x300/22885644.thumb",
-   "posted": "2026-12-11T20:27:59+00:00",
-   "cat": "pc",
-   "cat_label": "Computadoras",
-   "prio": 1,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20513943&pno=1386003&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=49320e72f5a211f1b28ab20faf649b2b&au=f96c05cf292d40c4aaa058b16a7ae8ca&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-11T20:34:39+00:00",
-   "real_price": 549.99,
-   "real_old": 929.99
-  },
-  {
-   "id": "tf9833781572",
-   "title": "Triangle Borea BR03 Bookshelf Speakers (Pair, Various Colors) $249 + Free S&H",
-   "price": 249.0,
-   "old_price": 499.0,
-   "store": "Adorama",
-   "url": "https://slickdeals.net/f/20476716-pair-triangle-borea-br03-bookshelf-speakers-various-colors-249-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/2/8/9/1/1/300x300/22896693.thumb",
-   "posted": "2026-12-11T20:12:12+00:00",
-   "cat": "audio",
-   "cat_label": "Audio",
-   "prio": 6,
-   "refurb": false,
-   "code": "JHCE9926",
-   "code_until": null,
-   "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Adorama&sdtid=20476716&pno=1385997&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=7e6e3532f59f11f1805ab6add3a7bceb&au=6deb807469114aa2889ac5da25ed6e5b&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-11T20:14:40+00:00",
-   "real_price": 249.0,
-   "real_old": 499.0
   }
  ],
  "tech": [
+  {
+   "id": "t02643362299",
+   "title": "Lenovo IdeaPad Slim 3i 15.3\" 2K Touchscreen Laptop Intel Core 5 320 8GB RAM 256GB SSD - Cosmic Blue",
+   "price": 399.99,
+   "old_price": null,
+   "store": "Best Buy",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20526333&tid=20526333&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=04b676ecf73811f1a819760e61bca248&au=a1bd1c16a7b34330aab0389964d91131&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20526333&tid=20526333&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=04b676ecf73811f1a819760e61bca248&au=a1bd1c16a7b34330aab0389964d91131&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/2/1/9/3/4/6/6/300x300/22915656.thumb",
+   "posted": "2026-12-13T20:30:05+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "pc",
+   "cat_label": "Computadoras",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Best Buy",
+     "price": 399.99,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20526333&tid=20526333&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=04b676ecf73811f1a819760e61bca248&au=a1bd1c16a7b34330aab0389964d91131&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
   {
    "id": "tb65d0bbef58",
    "title": "98\" TCL 98Q5CF 4K UHD QLED Fire TV (2026) + Free S&H",
@@ -15932,6 +15955,33 @@
      "store": "Best Buy",
      "price": 949.99,
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20523819&pno=1386930&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=2ea27f76f72611f1a0dc0ef58eb72c8d&au=0ba8d78ebb0a46628361c474d6ed3505&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
+  {
+   "id": "t41f9dc40a4b",
+   "title": "Apple Watch Series 11 GPS + Cellular 46mm (Geek Squad Refurbished Good)",
+   "price": 279.99,
+   "old_price": null,
+   "store": "Best Buy",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20525985&tid=20525985&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=06845020f73811f1bae4f62cd1afa2ff&au=66ee992bb7044797aab1479db65c2f68&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20525985&tid=20525985&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=06845020f73811f1bae4f62cd1afa2ff&au=66ee992bb7044797aab1479db65c2f68&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/3/2/7/7/8/7/4/9/300x300/22914972.thumb",
+   "posted": "2026-12-13T18:35:17+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "tablet",
+   "cat_label": "Tablets y teléfonos",
+   "refurb": true,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Best Buy",
+     "price": 279.99,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20525985&tid=20525985&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=06845020f73811f1bae4f62cd1afa2ff&au=66ee992bb7044797aab1479db65c2f68&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18158,8 +18208,8 @@
    "price": 4.99,
    "old_price": 9.99,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=6a4bb48cf73711f197d07a629012837f&au=316666f522bb44cebc3973eebfbf39fa&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=6a4bb48cf73711f197d07a629012837f&au=316666f522bb44cebc3973eebfbf39fa&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=0ba2ddecf73811f18bbc0a9e71987e43&au=61d80efb0b42440cb94b56ea43d6450e&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=0ba2ddecf73811f18bbc0a9e71987e43&au=61d80efb0b42440cb94b56ea43d6450e&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/2/0/3/1/1/5/0/300x300/22904283.thumb",
    "posted": "2026-12-12T14:37:31+00:00",
    "kind": "tech",
@@ -18175,7 +18225,7 @@
     {
      "store": "Amazon",
      "price": 4.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=6a4bb48cf73711f197d07a629012837f&au=316666f522bb44cebc3973eebfbf39fa&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=0ba2ddecf73811f18bbc0a9e71987e43&au=61d80efb0b42440cb94b56ea43d6450e&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -19057,61 +19107,7 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20517240&pno=1386126&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=51a1b00ef5c411f19ad93a9611b8561d&au=2d5cb9ec9ca64a71b1f3e96a9caa60a1&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
-  },
-  {
-   "id": "te9c26612e31",
-   "title": ": Sonos Arc Ultra Soundbar, Black",
-   "price": 849.0,
-   "old_price": 1099.0,
-   "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518890&tid=20518890&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=10322064f5ff11f1824cf233f9af4f16&au=9c246ad873e743a2950dadd9fe2a3e77&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518890&tid=20518890&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=10322064f5ff11f1824cf233f9af4f16&au=9c246ad873e743a2950dadd9fe2a3e77&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/8/6/7/1/9/300x300/22900008.thumb",
-   "posted": "2026-12-12T00:33:37+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "tv",
-   "cat_label": "Televisores",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 849.0,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518890&tid=20518890&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=10322064f5ff11f1824cf233f9af4f16&au=9c246ad873e743a2950dadd9fe2a3e77&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
-  },
-  {
-   "id": "tcf60ddcfd60",
-   "title": "34\" MSI MAG 341CQPW 1440p 175Hz QD-OLED Monitor + Free S&H",
-   "price": 399.99,
-   "old_price": 899.0,
-   "store": "Walmart",
-   "store_url": "https://www.walmart.com/ip/20066174459",
-   "url": "https://www.walmart.com/ip/20066174459",
-   "image": "https://static.slickdealscdn.com/attachment/1/6/0/1/6/4/7/5/300x300/22894179.thumb",
-   "posted": "2026-12-11T23:36:45+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "tv",
-   "cat_label": "Televisores",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Walmart",
-     "price": 399.99,
-     "url": "https://www.walmart.com/ip/20066174459"
-    }
-   ]
   }
  ],
- "updated": "2026-12-13T20:55:14+00:00"
+ "updated": "2026-12-13T20:59:43+00:00"
 }
