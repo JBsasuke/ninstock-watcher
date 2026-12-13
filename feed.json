@@ -854,13 +854,13 @@
    "posted": "2026-12-13T12:49:08+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-12-13T16:42:41+00:00",
-   "category_ok": true,
-   "real_price": 19.99,
-   "real_old": 29.99,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20524632&tid=20524632&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=36bf06b4f71411f1b3daaa591cd14e5f&au=f51d2fc98d334f5db069de484a65fd77&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-12-13T16:42:41+00:00",
+   "real_price": 19.99,
+   "real_old": 29.99,
+   "category_ok": true
   },
   {
    "id": "25ed70e0c19a",
@@ -1193,7 +1193,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20524428&tid=20524428&prop=diavail-true%7Cdincp-2%7Cdinpd-4%7Cdipgavail-true&pv=15258442f6e211f1be6576c52ae2e5f8&au=9f38d806f8a74270b84d332fd2977dfd&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-13T10:43:50+00:00",
+   "checked_at": "2026-12-13T16:47:11+00:00",
    "real_price": 224.99,
    "real_old": 299.99,
    "category_ok": true
@@ -2775,7 +2775,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20523309&tid=20523309&prop=diavail-true%7Cdincp-1%7Cdinpd-9%7Cdipgavail-true&pv=4c224f94f6af11f1a11a2a59f5ee50e1&au=d6e36c546b214aa7997139f2b392cd8f&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-13T10:43:52+00:00",
+   "checked_at": "2026-12-13T16:47:13+00:00",
    "real_price": 15.0,
    "real_old": 39.99,
    "category_ok": true
@@ -11660,6 +11660,27 @@
  ],
  "raw_tech": [
   {
+   "id": "t648c2d8fe0c",
+   "title": "3-Port TALIX 20000mAh 140W USB-C Power Bank (2x USB-C + USB-A) $35 + Free S&H",
+   "price": 34.99,
+   "old_price": 69.99,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20389590-3-port-talix-20000mah-140w-usb-c-power-bank-2x-usb-c-usb-a-35-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/1/8/6/3/2/3/2/300x300/22914156.thumb",
+   "posted": "2026-12-13T16:44:41+00:00",
+   "cat": "net",
+   "cat_label": "Redes y accesorios",
+   "prio": 7,
+   "refurb": false,
+   "code": "3E25307B",
+   "code_until": null,
+   "promo": null,
+   "checked_at": "2026-12-13T16:48:06+00:00",
+   "real_price": 34.99,
+   "real_old": 69.99,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20389590&pno=1386885&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=f81977eaf71411f1b1213648426d4efa&au=07fb3b9870fa4f8ca477acc4f166fa22&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "tc2d6a5b87aa",
    "title": "140W 4-Port wegear GaN USB-C Charger w/ Foldable Plug $22 + Free S&H",
    "price": 21.99,
@@ -11675,10 +11696,10 @@
    "code": "F356LMPH",
    "code_until": null,
    "promo": null,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20491983&pno=1386879&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=5a36816cf71411f18ea2421810406b62&au=315272326d6c4826a5601ed9b2df259e&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-13T16:43:41+00:00",
    "real_price": 21.99,
-   "real_old": 44.99,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20491983&pno=1386879&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=5a36816cf71411f18ea2421810406b62&au=315272326d6c4826a5601ed9b2df259e&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_old": 44.99
   },
   {
    "id": "t8db5e103abb",
@@ -12875,8 +12896,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20522286&tid=20522286&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=5b3c4f24f71411f18b391a0b3e6a8d7d&au=ad0d81baef6741a5a54af7de7a0623cf&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-13T16:43:43+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20522286&tid=20522286&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=f9211dbef71411f18e668edee0ced2d4&au=66f342fb1f73473e878bbcf65eca67b1&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-13T16:48:08+00:00",
    "real_price": 4.97,
    "real_old": 9.97
   },
@@ -12912,7 +12933,7 @@
    "prio": 7,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/19959900540",
-   "checked_at": "2026-12-13T16:43:44+00:00",
+   "checked_at": "2026-12-13T16:48:09+00:00",
    "real_price": 4.99,
    "real_old": 15.98
   },
@@ -12930,7 +12951,7 @@
    "prio": 7,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/19959900540",
-   "checked_at": "2026-12-13T16:43:46+00:00",
+   "checked_at": "2026-12-13T16:48:11+00:00",
    "real_price": 4.99,
    "real_old": 15.98
   },
@@ -13369,8 +13390,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20521794&tid=20521794&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=5e1ac09af71411f1a5e40e87b37f56b6&au=8dca5bd8a876497eb6400dcef7271bf5&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-13T16:43:47+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20521794&tid=20521794&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=fc2f98d2f71411f18484760e61bca248&au=df6e0419994c479385decaee286a4a5b&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-13T16:48:13+00:00",
    "real_price": 1.98,
    "real_old": 12.99
   },
@@ -13949,8 +13970,8 @@
    "code": "A5LTU9QB",
    "code_until": null,
    "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=5f1707cef71411f1822f6a8d4dad0214&au=54329757f8ab467b8802745270eb564b&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-13T16:43:49+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=fd24474cf71411f1b6f73648426d4efa&au=d0e2696aaa094a04b0578ae76516cea0&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-13T16:48:14+00:00",
    "real_price": 4.99,
    "real_old": 9.99
   },
@@ -15184,8 +15205,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=6011a8c8f71411f1b4c21a0b3e6a8d7d&au=b4591ab5be3c42e4a064086f6bc2d592&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-13T16:43:51+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=fe251b12f71411f194a16eed4d950009&au=67cf0237a9c44ee18fe1d64dba17e681&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-13T16:48:16+00:00",
    "real_price": 2.73,
    "real_old": 9.48
   },
@@ -16066,27 +16087,36 @@
    "checked_at": "2026-12-12T18:12:59+00:00",
    "real_price": 149.0,
    "real_old": 229.0
-  },
-  {
-   "id": "teeb97b892b9",
-   "title": "TCISA 5000 PSI Max 2.5 GPM Electric Pressure Washer with 35FT Cord, 20FT Hose, 4 Quick Nozzles and Foam Cannon $79.99 + Free Shipping",
-   "price": 79.99,
-   "old_price": 129.99,
-   "store": "Walmart",
-   "url": "https://slickdeals.net/f/20516913-tcisa-5000-psi-max-2-5-gpm-electric-pressure-washer-with-35ft-cord-20ft-hose-4-quick-nozzles-and-foam-cannon-79-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/6/7/9/8/5/300x300/22894554.thumb",
-   "posted": "2026-12-11T17:25:05+00:00",
-   "cat": "home",
-   "cat_label": "Hogar",
-   "prio": 20,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20516913&tid=20516913&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=a15ff72cf5f111f18c640a3222759604&au=c4d7a5be1bd2457fa940d470f6446ef7&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-12T06:02:37+00:00",
-   "real_price": 79.99,
-   "real_old": 129.99
   }
  ],
  "tech": [
+  {
+   "id": "t648c2d8fe0c",
+   "title": "3-Port TALIX 20000mAh 140W USB-C Power Bank (2x USB-C + USB-A) + Free S&H",
+   "price": 34.99,
+   "old_price": 69.99,
+   "store": "Amazon",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20389590&pno=1386885&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=f81977eaf71411f1b1213648426d4efa&au=07fb3b9870fa4f8ca477acc4f166fa22&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20389590&pno=1386885&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=f81977eaf71411f1b1213648426d4efa&au=07fb3b9870fa4f8ca477acc4f166fa22&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/1/8/6/3/2/3/2/300x300/22914156.thumb",
+   "posted": "2026-12-13T16:44:41+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "net",
+   "cat_label": "Redes y accesorios",
+   "refurb": false,
+   "glitch": false,
+   "code": "3E25307B",
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 34.99,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20389590&pno=1386885&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=f81977eaf71411f1b1213648426d4efa&au=07fb3b9870fa4f8ca477acc4f166fa22&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
   {
    "id": "tc2d6a5b87aa",
    "title": "140W 4-Port wegear GaN USB-C Charger",
@@ -18013,8 +18043,8 @@
    "price": 4.99,
    "old_price": 9.99,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=5f1707cef71411f1822f6a8d4dad0214&au=54329757f8ab467b8802745270eb564b&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=5f1707cef71411f1822f6a8d4dad0214&au=54329757f8ab467b8802745270eb564b&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=fd24474cf71411f1b6f73648426d4efa&au=d0e2696aaa094a04b0578ae76516cea0&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=fd24474cf71411f1b6f73648426d4efa&au=d0e2696aaa094a04b0578ae76516cea0&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/2/0/3/1/1/5/0/300x300/22904283.thumb",
    "posted": "2026-12-12T14:37:31+00:00",
    "kind": "tech",
@@ -18030,7 +18060,7 @@
     {
      "store": "Amazon",
      "price": 4.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=5f1707cef71411f1822f6a8d4dad0214&au=54329757f8ab467b8802745270eb564b&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=fd24474cf71411f1b6f73648426d4efa&au=d0e2696aaa094a04b0578ae76516cea0&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -19102,8 +19132,8 @@
    "price": 2.73,
    "old_price": 9.48,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=6011a8c8f71411f1b4c21a0b3e6a8d7d&au=b4591ab5be3c42e4a064086f6bc2d592&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=6011a8c8f71411f1b4c21a0b3e6a8d7d&au=b4591ab5be3c42e4a064086f6bc2d592&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=fe251b12f71411f194a16eed4d950009&au=67cf0237a9c44ee18fe1d64dba17e681&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=fe251b12f71411f194a16eed4d950009&au=67cf0237a9c44ee18fe1d64dba17e681&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22898115.thumb",
    "posted": "2026-12-11T22:15:24+00:00",
    "kind": "tech",
@@ -19119,7 +19149,7 @@
     {
      "store": "Amazon",
      "price": 2.73,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=6011a8c8f71411f1b4c21a0b3e6a8d7d&au=b4591ab5be3c42e4a064086f6bc2d592&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=fe251b12f71411f194a16eed4d950009&au=67cf0237a9c44ee18fe1d64dba17e681&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -19257,34 +19287,7 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Adorama&sdtid=20476746&pno=1386027&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=c9501786f5aa11f1ba494a16e2d17767&au=eaa9cef93664482e9a605e2dbb61b3b0&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
-  },
-  {
-   "id": "tccbb7a1d349",
-   "title": "GIGABYTE - G27Q20 - 27\" SuperSpeed IPS Gaming Monitor",
-   "price": 149.99,
-   "old_price": 219.99,
-   "store": "Newegg",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Newegg&sdtid=20517957&tid=20517957&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=27b3c1d4f68611f1b46e9a347cd83c20&au=2a130e89b7584cf5a3280db45ef04d7d&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Newegg&sdtid=20517957&tid=20517957&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=27b3c1d4f68611f1b46e9a347cd83c20&au=2a130e89b7584cf5a3280db45ef04d7d&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/22897401.thumb",
-   "posted": "2026-12-11T21:19:32+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "monitor",
-   "cat_label": "Monitores",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Newegg",
-     "price": 149.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Newegg&sdtid=20517957&tid=20517957&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=27b3c1d4f68611f1b46e9a347cd83c20&au=2a130e89b7584cf5a3280db45ef04d7d&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
   }
  ],
- "updated": "2026-12-13T16:44:23+00:00"
+ "updated": "2026-12-13T16:48:49+00:00"
 }
