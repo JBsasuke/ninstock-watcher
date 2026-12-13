@@ -1233,7 +1233,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20523438&tid=20523438&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=16ca9f3ef6b111f1bc3dce6332ec775d&au=b62eca2bab7f4666931c45b074fce06e&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-13T04:53:08+00:00",
+   "checked_at": "2026-12-13T10:57:08+00:00",
    "real_price": 34.99,
    "real_old": 59.99,
    "category_ok": true
@@ -2691,7 +2691,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20516568&tid=20516568&prop=diavail-true%7Cdincp-0%7Cdinpd-15%7Cdipgavail-true&pv=fce11542f58111f180672a7a29b9bd0a&au=ee12280d104446238dea630bd5a0cdd0&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-13T04:53:09+00:00",
+   "checked_at": "2026-12-13T10:57:10+00:00",
    "real_price": 92.49,
    "real_old": 149.99,
    "category_ok": false
@@ -3211,7 +3211,7 @@
    "category_ok": true
   }
  ],
- "deku_checked": "2026-12-13T09:55:28+00:00",
+ "deku_checked": "2026-12-13T10:57:11+00:00",
  "deals": [
   {
    "id": "646eddcb098e",
@@ -4322,19 +4322,19 @@
      "url": "https://www.amazon.com/dp/B0H3ZNQTZN"
     },
     {
-     "store": "Best Buy",
-     "price": 39.99,
-     "url": "https://www.bestbuy.com/site/6681499.p?skuId=6681499"
-    },
-    {
      "store": "Target",
-     "price": 39.99,
+     "price": 29.99,
      "url": "https://www.target.com/p/-/A-1011912905"
     },
     {
      "store": "GameStop",
-     "price": 49.99,
+     "price": 39.99,
      "url": "https://www.gamestop.com/products/disney-pixar-toy-story-retro-roundup-plus-toy-story-3-complete-edition-double-pack/447437.html"
+    },
+    {
+     "store": "Best Buy",
+     "price": 39.99,
+     "url": "https://www.bestbuy.com/site/6681499.p?skuId=6681499"
     }
    ],
    "image": "https://cdn.dekudeals.com/images/57d0880ea83deff73c6d784d88dac36ae5cf4a46/w540.jpg",
@@ -4401,26 +4401,26 @@
   {
    "id": "395ee8c8db76",
    "title": "Hello Kitty Island Adventure: Friendship Bundle (Nintendo Switch 2)",
-   "price": 59.99,
-   "old_price": null,
+   "price": 49.99,
+   "old_price": 59.99,
    "store": "Amazon",
    "store_url": "https://www.amazon.com/dp/B0HDDDDSRG",
    "url": "https://www.amazon.com/dp/B0HDDDDSRG",
    "offers": [
     {
      "store": "Amazon",
-     "price": 59.99,
+     "price": 49.99,
      "url": "https://www.amazon.com/dp/B0HDDDDSRG"
+    },
+    {
+     "store": "Target",
+     "price": 49.99,
+     "url": "https://www.target.com/p/-/A-1012856125"
     },
     {
      "store": "Best Buy",
      "price": 59.99,
      "url": "https://www.bestbuy.com/site/6687871.p?skuId=6687871"
-    },
-    {
-     "store": "Target",
-     "price": 59.99,
-     "url": "https://www.target.com/p/-/A-1012856125"
     },
     {
      "store": "Walmart",
@@ -5195,7 +5195,7 @@
    "release_date": null,
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-13T04:49:25+00:00",
+   "offers_checked": "2026-12-13T10:57:28+00:00",
    "first_seen": "2026-12-09T19:48:48+00:00",
    "publisher": "Firenut Consulting",
    "digital": null,
@@ -5431,9 +5431,14 @@
      "store": "Best Buy",
      "price": 69.99,
      "url": "https://www.bestbuy.com/site/6699493.p?skuId=6699493"
+    },
+    {
+     "store": "GameStop",
+     "price": 69.99,
+     "url": "https://www.gamestop.com/products/injustice-3/455440.html"
     }
    ],
-   "offers_checked": "2026-12-13T04:49:25+00:00",
+   "offers_checked": "2026-12-13T10:57:28+00:00",
    "first_seen": "2026-12-11T21:33:22+00:00",
    "publisher": "WB Games",
    "digital": {
@@ -5855,7 +5860,7 @@
      "url": "https://www.bestbuy.com/site/6699420.p?skuId=6699420"
     }
    ],
-   "offers_checked": "2026-12-13T04:49:25+00:00",
+   "offers_checked": "2026-12-13T10:57:28+00:00",
    "first_seen": "2026-12-09T19:48:48+00:00",
    "digital": null,
    "game_key": true,
@@ -8585,7 +8590,7 @@
    "release_date": "2026-10-22",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-13T04:49:25+00:00",
+   "offers_checked": "2026-12-13T10:57:28+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "SNK",
    "digital": {
@@ -8632,7 +8637,7 @@
      "url": "https://www.target.com/p/-/A-1013040982"
     }
    ],
-   "offers_checked": "2026-12-13T04:49:25+00:00",
+   "offers_checked": "2026-12-13T10:57:28+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "WB Games",
    "digital": {
@@ -8653,7 +8658,7 @@
    "release_date": "2026-10-16",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-13T04:49:25+00:00",
+   "offers_checked": "2026-12-13T10:57:28+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "CAPCOM",
    "digital": {
@@ -8674,7 +8679,7 @@
    "release_date": "2026-10-16",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-13T04:49:25+00:00",
+   "offers_checked": "2026-12-13T10:57:28+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "CAPCOM",
    "digital": {
@@ -8701,7 +8706,7 @@
      "url": "https://www.amazon.com/dp/B0H9S5XW3H"
     }
    ],
-   "offers_checked": "2026-12-13T04:49:25+00:00",
+   "offers_checked": "2026-12-13T10:57:28+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Bandai Namco Entertainment",
    "digital": {
@@ -8722,7 +8727,7 @@
    "release_date": "2026-10-16",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-13T04:49:25+00:00",
+   "offers_checked": "2026-12-13T10:57:28+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "(株)カプコン",
    "digital": null,
@@ -8740,7 +8745,7 @@
    "release_date": "2026-10-16",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-13T04:49:25+00:00",
+   "offers_checked": "2026-12-13T10:57:28+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "CAPCOM",
    "digital": {
@@ -8762,6 +8767,11 @@
    "collector": false,
    "offers": [
     {
+     "store": "Best Buy",
+     "price": 19.99,
+     "url": "https://www.bestbuy.com/site/6692788.p?skuId=6692788"
+    },
+    {
      "store": "Amazon",
      "price": 22.39,
      "url": "https://www.amazon.com/dp/B0HK5X9NGM"
@@ -8777,17 +8787,12 @@
      "url": "https://www.target.com/p/-/A-1012938572"
     },
     {
-     "store": "Best Buy",
-     "price": 39.99,
-     "url": "https://www.bestbuy.com/site/6692788.p?skuId=6692788"
-    },
-    {
      "store": "GameStop",
      "price": 39.99,
      "url": "https://www.gamestop.com/products/rudolph-the-red-nosed-reindeer-holiday-play-edition/452471.html"
     }
    ],
-   "offers_checked": "2026-12-13T04:49:25+00:00",
+   "offers_checked": "2026-12-13T10:57:28+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Game Mill",
    "digital": {
@@ -8814,22 +8819,22 @@
      "url": "https://www.amazon.com/dp/B0H3ZNQTZN"
     },
     {
-     "store": "Best Buy",
-     "price": 39.99,
-     "url": "https://www.bestbuy.com/site/6681499.p?skuId=6681499"
-    },
-    {
      "store": "Target",
-     "price": 39.99,
+     "price": 29.99,
      "url": "https://www.target.com/p/-/A-1011912905"
     },
     {
      "store": "GameStop",
-     "price": 49.99,
+     "price": 39.99,
      "url": "https://www.gamestop.com/products/disney-pixar-toy-story-retro-roundup-plus-toy-story-3-complete-edition-double-pack/447437.html"
+    },
+    {
+     "store": "Best Buy",
+     "price": 39.99,
+     "url": "https://www.bestbuy.com/site/6681499.p?skuId=6681499"
     }
    ],
-   "offers_checked": "2026-12-13T04:49:25+00:00",
+   "offers_checked": "2026-12-13T10:57:28+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Atari",
    "digital": {
@@ -8875,7 +8880,7 @@
      "url": "https://www.walmart.com/ip/20191302863"
     }
    ],
-   "offers_checked": "2026-12-13T04:49:25+00:00",
+   "offers_checked": "2026-12-13T10:57:28+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Natsume",
    "digital": {
@@ -8897,18 +8902,18 @@
    "offers": [
     {
      "store": "Amazon",
-     "price": 59.99,
+     "price": 49.99,
      "url": "https://www.amazon.com/dp/B0HDDDDSRG"
+    },
+    {
+     "store": "Target",
+     "price": 49.99,
+     "url": "https://www.target.com/p/-/A-1012856125"
     },
     {
      "store": "Best Buy",
      "price": 59.99,
      "url": "https://www.bestbuy.com/site/6687871.p?skuId=6687871"
-    },
-    {
-     "store": "Target",
-     "price": 59.99,
-     "url": "https://www.target.com/p/-/A-1012856125"
     },
     {
      "store": "Walmart",
@@ -8921,7 +8926,7 @@
      "url": "https://www.gamestop.com/products/hello-kitty-island-adventure-friendship-bundle/449955.html"
     }
    ],
-   "offers_checked": "2026-12-13T04:49:25+00:00",
+   "offers_checked": "2026-12-13T10:57:28+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -8937,6 +8942,16 @@
    "release_date": "2026-10-15",
    "collector": false,
    "offers": [
+    {
+     "store": "Target",
+     "price": 19.99,
+     "url": "https://www.target.com/p/-/A-1010809630"
+    },
+    {
+     "store": "GameStop",
+     "price": 29.99,
+     "url": "https://www.gamestop.com/products/blueys-happy-snaps/444517.html"
+    },
     {
      "store": "Woot",
      "price": 33.99,
@@ -8956,19 +8971,9 @@
      "store": "Best Buy",
      "price": 39.99,
      "url": "https://www.bestbuy.com/site/6675495.p?skuId=6675495"
-    },
-    {
-     "store": "GameStop",
-     "price": 39.99,
-     "url": "https://www.gamestop.com/products/blueys-happy-snaps/444517.html"
-    },
-    {
-     "store": "Target",
-     "price": 39.99,
-     "url": "https://www.target.com/p/-/A-1010809630"
     }
    ],
-   "offers_checked": "2026-12-13T04:49:25+00:00",
+   "offers_checked": "2026-12-13T10:57:28+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Gameloft",
    "digital": {
@@ -8991,7 +8996,7 @@
    "offers": [
     {
      "store": "Amazon",
-     "price": 39.99,
+     "price": 34.99,
      "url": "https://www.amazon.com/dp/B0H8ZY557G"
     },
     {
@@ -9010,7 +9015,7 @@
      "url": "https://www.walmart.com/ip/20659203331"
     }
    ],
-   "offers_checked": "2026-12-13T04:49:25+00:00",
+   "offers_checked": "2026-12-13T10:57:28+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "PQube",
    "digital": {
@@ -9037,19 +9042,19 @@
      "url": "https://www.walmart.com/ip/1760590933"
     },
     {
+     "store": "Amazon",
+     "price": 29.99,
+     "url": "https://www.amazon.com/dp/B0HJ9ZT2FF"
+    },
+    {
      "store": "Best Buy",
      "price": 29.99,
      "url": "https://www.bestbuy.com/site/6691899.p?skuId=6691899"
     },
     {
-     "store": "Amazon",
-     "price": 36.99,
-     "url": "https://www.amazon.com/dp/B0BFJKFFKR"
-    },
-    {
      "store": "Target",
-     "price": 36.99,
-     "url": "https://www.target.com/p/-/A-87255962"
+     "price": 29.99,
+     "url": "https://www.target.com/p/-/A-1013006764"
     },
     {
      "store": "GameStop",
@@ -9057,7 +9062,7 @@
      "url": "https://www.gamestop.com/products/it-takes-two/451792.html"
     }
    ],
-   "offers_checked": "2026-12-13T04:49:25+00:00",
+   "offers_checked": "2026-12-13T10:57:28+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Electronic Arts",
    "digital": {
@@ -9084,11 +9089,11 @@
      "url": "https://www.amazon.com/dp/B0GWB28TPR"
     }
    ],
-   "offers_checked": "2026-12-13T04:49:25+00:00",
+   "offers_checked": "2026-12-13T10:57:28+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Gameloft",
    "digital": {
-    "price": 38.49,
+    "price": 54.99,
     "url": "https://www.nintendo.com/us/store/products/blueys-happy-snaps-deluxe-edition-switch-2/"
    },
    "game_key": true,
@@ -9107,11 +9112,11 @@
    "offers": [
     {
      "store": "Target",
-     "price": 49.99,
+     "price": 29.99,
      "url": "https://www.target.com/p/-/A-1011689708"
     }
    ],
-   "offers_checked": "2026-12-13T04:49:25+00:00",
+   "offers_checked": "2026-12-13T10:57:28+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "digital": null,
    "game_key": true,
@@ -9139,7 +9144,7 @@
      "url": "https://www.target.com/p/-/A-1011165391"
     }
    ],
-   "offers_checked": "2026-12-13T04:49:25+00:00",
+   "offers_checked": "2026-12-13T10:57:28+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Game Source Entertainment",
    "digital": {
@@ -9166,11 +9171,11 @@
     },
     {
      "store": "Amazon",
-     "price": 34.99,
-     "url": "https://www.amazon.com/dp/B0GLHWW4GS"
+     "price": 69.99,
+     "url": "https://www.amazon.com/dp/B0HN24W9X8"
     }
    ],
-   "offers_checked": "2026-12-13T04:49:25+00:00",
+   "offers_checked": "2026-12-13T10:57:28+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Silver Lining Interactive",
    "digital": {
@@ -9217,7 +9222,7 @@
      "url": "https://www.walmart.com/ip/21254752741"
     }
    ],
-   "offers_checked": "2026-12-13T04:49:25+00:00",
+   "offers_checked": "2026-12-13T10:57:28+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Arc Games",
    "digital": {
@@ -9248,7 +9253,7 @@
      "url": "https://www.gamestop.com/products/dave-the-diver-complete-edition/444293.html"
     }
    ],
-   "offers_checked": "2026-12-13T04:49:25+00:00",
+   "offers_checked": "2026-12-13T10:57:28+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -9264,7 +9269,7 @@
    "release_date": "2026-10-01",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-13T04:49:25+00:00",
+   "offers_checked": "2026-12-13T10:57:28+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Sting",
    "digital": {
@@ -9305,7 +9310,7 @@
      "url": "https://www.walmart.com/ip/21556720768"
     }
    ],
-   "offers_checked": "2026-12-13T04:49:25+00:00",
+   "offers_checked": "2026-12-13T10:57:28+00:00",
    "first_seen": "2026-11-30T19:21:40+00:00",
    "publisher": "Something We Made",
    "digital": {
@@ -12319,8 +12324,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20522286&tid=20522286&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=712ea4def6e311f1babd8640b0dba5d3&au=3e4721cd10244b0bb6ef84d9d982f6ad&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-13T10:53:34+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20522286&tid=20522286&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=3be68e62f6e411f199b476c52ae2e5f8&au=34ac440e10074113aabff33b1a9445d3&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-13T10:59:15+00:00",
    "real_price": 4.97,
    "real_old": 9.97
   },
@@ -12356,7 +12361,7 @@
    "prio": 7,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/19959900540",
-   "checked_at": "2026-12-13T10:53:36+00:00",
+   "checked_at": "2026-12-13T10:59:17+00:00",
    "real_price": 4.99,
    "real_old": 15.98
   },
@@ -12374,7 +12379,7 @@
    "prio": 7,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/19959900540",
-   "checked_at": "2026-12-13T10:53:38+00:00",
+   "checked_at": "2026-12-13T10:59:19+00:00",
    "real_price": 4.99,
    "real_old": 15.98
   },
@@ -12813,8 +12818,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20521794&tid=20521794&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=747dd114f6e311f1a03176c52ae2e5f8&au=727cfe8ae4204d3bbf656b1465321c42&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-13T10:53:40+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20521794&tid=20521794&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=3fc4c4f4f6e411f1b0a9263ef4e9cfdf&au=d9808cfb588a43fe8ba6897a339fdfac&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-13T10:59:21+00:00",
    "real_price": 1.98,
    "real_old": 12.99
   },
@@ -13376,8 +13381,8 @@
    "code": "A5LTU9QB",
    "code_until": null,
    "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=7598bcd0f6e311f1b5b2f61f8d8cfb1d&au=0b9e01ca4bf14d359e6d491d88ee609d&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-13T10:53:42+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=40ba4848f6e411f194e0c2298e385f9a&au=a95aa957667049fda076819ea21850d0&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-13T10:59:22+00:00",
    "real_price": 4.99,
    "real_old": 9.99
   },
@@ -14611,8 +14616,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=769d6676f6e311f1b36c2ef8bb7ef9d5&au=7791f518976c4fc49bcd58a5bcfcafc2&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-13T10:53:44+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=41cdb350f6e411f1b54c2e5504083858&au=e2740b6d48eb4cc69eac18519c47835a&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-13T10:59:24+00:00",
    "real_price": 2.73,
    "real_old": 9.48
   },
@@ -17676,8 +17681,8 @@
    "price": 4.99,
    "old_price": 9.99,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=7598bcd0f6e311f1b5b2f61f8d8cfb1d&au=0b9e01ca4bf14d359e6d491d88ee609d&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=7598bcd0f6e311f1b5b2f61f8d8cfb1d&au=0b9e01ca4bf14d359e6d491d88ee609d&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=40ba4848f6e411f194e0c2298e385f9a&au=a95aa957667049fda076819ea21850d0&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=40ba4848f6e411f194e0c2298e385f9a&au=a95aa957667049fda076819ea21850d0&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/2/0/3/1/1/5/0/300x300/22904283.thumb",
    "posted": "2026-12-12T14:37:31+00:00",
    "kind": "tech",
@@ -17693,7 +17698,7 @@
     {
      "store": "Amazon",
      "price": 4.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=7598bcd0f6e311f1b5b2f61f8d8cfb1d&au=0b9e01ca4bf14d359e6d491d88ee609d&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=40ba4848f6e411f194e0c2298e385f9a&au=a95aa957667049fda076819ea21850d0&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18765,8 +18770,8 @@
    "price": 2.73,
    "old_price": 9.48,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=769d6676f6e311f1b36c2ef8bb7ef9d5&au=7791f518976c4fc49bcd58a5bcfcafc2&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=769d6676f6e311f1b36c2ef8bb7ef9d5&au=7791f518976c4fc49bcd58a5bcfcafc2&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=41cdb350f6e411f1b54c2e5504083858&au=e2740b6d48eb4cc69eac18519c47835a&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=41cdb350f6e411f1b54c2e5504083858&au=e2740b6d48eb4cc69eac18519c47835a&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22898115.thumb",
    "posted": "2026-12-11T22:15:24+00:00",
    "kind": "tech",
@@ -18782,7 +18787,7 @@
     {
      "store": "Amazon",
      "price": 2.73,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=769d6676f6e311f1b36c2ef8bb7ef9d5&au=7791f518976c4fc49bcd58a5bcfcafc2&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20518227&tid=20518227&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=41cdb350f6e411f1b54c2e5504083858&au=e2740b6d48eb4cc69eac18519c47835a&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -19192,5 +19197,5 @@
    ]
   }
  ],
- "updated": "2026-12-13T10:54:19+00:00"
+ "updated": "2026-12-13T10:59:59+00:00"
 }
