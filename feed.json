@@ -882,7 +882,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20524893&pno=1386897&prop=diavail-true%7Cdincp-1%7Cdinpd-4%7Cdipgavail-true&pv=6d26314cf71d11f197a032555783a8ea&au=7e47a6a4a8614d21834b2eda84022f14&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-14T05:50:18+00:00",
+   "checked_at": "2026-12-14T11:50:23+00:00",
    "real_price": 34.99,
    "real_old": 69.99,
    "category_ok": true
@@ -3167,13 +3167,13 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20523759&tid=20523759&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=7551749af6b811f186663e468cf3b994&au=4a0390ba87f04a7c9e1dd58ece05c495&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-14T05:50:20+00:00",
+   "checked_at": "2026-12-14T11:50:25+00:00",
    "real_price": 29.83,
    "real_old": 49.94,
    "category_ok": true
   }
  ],
- "deku_checked": "2026-12-14T10:48:43+00:00",
+ "deku_checked": "2026-12-14T11:50:26+00:00",
  "deals": [
   {
    "id": "d114678d4305",
@@ -4334,6 +4334,11 @@
      "url": "https://www.amazon.com/dp/B0H3ZNQTZN"
     },
     {
+     "store": "Best Buy",
+     "price": 29.99,
+     "url": "https://www.bestbuy.com/site/6681499.p?skuId=6681499"
+    },
+    {
      "store": "Target",
      "price": 29.99,
      "url": "https://www.target.com/p/-/A-1011912905"
@@ -4342,11 +4347,6 @@
      "store": "GameStop",
      "price": 39.99,
      "url": "https://www.gamestop.com/products/disney-pixar-toy-story-retro-roundup-plus-toy-story-3-complete-edition-double-pack/447437.html"
-    },
-    {
-     "store": "Best Buy",
-     "price": 39.99,
-     "url": "https://www.bestbuy.com/site/6681499.p?skuId=6681499"
     }
    ],
    "image": "https://cdn.dekudeals.com/images/57d0880ea83deff73c6d784d88dac36ae5cf4a46/w540.jpg",
@@ -4377,14 +4377,14 @@
      "url": "https://www.amazon.com/dp/B0HH8GZ5FB"
     },
     {
-     "store": "Best Buy",
-     "price": 46.99,
-     "url": "https://www.bestbuy.com/site/6678761.p?skuId=6678761"
-    },
-    {
      "store": "Target",
      "price": 46.99,
      "url": "https://www.target.com/p/-/A-1011296668"
+    },
+    {
+     "store": "Best Buy",
+     "price": 49.99,
+     "url": "https://www.bestbuy.com/site/6678761.p?skuId=6678761"
     },
     {
      "store": "GameStop",
@@ -5207,7 +5207,7 @@
    "release_date": null,
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-14T05:37:17+00:00",
+   "offers_checked": "2026-12-14T11:50:43+00:00",
    "first_seen": "2026-12-09T19:48:48+00:00",
    "publisher": "Firenut Consulting",
    "digital": null,
@@ -5450,7 +5450,7 @@
      "url": "https://www.gamestop.com/products/injustice-3/455440.html"
     }
    ],
-   "offers_checked": "2026-12-14T05:37:17+00:00",
+   "offers_checked": "2026-12-14T11:50:43+00:00",
    "first_seen": "2026-12-11T21:33:22+00:00",
    "publisher": "WB Games",
    "digital": {
@@ -5887,7 +5887,7 @@
      "url": "https://www.bestbuy.com/site/6699420.p?skuId=6699420"
     }
    ],
-   "offers_checked": "2026-12-14T05:37:17+00:00",
+   "offers_checked": "2026-12-14T11:50:43+00:00",
    "first_seen": "2026-12-09T19:48:48+00:00",
    "digital": null,
    "game_key": true,
@@ -8565,7 +8565,7 @@
    "release_date": "2026-10-22",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-14T05:37:17+00:00",
+   "offers_checked": "2026-12-14T11:50:43+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "SNK",
    "digital": {
@@ -8612,7 +8612,7 @@
      "url": "https://www.target.com/p/-/A-1013040982"
     }
    ],
-   "offers_checked": "2026-12-14T05:37:17+00:00",
+   "offers_checked": "2026-12-14T11:50:43+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "WB Games",
    "digital": {
@@ -8633,7 +8633,7 @@
    "release_date": "2026-10-16",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-14T05:37:17+00:00",
+   "offers_checked": "2026-12-14T11:50:43+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "CAPCOM",
    "digital": {
@@ -8654,7 +8654,7 @@
    "release_date": "2026-10-16",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-14T05:37:17+00:00",
+   "offers_checked": "2026-12-14T11:50:43+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "CAPCOM",
    "digital": {
@@ -8681,7 +8681,7 @@
      "url": "https://www.amazon.com/dp/B0H9S5XW3H"
     }
    ],
-   "offers_checked": "2026-12-14T05:37:17+00:00",
+   "offers_checked": "2026-12-14T11:50:43+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Bandai Namco Entertainment",
    "digital": {
@@ -8702,7 +8702,7 @@
    "release_date": "2026-10-16",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-14T05:37:17+00:00",
+   "offers_checked": "2026-12-14T11:50:43+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "(株)カプコン",
    "digital": null,
@@ -8720,7 +8720,7 @@
    "release_date": "2026-10-16",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-14T05:37:17+00:00",
+   "offers_checked": "2026-12-14T11:50:43+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "CAPCOM",
    "digital": {
@@ -8767,7 +8767,7 @@
      "url": "https://www.gamestop.com/products/rudolph-the-red-nosed-reindeer-holiday-play-edition/452471.html"
     }
    ],
-   "offers_checked": "2026-12-14T05:37:17+00:00",
+   "offers_checked": "2026-12-14T11:50:43+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Game Mill",
    "digital": {
@@ -8794,6 +8794,11 @@
      "url": "https://www.amazon.com/dp/B0H3ZNQTZN"
     },
     {
+     "store": "Best Buy",
+     "price": 29.99,
+     "url": "https://www.bestbuy.com/site/6681499.p?skuId=6681499"
+    },
+    {
      "store": "Target",
      "price": 29.99,
      "url": "https://www.target.com/p/-/A-1011912905"
@@ -8802,14 +8807,9 @@
      "store": "GameStop",
      "price": 39.99,
      "url": "https://www.gamestop.com/products/disney-pixar-toy-story-retro-roundup-plus-toy-story-3-complete-edition-double-pack/447437.html"
-    },
-    {
-     "store": "Best Buy",
-     "price": 39.99,
-     "url": "https://www.bestbuy.com/site/6681499.p?skuId=6681499"
     }
    ],
-   "offers_checked": "2026-12-14T05:37:17+00:00",
+   "offers_checked": "2026-12-14T11:50:43+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Atari",
    "digital": {
@@ -8835,14 +8835,14 @@
      "url": "https://www.amazon.com/dp/B0HH8GZ5FB"
     },
     {
-     "store": "Best Buy",
-     "price": 46.99,
-     "url": "https://www.bestbuy.com/site/6678761.p?skuId=6678761"
-    },
-    {
      "store": "Target",
      "price": 46.99,
      "url": "https://www.target.com/p/-/A-1011296668"
+    },
+    {
+     "store": "Best Buy",
+     "price": 49.99,
+     "url": "https://www.bestbuy.com/site/6678761.p?skuId=6678761"
     },
     {
      "store": "GameStop",
@@ -8855,7 +8855,7 @@
      "url": "https://www.walmart.com/ip/20191302863"
     }
    ],
-   "offers_checked": "2026-12-14T05:37:17+00:00",
+   "offers_checked": "2026-12-14T11:50:43+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Natsume",
    "digital": {
@@ -8896,7 +8896,7 @@
      "url": "https://www.walmart.com/ip/20765511993"
     }
    ],
-   "offers_checked": "2026-12-14T05:37:17+00:00",
+   "offers_checked": "2026-12-14T11:50:43+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -8912,6 +8912,11 @@
    "release_date": "2026-10-15",
    "collector": false,
    "offers": [
+    {
+     "store": "Best Buy",
+     "price": 19.99,
+     "url": "https://www.bestbuy.com/site/6675495.p?skuId=6675495"
+    },
     {
      "store": "Target",
      "price": 19.99,
@@ -8931,14 +8936,9 @@
      "store": "Walmart",
      "price": 39.88,
      "url": "https://www.walmart.com/ip/19921109812"
-    },
-    {
-     "store": "Best Buy",
-     "price": 39.99,
-     "url": "https://www.bestbuy.com/site/6675495.p?skuId=6675495"
     }
    ],
-   "offers_checked": "2026-12-14T05:37:17+00:00",
+   "offers_checked": "2026-12-14T11:50:43+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Gameloft",
    "digital": {
@@ -8965,14 +8965,14 @@
      "url": "https://www.amazon.com/dp/B0H8ZY557G"
     },
     {
+     "store": "Target",
+     "price": 34.99,
+     "url": "https://www.target.com/p/-/A-1012616003"
+    },
+    {
      "store": "Best Buy",
      "price": 39.99,
      "url": "https://www.bestbuy.com/site/6686949.p?skuId=6686949"
-    },
-    {
-     "store": "Target",
-     "price": 39.99,
-     "url": "https://www.target.com/p/-/A-1012616003"
     },
     {
      "store": "Walmart",
@@ -8980,7 +8980,7 @@
      "url": "https://www.walmart.com/ip/20659203331"
     }
    ],
-   "offers_checked": "2026-12-14T05:37:17+00:00",
+   "offers_checked": "2026-12-14T11:50:43+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "PQube",
    "digital": {
@@ -9023,11 +9023,11 @@
     },
     {
      "store": "Amazon",
-     "price": 41.88,
+     "price": 41.82,
      "url": "https://www.amazon.com/dp/B0HJ6HJK6V"
     }
    ],
-   "offers_checked": "2026-12-14T05:37:17+00:00",
+   "offers_checked": "2026-12-14T11:50:43+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Electronic Arts",
    "digital": {
@@ -9054,7 +9054,7 @@
      "url": "https://www.amazon.com/dp/B0GWB28TPR"
     }
    ],
-   "offers_checked": "2026-12-14T05:37:17+00:00",
+   "offers_checked": "2026-12-14T11:50:43+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Gameloft",
    "digital": {
@@ -9081,7 +9081,7 @@
      "url": "https://www.target.com/p/-/A-1011689708"
     }
    ],
-   "offers_checked": "2026-12-14T05:37:17+00:00",
+   "offers_checked": "2026-12-14T11:50:43+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "digital": null,
    "game_key": true,
@@ -9109,7 +9109,7 @@
      "url": "https://www.target.com/p/-/A-1011165391"
     }
    ],
-   "offers_checked": "2026-12-14T05:37:17+00:00",
+   "offers_checked": "2026-12-14T11:50:43+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Game Source Entertainment",
    "digital": {
@@ -9155,7 +9155,7 @@
      "url": "https://www.walmart.com/ip/21254752741"
     }
    ],
-   "offers_checked": "2026-12-14T05:37:17+00:00",
+   "offers_checked": "2026-12-14T11:50:43+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Arc Games",
    "digital": {
@@ -9186,7 +9186,7 @@
      "url": "https://www.gamestop.com/products/dave-the-diver-complete-edition/444293.html"
     }
    ],
-   "offers_checked": "2026-12-14T05:37:17+00:00",
+   "offers_checked": "2026-12-14T11:50:43+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "digital": null,
    "nintendo": false
@@ -9202,7 +9202,7 @@
    "release_date": "2026-10-01",
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-14T05:37:17+00:00",
+   "offers_checked": "2026-12-14T11:50:43+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "Sting",
    "digital": {
@@ -9243,7 +9243,7 @@
      "url": "https://www.walmart.com/ip/21556720768"
     }
    ],
-   "offers_checked": "2026-12-14T05:37:17+00:00",
+   "offers_checked": "2026-12-14T11:50:43+00:00",
    "first_seen": "2026-11-30T19:21:40+00:00",
    "publisher": "Something We Made",
    "digital": {
@@ -9366,7 +9366,7 @@
      "url": "https://www.target.com/p/-/A-95296384"
     }
    ],
-   "offers_checked": "2026-12-14T05:37:17+00:00",
+   "offers_checked": "2026-12-14T11:50:43+00:00",
    "first_seen": "2026-11-29T18:48:14+00:00",
    "publisher": "GungHo America",
    "digital": {
@@ -10231,7 +10231,7 @@
    "title": "Yoshi and the Mysterious Book",
    "url": "https://www.dekudeals.com/items/yoshi-and-the-mysterious-book",
    "image": "https://cdn.dekudeals.com/images/f072a1a63dfdd2239abc451afc700c370ee49923/w540.jpg?c=392.0.1226.2000",
-   "price": 69.0,
+   "price": 68.48,
    "old_price": null,
    "release": "May 21, 2026",
    "release_date": "2026-05-21",
@@ -11351,6 +11351,24 @@
  ],
  "raw_tech": [
   {
+   "id": "t20c97997fa5",
+   "title": "85\" Insignia QF Series QLED 4K UHD 60Hz Smart Fire TV (2026 Model) $550 + Free S&H",
+   "price": 549.99,
+   "old_price": 1099.99,
+   "store": "Best Buy",
+   "url": "https://slickdeals.net/f/20527014-85-insignia-qf-series-qled-4k-uhd-60hz-smart-fire-tv-549-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/8/6/6/3/0/300x300/22922502.thumb",
+   "posted": "2026-12-14T11:49:46+00:00",
+   "cat": "tv",
+   "cat_label": "Televisores",
+   "prio": 3,
+   "refurb": false,
+   "checked_at": "2026-12-14T11:52:29+00:00",
+   "real_price": 549.99,
+   "real_old": 1099.99,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20527014&pno=1387362&prop=diavail-true%7Cdincp-0%7Cdinpd-7%7Cdipgavail-true&pv=d6bfe4c6f7b411f187f5b626a43fe6cb&au=f05c244a13f040699fa9053a4afa2686&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "t4fd865af406",
    "title": "15.6\" AOC 16T20 FHD 60Hz IPS Portable Monitor $50 + Free S&H",
    "price": 49.99,
@@ -11459,6 +11477,24 @@
    "checked_at": "2026-12-14T08:03:40+00:00",
    "real_price": 19.99,
    "real_old": 69.99
+  },
+  {
+   "id": "ta4a6489c2c7",
+   "title": "8-in-1 Instant Pot Dual Action Multi-Cooker w/ 4-Qt & 2-Qt Pots (Sea Salt) $69.99 or Less + Free Shipping",
+   "price": 69.99,
+   "old_price": 169.99,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20528415-8-in-1-instant-pot-dual-action-multi-cooker-w-4-qt-2-qt-pots-sea-salt-69-99-or-less-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/4/0/4/0/3/4/4/300x300/22920198.thumb",
+   "posted": "2026-12-14T07:51:30+00:00",
+   "cat": "home",
+   "cat_label": "Hogar",
+   "prio": 20,
+   "refurb": false,
+   "checked_at": "2026-12-14T11:52:31+00:00",
+   "real_price": 69.99,
+   "real_old": 169.99,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20528415&tid=20528415&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=d7b28456f7b411f1811d1ebb41d3966f&au=a731930a34824e4eb7555a8bc3407303&action_source=Deal+Details+-+Sticky+Bar+CTA"
   },
   {
    "id": "t038a1f2d0c1",
@@ -12850,8 +12886,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20521794&pno=1386894&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=0bc8f848f7b411f1ab5e7a3f4a2a026c&au=e1a0ae09e7494ff2b5262da0cab26833&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-14T11:46:49+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20521794&pno=1386894&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=d8bc6c9af7b411f1a0ee42fd365d9ad5&au=77fe0836e468475ca225b1619bc24d18&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-14T11:52:33+00:00",
    "real_price": 1.98,
    "real_old": 12.99
   },
@@ -13514,7 +13550,7 @@
    "prio": 7,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/20119101646",
-   "checked_at": "2026-12-14T11:46:51+00:00",
+   "checked_at": "2026-12-14T11:52:35+00:00",
    "real_price": 4.99,
    "real_old": 13.99
   },
@@ -14855,8 +14891,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20522286&tid=20522286&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=0dd6868cf7b411f1b63a1ebb41d3966f&au=79fdde2f927e4c93b996b7a619163cfc&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-14T11:46:52+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20522286&tid=20522286&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=daf001f2f7b411f1a200760e61bca248&au=00a5f003d67e43838fd5b06c09d64c9b&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-14T11:52:37+00:00",
    "real_price": 4.97,
    "real_old": 9.97
   },
@@ -14892,7 +14928,7 @@
    "prio": 7,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/19959900540",
-   "checked_at": "2026-12-14T11:46:54+00:00",
+   "checked_at": "2026-12-14T11:52:39+00:00",
    "real_price": 4.99,
    "real_old": 15.98
   },
@@ -14910,7 +14946,7 @@
    "prio": 7,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/19959900540",
-   "checked_at": "2026-12-14T11:46:56+00:00",
+   "checked_at": "2026-12-14T11:52:40+00:00",
    "real_price": 4.99,
    "real_old": 15.98
   },
@@ -15404,8 +15440,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20521794&pno=1386894&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=10f97892f7b411f1adad06ba1badd613&au=a4823daa36444a60842fedd136b00e29&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-14T11:46:58+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20521794&pno=1386894&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=de25073cf7b411f1a4214e05b57da8c2&au=e7c2f32beaf8436a88b2536b922f7f02&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-14T11:52:42+00:00",
    "real_price": 1.98,
    "real_old": 12.99
   },
@@ -15690,45 +15726,36 @@
    "checked_at": "2026-12-12T17:06:01+00:00",
    "real_price": 15.99,
    "real_old": 199.99
-  },
-  {
-   "id": "tb64eb4074ec",
-   "title": "Reespring Mason Jar Vacuum Sealer Kit Updated Version - 2 Separate Vacuum Sealers for Wide Mouth Mason Jar and Regular Mouth Mason Jars  $16.77",
-   "price": 16.77,
-   "old_price": 27.95,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20521485-reespring-mason-jar-vacuum-sealer-kit-updated-version-2-separate-vacuum-sealers-for-wide-mouth-mason-jar-and-regular-mouth-mason-jars-16-77?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/2/1/7/8/3/1/2/4/300x300/22905483.thumb",
-   "posted": "2026-12-12T16:09:22+00:00",
-   "cat": "home",
-   "cat_label": "Hogar",
-   "prio": 20,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521485&tid=20521485&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=b175c59ef78911f186876a8d4dad0214&au=c340e7e92aa84123845deb666f1bfdc4&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-14T06:43:38+00:00",
-   "real_price": 16.77,
-   "real_old": 27.95
-  },
-  {
-   "id": "t2b223a4c58f",
-   "title": "45mm Garmin Instinct 3 Outdoor GPS Smartwatch (Black) $250 + Free S&H",
-   "price": 249.99,
-   "old_price": 449.99,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20519667-garmin-instinct-3-45mm-amoled-rugged-gps-smartwatch-black-solar-249-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/1/1/4/9/0/0/1/2/300x300/22901475.thumb",
-   "posted": "2026-12-12T16:08:15+00:00",
-   "cat": "tablet",
-   "cat_label": "Tablets y teléfonos",
-   "prio": 5,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20519667&pno=1386414&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=974de442f64611f1b1ecf20a33fdeced&au=e1b0bbdba60c4071932d3c134427f173&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-12T16:10:47+00:00",
-   "real_price": 249.99,
-   "real_old": 449.99
   }
  ],
  "tech": [
+  {
+   "id": "t20c97997fa5",
+   "title": "85\" Insignia QF Series QLED 4K UHD 60Hz Smart Fire TV (2026 Model) + Free S&H",
+   "price": 549.99,
+   "old_price": 1099.99,
+   "store": "Best Buy",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20527014&pno=1387362&prop=diavail-true%7Cdincp-0%7Cdinpd-7%7Cdipgavail-true&pv=d6bfe4c6f7b411f187f5b626a43fe6cb&au=f05c244a13f040699fa9053a4afa2686&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20527014&pno=1387362&prop=diavail-true%7Cdincp-0%7Cdinpd-7%7Cdipgavail-true&pv=d6bfe4c6f7b411f187f5b626a43fe6cb&au=f05c244a13f040699fa9053a4afa2686&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/8/6/6/3/0/300x300/22922502.thumb",
+   "posted": "2026-12-14T11:49:46+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "tv",
+   "cat_label": "Televisores",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Best Buy",
+     "price": 549.99,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20527014&pno=1387362&prop=diavail-true%7Cdincp-0%7Cdinpd-7%7Cdipgavail-true&pv=d6bfe4c6f7b411f187f5b626a43fe6cb&au=f05c244a13f040699fa9053a4afa2686&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
   {
    "id": "t4fd865af406",
    "title": "15.6\" AOC 16T20 FHD 60Hz IPS Portable Monitor + Free S&H",
@@ -18831,8 +18858,8 @@
    "price": 55.0,
    "old_price": 79.0,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20514360&pno=1385784&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=11edc6d6f7b411f195657eb6bd8f0716&au=4347f34b550143c688aeeb878fafaeff&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20514360&pno=1385784&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=11edc6d6f7b411f195657eb6bd8f0716&au=4347f34b550143c688aeeb878fafaeff&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20514360&pno=1385784&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=df16cf18f7b411f18028b626a43fe6cb&au=9c5c695df5bb4669b4275dbec4f5eb66&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20514360&pno=1385784&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=df16cf18f7b411f18028b626a43fe6cb&au=9c5c695df5bb4669b4275dbec4f5eb66&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/4/0/4/0/3/4/4/300x300/22886826.thumb",
    "posted": "2026-12-12T14:13:44+00:00",
    "kind": "tech",
@@ -18848,7 +18875,7 @@
     {
      "store": "Amazon",
      "price": 55.0,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20514360&pno=1385784&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=11edc6d6f7b411f195657eb6bd8f0716&au=4347f34b550143c688aeeb878fafaeff&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20514360&pno=1385784&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=df16cf18f7b411f18028b626a43fe6cb&au=9c5c695df5bb4669b4275dbec4f5eb66&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18858,8 +18885,8 @@
    "price": 92.49,
    "old_price": 149.99,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20516568&pno=1386273&prop=diavail-true%7Cdincp-0%7Cdinpd-15%7Cdipgavail-true&pv=15649736f7b411f19aa21a0b3e6a8d7d&au=9dcd750d7b854a4fba2326ff0f02e6a6&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20516568&pno=1386273&prop=diavail-true%7Cdincp-0%7Cdinpd-15%7Cdipgavail-true&pv=15649736f7b411f19aa21a0b3e6a8d7d&au=9dcd750d7b854a4fba2326ff0f02e6a6&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20516568&pno=1386273&prop=diavail-true%7Cdincp-0%7Cdinpd-15%7Cdipgavail-true&pv=e250555af7b411f19c374e05b57da8c2&au=c867a7984b55453e98e294d7df2fbe86&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20516568&pno=1386273&prop=diavail-true%7Cdincp-0%7Cdinpd-15%7Cdipgavail-true&pv=e250555af7b411f19c374e05b57da8c2&au=c867a7984b55453e98e294d7df2fbe86&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/2/5/5/9/8/9/2/7/300x300/22893801.thumb",
    "posted": "2026-12-12T06:12:54+00:00",
    "kind": "tech",
@@ -18875,7 +18902,7 @@
     {
      "store": "Amazon",
      "price": 92.49,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20516568&pno=1386273&prop=diavail-true%7Cdincp-0%7Cdinpd-15%7Cdipgavail-true&pv=15649736f7b411f19aa21a0b3e6a8d7d&au=9dcd750d7b854a4fba2326ff0f02e6a6&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20516568&pno=1386273&prop=diavail-true%7Cdincp-0%7Cdinpd-15%7Cdipgavail-true&pv=e250555af7b411f19c374e05b57da8c2&au=c867a7984b55453e98e294d7df2fbe86&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18885,8 +18912,8 @@
    "price": 1299.99,
    "old_price": 1899.99,
    "store": "Best Buy",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20516481&pno=1386270&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=167d3272f7b411f1998442fd365d9ad5&au=bcced1db379b48cd9683a1845307b54b&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20516481&pno=1386270&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=167d3272f7b411f1998442fd365d9ad5&au=bcced1db379b48cd9683a1845307b54b&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20516481&pno=1386270&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=e3868ec6f7b411f1b8bb9ea85808ec3f&au=f3c92ddd7a8d4e17830a0d72100c46a7&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20516481&pno=1386270&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=e3868ec6f7b411f1b8bb9ea85808ec3f&au=f3c92ddd7a8d4e17830a0d72100c46a7&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/5/9/4/0/2/8/300x300/22902777.thumb",
    "posted": "2026-12-12T06:07:09+00:00",
    "kind": "tech",
@@ -18902,37 +18929,10 @@
     {
      "store": "Best Buy",
      "price": 1299.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20516481&pno=1386270&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=167d3272f7b411f1998442fd365d9ad5&au=bcced1db379b48cd9683a1845307b54b&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
-  },
-  {
-   "id": "t69aa0b41257",
-   "title": "ASUS VivoBook S16: 16\" FHD+ OLED, Intel Ultra 7 355, 16GB DDR5, 1TB SSD",
-   "price": 844.99,
-   "old_price": 1449.99,
-   "store": "Walmart",
-   "store_url": "https://www.walmart.com/ip/20075863028",
-   "url": "https://www.walmart.com/ip/20075863028",
-   "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/22902207.thumb",
-   "posted": "2026-12-12T04:43:42+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "pc",
-   "cat_label": "Computadoras",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Walmart",
-     "price": 844.99,
-     "url": "https://www.walmart.com/ip/20075863028"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20516481&pno=1386270&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=e3868ec6f7b411f1b8bb9ea85808ec3f&au=f3c92ddd7a8d4e17830a0d72100c46a7&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   }
  ],
- "updated": "2026-12-14T11:47:33+00:00"
+ "updated": "2026-12-14T11:53:15+00:00"
 }
