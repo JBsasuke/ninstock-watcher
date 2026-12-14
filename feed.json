@@ -203,13 +203,13 @@
    "posted": "2026-12-14T06:30:04+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-12-14T07:58:11+00:00",
-   "category_ok": true,
-   "real_price": 59.99,
-   "real_old": 69.98,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20528199&tid=20528199&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=1b0d1282f79411f18d0c1ebb41d3966f&au=1fcfae463bea410788527da9a567025b&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-12-14T07:58:11+00:00",
+   "real_price": 59.99,
+   "real_old": 69.98,
+   "category_ok": true
   },
   {
    "id": "53e945e17822",
@@ -10844,102 +10844,6 @@
  ],
  "news": [
   {
-   "id": "3ef82321b504",
-   "date_ok": false,
-   "seeded": true,
-   "title": "Fortnite Infinite – Highlights Trailer – Nintendo Switch 2",
-   "summary": "",
-   "lang": "en",
-   "source": "Nintendo",
-   "url": "https://www.youtube.com/watch?v=cPGWzqtETfc",
-   "image": "https://i.ytimg.com/vi/cPGWzqtETfc/hqdefault.jpg",
-   "posted": "2026-12-14T07:47:32+00:00"
-  },
-  {
-   "id": "ed388850ce96",
-   "date_ok": false,
-   "seeded": true,
-   "title": "DRAGON QUEST Monsters: The Withered World – Launch Trailer – Nintendo Switch 2",
-   "summary": "",
-   "lang": "en",
-   "source": "Nintendo",
-   "url": "https://www.youtube.com/watch?v=VuzYYfGy4fc",
-   "image": "https://i.ytimg.com/vi/VuzYYfGy4fc/hqdefault.jpg",
-   "posted": "2026-12-14T07:47:32+00:00"
-  },
-  {
-   "id": "a4adbd0d8d4a",
-   "date_ok": false,
-   "seeded": true,
-   "title": "Monster Hunter Wilds – Launch Trailer – Nintendo Switch 2",
-   "summary": "",
-   "lang": "en",
-   "source": "Nintendo",
-   "url": "https://www.youtube.com/watch?v=hWa9mPkpCuA",
-   "image": "https://i.ytimg.com/vi/hWa9mPkpCuA/hqdefault.jpg",
-   "posted": "2026-12-14T07:47:32+00:00"
-  },
-  {
-   "id": "5964f21fbf34",
-   "date_ok": false,
-   "seeded": true,
-   "title": "Eriksholm: The Stolen Dream – Launch Trailer – Nintendo Switch 2",
-   "summary": "",
-   "lang": "en",
-   "source": "Nintendo",
-   "url": "https://www.youtube.com/watch?v=CWv0Fk0nV3o",
-   "image": "https://i.ytimg.com/vi/CWv0Fk0nV3o/hqdefault.jpg",
-   "posted": "2026-12-14T07:47:32+00:00"
-  },
-  {
-   "id": "f6ac6f12fb63",
-   "date_ok": false,
-   "seeded": true,
-   "title": "Minecraft Dungeons II: The Humblers Awaken – Launch Trailer – Nintendo Switch 2",
-   "summary": "",
-   "lang": "en",
-   "source": "Nintendo",
-   "url": "https://www.youtube.com/watch?v=khTy4HHdH7A",
-   "image": "https://i.ytimg.com/vi/khTy4HHdH7A/hqdefault.jpg",
-   "posted": "2026-12-14T07:47:32+00:00"
-  },
-  {
-   "id": "674e2a29b5de",
-   "date_ok": false,
-   "seeded": true,
-   "title": "Kirby and the World Beyond – Pre-Order Trailer – Nintendo Switch 2",
-   "summary": "",
-   "lang": "en",
-   "source": "Nintendo",
-   "url": "https://www.youtube.com/watch?v=aQve3I79ctk",
-   "image": "https://i.ytimg.com/vi/aQve3I79ctk/hqdefault.jpg",
-   "posted": "2026-12-14T07:47:32+00:00"
-  },
-  {
-   "id": "95a3e33dc43c",
-   "date_ok": false,
-   "seeded": true,
-   "title": "KuloNiku: Bowl Up! – Launch Trailer – Nintendo Switch 2",
-   "summary": "",
-   "lang": "en",
-   "source": "Nintendo",
-   "url": "https://www.youtube.com/watch?v=2ohfoM2k4dI",
-   "image": "https://i.ytimg.com/vi/2ohfoM2k4dI/hqdefault.jpg",
-   "posted": "2026-12-14T07:47:32+00:00"
-  },
-  {
-   "id": "e3b397072752",
-   "date_ok": false,
-   "seeded": true,
-   "title": "Tetris® 99 – 58th MAXIMUS CUP Gameplay Trailer – Nintendo Switch",
-   "summary": "",
-   "lang": "en",
-   "source": "Nintendo",
-   "url": "https://www.youtube.com/watch?v=Pn0MuiE7YDQ",
-   "image": "https://i.ytimg.com/vi/Pn0MuiE7YDQ/hqdefault.jpg",
-   "posted": "2026-12-14T07:47:32+00:00"
-  },
-  {
    "id": "aldia-3d0dbe0731",
    "title": "Pokémon Pokopia gana dos premios en The Game Awards 2026",
    "summary": "Pokémon Pokopia y Pokémon Champions brillan en The Game Awards 2026. Pokopia se llevó dos galardones en la gala celebrada en Los Ángeles.",
@@ -11043,6 +10947,18 @@
    }
   },
   {
+   "id": "30ad2e10ff07",
+   "date_ok": true,
+   "seeded": true,
+   "title": "Mario Kart World Fall Cup 2026 – 12.12.2026",
+   "summary": "Welcome to the Mario Kart World Fall Cup 2026! The top racers from the Mario Kart World Open September, October, and November events are competing today. Cheer them on in the chat!",
+   "lang": "en",
+   "source": "Nintendo",
+   "url": "https://www.youtube.com/watch?v=MQ9kmfMOGSw",
+   "image": "https://i.ytimg.com/vi/MQ9kmfMOGSw/hqdefault.jpg",
+   "posted": "2026-12-13T01:42:36+00:00"
+  },
+  {
    "id": "ced3d34801c7",
    "date_ok": true,
    "seeded": true,
@@ -11058,13 +10974,37 @@
    "id": "5091ac2f09ec",
    "date_ok": true,
    "seeded": true,
-   "title": "Resident Evil Veronica – Wishlist Trailer – Nintendo Switch 2",
-   "summary": "",
+   "title": "Hollow Knight: Silksong – Sea of Sorrow Launch Trailer – Nintendo Switch 2",
+   "summary": "Hornet’s adventures continue deep beneath Pharloom's forgotten ocean! New areas, bosses, tools, and more await in this nautically-themed expansion.",
    "lang": "en",
    "source": "Nintendo",
    "url": "https://www.youtube.com/watch?v=K3OarrlPkSc",
    "image": "https://i.ytimg.com/vi/K3OarrlPkSc/hqdefault.jpg",
    "posted": "2026-12-11T22:00:17+00:00"
+  },
+  {
+   "id": "f61c67eed397",
+   "date_ok": true,
+   "seeded": true,
+   "title": "Resident Evil Veronica – Wishlist Trailer – Nintendo Switch 2",
+   "summary": "Can you survive the deranged terror? Resident Evil Veronica is a remake of 2000's Resident Evil Code: Veronica. This new title preserves the essence of the original game, while introducing modernized gameplay, a reimagined storyline, and vividly detailed graphics. In 2027, madness and intrigue, love and hate all combine to create a chilling new entry in survival horror.",
+   "lang": "en",
+   "source": "Nintendo",
+   "url": "https://www.youtube.com/watch?v=Z_BqCzSgX6U",
+   "image": "https://i.ytimg.com/vi/Z_BqCzSgX6U/hqdefault.jpg",
+   "posted": "2026-12-11T21:00:30+00:00"
+  },
+  {
+   "id": "87a398ca4dea",
+   "date_ok": true,
+   "seeded": true,
+   "title": "A Hero for the Ages.",
+   "summary": "Bend the fabric of time to restore the land of Labrynna in The Legend of Zelda: Oracle of Ages on Game Boy – Nintendo Classics with your Nintendo Switch Online membership.​",
+   "lang": "en",
+   "source": "Nintendo",
+   "url": "https://www.youtube.com/shorts/ok_tVfv5iOM",
+   "image": "https://i.ytimg.com/vi/ok_tVfv5iOM/hqdefault.jpg",
+   "posted": "2026-12-11T20:00:31+00:00"
   },
   {
    "id": "2c20d8e2caa0",
@@ -11082,8 +11022,8 @@
    "id": "9a40728bb1ca",
    "date_ok": true,
    "seeded": true,
-   "title": "The Duskbloods – Nintendo Switch 2 – The Game Awards 2026 Trailer",
-   "summary": "",
+   "title": "Human Fall Flat - Nintendo Switch 2 Edition – Free Update Trailer",
+   "summary": "In Human Fall Flat's new free update, a brand-new Viking level is available for you to plunder and pillage alone or with friends in our latest update! There's also a special guest star appearance from DAVE THE DIVER, so you can storm into action wearing the all-new Dave the Viking or classic DAVE THE DIVER skins. Additionally, step into a brand-new anniversary level packed with nostalgia and hidden secrets, such as video interviews of never-before-shared stories from the game's development! Relive iconic moments inspired by classic levels, including Mansion, Mountain, Demolition, Castle, Water, Powerplant and Aztec, and solve updated takes on the puzzles you know and love.",
    "lang": "en",
    "source": "Nintendo",
    "url": "https://www.youtube.com/watch?v=zzhkM-s7Iuk",
@@ -11091,11 +11031,23 @@
    "posted": "2026-12-11T14:00:30+00:00"
   },
   {
+   "id": "7cb5ba8360de",
+   "date_ok": true,
+   "seeded": true,
+   "title": "The Duskbloods – Nintendo Switch 2 – The Game Awards 2026 Trailer",
+   "summary": "Take heed, Bloodsworn. The Duskbloods launches March 18th on Nintendo Switch 2. Plus, a look at the new Nintendo Switch 2 – The Duskbloods – Limited Edition, Collector's Edition version of the game, and the Pteromus, Keeper of the House of Night amiibo. Pre-order now:",
+   "lang": "en",
+   "source": "Nintendo",
+   "url": "https://www.youtube.com/watch?v=qZuKlmlkROI",
+   "image": "https://i.ytimg.com/vi/qZuKlmlkROI/hqdefault.jpg",
+   "posted": "2026-12-11T05:01:35+00:00"
+  },
+  {
    "id": "b4b14cd838df",
    "date_ok": true,
    "seeded": true,
-   "title": "Tomb Raider: Legacy of Atlantis – Story Trailer – Nintendo Switch 2",
-   "summary": "",
+   "title": "Spyro: A Realm Beyond – Pre-order Trailer – Nintendo Switch 2",
+   "summary": "Take flight as Spyro the Dragon in this all-new adventure! Stranded in the enchanting realm of Emestria, Spyro discovers a vibrant world where long-dormant magick has suddenly awakened. From tranquil valleys to battle-scarred sands, there’s a whole realm to explore, with mysteries waiting around every corner. Soar freely across the open world, master new skills, and take on the Scavs with an all-new style of dragon combat. Emestria is calling. Spread your wings and discover what lies beyond!",
    "lang": "en",
    "source": "Nintendo",
    "url": "https://www.youtube.com/watch?v=cIokFnwsrv4",
@@ -11103,11 +11055,23 @@
    "posted": "2026-12-11T04:14:28+00:00"
   },
   {
+   "id": "6ac23f72bbb0",
+   "date_ok": true,
+   "seeded": true,
+   "title": "Tomb Raider: Legacy of Atlantis – Story Trailer – Nintendo Switch 2",
+   "summary": "A mysterious puzzle box arrives at Croft Manor, and with it, a danger Lara never saw coming... As Lara Croft, harness your wits and athleticism to explore exotic locations lost to time. Traverse treacherous landscapes, solve deadly contraptions, and face lethal predators in this reimagining of her 1996 debut adventure!",
+   "lang": "en",
+   "source": "Nintendo",
+   "url": "https://www.youtube.com/watch?v=HTFkfCmkmlI",
+   "image": "https://i.ytimg.com/vi/HTFkfCmkmlI/hqdefault.jpg",
+   "posted": "2026-12-11T02:55:07+00:00"
+  },
+  {
    "id": "465160facb68",
    "date_ok": true,
    "seeded": true,
-   "title": "Disney Dreamlight Valley – ʻOhana Holidays Update Trailer – Nintendo Switch 2",
-   "summary": "",
+   "title": "The Simpsons: Hit & Run – Announce Trailer – Nintendo Switch 2",
+   "summary": "The Simpsons: Hit & Run is coming to Nintendo Switch 2 in summer 2027. Take the wheel and hit the gas in this reimagined Simpson family adventure! Speed through a Springfield filled with fan-favorite characters, vehicles, landmarks, and the iconic humor you know and love as you race to uncover a mysterious (and hilarious) conspiracy.",
    "lang": "en",
    "source": "Nintendo",
    "url": "https://www.youtube.com/watch?v=HP-hCIYw_9M",
@@ -11175,11 +11139,23 @@
    "posted": "2026-12-10T11:10:54+00:00"
   },
   {
+   "id": "57bfef7180ad",
+   "date_ok": true,
+   "seeded": true,
+   "title": "Disney Dreamlight Valley – ʻOhana Holidays Update Trailer – Nintendo Switch 2",
+   "summary": "Celebrate Stitchmas and help Lilo find her ʻohana in the Valley! A Mysterious Portal appears in Stitch's House with a familiar voice calling from the other side. Re-create nostalgic memories to power the portal's magic and finally reunite Lilo with her mischievous friend! Then, accompany Stitch in creating his own holiday, fulfilling Villagers' wishes, and setting up for the Valley's very first Stitchmas party.",
+   "lang": "en",
+   "source": "Nintendo",
+   "url": "https://www.youtube.com/watch?v=sjZUSGMCqGw",
+   "image": "https://i.ytimg.com/vi/sjZUSGMCqGw/hqdefault.jpg",
+   "posted": "2026-12-09T23:00:14+00:00"
+  },
+  {
    "id": "23ebb255dbee",
    "date_ok": true,
    "seeded": true,
-   "title": "Pokémon Pokopia – Dazzling Decorations Launch Trailer – Nintendo Switch 2",
-   "summary": "",
+   "title": "MR. RECORDS – Release Date Trailer – Nintendo Switch 2",
+   "summary": "MR. RECORDS is coming to Nintendo Switch 2 on March 25, 2027! In this uplifting adventure, every vinyl transports you into a world of memories and emotion! Jump, slide, and move though psychedelic landscapes in time with the music. Alongside his loyal dog Buzz, George welcomes a colorful cast of characters to his record store each day. As new records are unlocked, each sale deepens his connection with customers—uncovering heartfelt stories, revealing important life lessons, and forging lasting friendships along the way. When the shutters come down and the store closes for the night, the records come alive. Each track transforming into a playable rhythmic trip through George's imagination.…",
    "lang": "en",
    "source": "Nintendo",
    "url": "https://www.youtube.com/watch?v=3o6F8MXL_k8",
@@ -11187,11 +11163,23 @@
    "posted": "2026-12-09T19:00:21+00:00"
   },
   {
+   "id": "c043c9e0f67a",
+   "date_ok": true,
+   "seeded": true,
+   "title": "Pokémon Pokopia – Dazzling Decorations Launch Trailer – Nintendo Switch 2",
+   "summary": "Time to get stylish! 🎀✨",
+   "lang": "en",
+   "source": "Nintendo",
+   "url": "https://www.youtube.com/watch?v=1vlPNax4hHA",
+   "image": "https://i.ytimg.com/vi/1vlPNax4hHA/hqdefault.jpg",
+   "posted": "2026-12-09T14:00:33+00:00"
+  },
+  {
    "id": "871bc885b623",
    "date_ok": true,
    "seeded": true,
-   "title": "Minecraft – The Deep Freeze Drop Trailer – Nintendo Switch 2",
-   "summary": "",
+   "title": "Minami Lane - Nintendo Switch 2 Edition – Launch Trailer",
+   "summary": "Build your own street in this tiny cozy, casual management sim, featuring enhanced resolution and use of the Joy-Con 2 Mouse Controls!",
    "lang": "en",
    "source": "Nintendo",
    "url": "https://www.youtube.com/watch?v=qcHgZdfqXD8",
@@ -11199,11 +11187,23 @@
    "posted": "2026-12-09T01:00:20+00:00"
   },
   {
+   "id": "710bfa902ccb",
+   "date_ok": true,
+   "seeded": true,
+   "title": "Minecraft – The Deep Freeze Drop Trailer – Nintendo Switch 2",
+   "summary": "The Deep Freeze game drop adds a new biome, new zombie variant, more music, and three new block sets. Your Minecraft winter wonderland awaits!",
+   "lang": "en",
+   "source": "Nintendo",
+   "url": "https://www.youtube.com/watch?v=98md893dVig",
+   "image": "https://i.ytimg.com/vi/98md893dVig/hqdefault.jpg",
+   "posted": "2026-12-08T23:00:24+00:00"
+  },
+  {
    "id": "0fdaf204d940",
    "date_ok": true,
    "seeded": true,
-   "title": "Tomodachi Life: Living the Dream – Season’s Greetings – Nintendo Switch",
-   "summary": "",
+   "title": "Supermarket - Tidy Up! – Launch Trailer – Nintendo Switch",
+   "summary": "Your cat messed up the whole supermarket! Pick up thousands of products, stock the shelves, and pet the cat in this cozy clean-up simulator.",
    "lang": "en",
    "source": "Nintendo",
    "url": "https://www.youtube.com/watch?v=sy-9Lz1q420",
@@ -11272,6 +11272,24 @@
   }
  ],
  "raw_tech": [
+  {
+   "id": "t68f7d262b92",
+   "title": "The Rockford Files: The Complete Series (1974) (Digital HD TV Show) $20",
+   "price": 19.99,
+   "old_price": 69.99,
+   "store": "AppleTV",
+   "url": "https://slickdeals.net/f/20519709-the-rockford-files-the-complete-series-digital-hd-tv-show-19-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/8/6/6/3/0/300x300/22920234.thumb",
+   "posted": "2026-12-14T08:01:14+00:00",
+   "cat": "tv",
+   "cat_label": "Televisores",
+   "prio": 3,
+   "refurb": false,
+   "checked_at": "2026-12-14T08:03:40+00:00",
+   "real_price": 19.99,
+   "real_old": 69.99,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20519709&pno=1387314&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=df42d6d2f79411f18e264efd56fa2e57&au=297d522074a649e6a2160cefc2a1dad9&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
   {
    "id": "t038a1f2d0c1",
    "title": "Milwaukee M18 18V Cordless Tire Inflator (Bare Tool, 2848-20) $109 + Free S&H on $150+",
@@ -11504,10 +11522,9 @@
    "code": "CIDER40",
    "code_until": "2026-12-19",
    "promo": "40% Off",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walgreens+Photo&sdtid=20527851&tid=20527851&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=3b4623c2f79411f1920b6a8d4dad0214&au=5882953c4c3b41319216b5f50cd7a5b6&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-14T07:59:05+00:00",
-   "real_price": 57.0,
-   "real_old": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walgreens+Photo&sdtid=20527851&tid=20527851&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=3b4623c2f79411f1920b6a8d4dad0214&au=5882953c4c3b41319216b5f50cd7a5b6&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_price": 57.0
   },
   {
    "id": "t52d06b50866",
@@ -12593,8 +12610,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20521794&pno=1386894&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=3c2d8550f79411f1a4ea8a2ce59558fd&au=2caddea5e83e48d09a91d91816e13e19&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-14T07:59:06+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20521794&pno=1386894&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=e042fadaf79411f1bd6eae49bc5846fe&au=82bc0669917f45319909bd51b10a44c7&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-14T08:03:41+00:00",
    "real_price": 1.98,
    "real_old": 12.99
   },
@@ -13260,7 +13277,7 @@
    "prio": 7,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/20119101646",
-   "checked_at": "2026-12-14T07:59:08+00:00",
+   "checked_at": "2026-12-14T08:03:43+00:00",
    "real_price": 4.99,
    "real_old": 13.99
   },
@@ -14604,8 +14621,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20522286&tid=20522286&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=3e428a16f79411f18964ae49bc5846fe&au=4c5d4f7cd1e24dfa87aed56c2754cac0&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-14T07:59:10+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20522286&tid=20522286&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=e24818d8f79411f1ba0bae49bc5846fe&au=61c44cfd4dd945c781443c371e7b1d0a&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-14T08:03:45+00:00",
    "real_price": 4.97,
    "real_old": 9.97
   },
@@ -14641,7 +14658,7 @@
    "prio": 7,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/19959900540",
-   "checked_at": "2026-12-14T07:59:12+00:00",
+   "checked_at": "2026-12-14T08:03:47+00:00",
    "real_price": 4.99,
    "real_old": 15.98
   },
@@ -14659,7 +14676,7 @@
    "prio": 7,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/19959900540",
-   "checked_at": "2026-12-14T07:59:13+00:00",
+   "checked_at": "2026-12-14T08:03:49+00:00",
    "real_price": 4.99,
    "real_old": 15.98
   },
@@ -15153,8 +15170,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20521794&pno=1386894&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=415fbba6f79411f191b12ed19733340f&au=f77fdb6d5a474c10a85cecd2eca3a5f5&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-14T07:59:15+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20521794&pno=1386894&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=e585fd44f79411f1890a7eb6bd8f0716&au=a565548e08c4438984d8595b17b10302&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-14T08:03:50+00:00",
    "real_price": 1.98,
    "real_old": 12.99
   },
@@ -15643,26 +15660,36 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20521338&tid=20521338&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=f6809a3cf70311f184297e9e955edffd&au=09bce54884cb44cfabd4e4dfa8fe5de8&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-13T14:46:22+00:00",
    "real_price": 949.0
-  },
-  {
-   "id": "t4d80096297e",
-   "title": "$269.99 Lenovo IdeaPad Slim 3i 15.6\" Full HD Laptop Intel Processor N150  8GB Memory 128GB Storage - Arctic Grey",
-   "price": 269.99,
-   "old_price": null,
-   "store": "Best Buy",
-   "url": "https://slickdeals.net/f/20521269-269-99-lenovo-ideapad-slim-3i-15-6-full-hd-laptop-intel-processor-n150-8gb-memory-128gb-storage-arctic-grey?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/2/1/9/3/4/6/6/300x300/22904832.thumb",
-   "posted": "2026-12-12T15:19:48+00:00",
-   "cat": "pc",
-   "cat_label": "Computadoras",
-   "prio": 1,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20521269&tid=20521269&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=443d412af64711f1af5afaa7468e7b93&au=6c2d2d77ffb44590b20c95cf0a0d3512&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-12T16:15:37+00:00",
-   "real_price": 269.99
   }
  ],
  "tech": [
+  {
+   "id": "t68f7d262b92",
+   "title": "The Rockford Files: The Complete Series (1974) (Digital HD TV Show)",
+   "price": 19.99,
+   "old_price": 69.99,
+   "store": "AppleTV",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20519709&pno=1387314&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=df42d6d2f79411f18e264efd56fa2e57&au=297d522074a649e6a2160cefc2a1dad9&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20519709&pno=1387314&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=df42d6d2f79411f18e264efd56fa2e57&au=297d522074a649e6a2160cefc2a1dad9&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/8/6/6/3/0/300x300/22920234.thumb",
+   "posted": "2026-12-14T08:01:14+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "tv",
+   "cat_label": "Televisores",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "AppleTV",
+     "price": 19.99,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20519709&pno=1387314&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=df42d6d2f79411f18e264efd56fa2e57&au=297d522074a649e6a2160cefc2a1dad9&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
   {
    "id": "ted316324be0",
    "title": "Asus ExpertBook B5 14\", Intel Ultra 7 255H, 32GB DDR5, 512GB SSD, 14\" 2560 x 1600 144hz display, (B5405) Laptop",
@@ -17491,27 +17518,6 @@
    ]
   },
   {
-   "id": "t6a04ffb1315",
-   "title": "Michaels: Online Regular Price Purchases or In-Store Any One Regular Price Item 40% Off & More (through 12/13)",
-   "price": null,
-   "old_price": null,
-   "store": "Michaels",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Michaels&sdtid=20520585&pno=1386642&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=c9f169b0f6a911f1a123563b839cc23a&au=5f4753a391434e2fb27b8093e504ac43&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Michaels&sdtid=20520585&pno=1386642&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=c9f169b0f6a911f1a123563b839cc23a&au=5f4753a391434e2fb27b8093e504ac43&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/1/8/6/3/2/3/2/300x300/22909170.thumb",
-   "posted": "2026-12-13T02:44:09+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "cupones",
-   "cat_label": "Códigos de tienda",
-   "refurb": false,
-   "glitch": false,
-   "code": "WINTER40",
-   "code_until": "2026-12-13",
-   "promo": "40% Off",
-   "offers": []
-  },
-  {
    "id": "tfff0267f98b",
    "title": "Bose QuietComfort Headphones, Bluetooth Over Ear Noise Cancelling Headphones, White Smoke",
    "price": 124.88,
@@ -17834,27 +17840,6 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Adorama&sdtid=20522730&tid=20522730&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=28238154f6a911f1bac05abdd1ffaf7d&au=1bf91d8be7954130b28f6d9d315a457d&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
-  },
-  {
-   "id": "t02e8ccca6c4",
-   "title": "Kohl's Super Weekend Sale: Select Styles Up to 50% Off + Extra 40% Off",
-   "price": null,
-   "old_price": null,
-   "store": "Kohl's",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Kohl%27s&sdtid=20522709&tid=20522709&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=76f22a64f68c11f1b326b626a43fe6cb&au=6616c34a07bf413a88fd6da4d5524d14&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Kohl%27s&sdtid=20522709&tid=20522709&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=76f22a64f68c11f1b326b626a43fe6cb&au=6616c34a07bf413a88fd6da4d5524d14&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/3/5/9/0/8/1/7/9/300x300/22908024.thumb",
-   "posted": "2026-12-12T23:40:04+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "cupones",
-   "cat_label": "Códigos de tienda",
-   "refurb": false,
-   "glitch": false,
-   "code": "40SHOP",
-   "code_until": "2026-12-13",
-   "promo": "Up to 50% Off",
-   "offers": []
   },
   {
    "id": "t9776fd894b1",
@@ -18260,27 +18245,6 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20522208&tid=20522208&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=0e6f9bbcf66d11f1b4bf2e5504083858&au=cdce94fc250949f6b907b0dd51a083b3&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
-  },
-  {
-   "id": "tc233233ec4c",
-   "title": "Domino's Pizza: Additional Savings on Menu Priced Order",
-   "price": null,
-   "old_price": null,
-   "store": "Dominos Pizza",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Dominos+Pizza&sdtid=20518257&pno=1386348&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=4391eeeef66311f1b87d7606b7bcd2e7&au=e863037d7f704e6190369651e4e0934f&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Dominos+Pizza&sdtid=20518257&pno=1386348&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=4391eeeef66311f1b87d7606b7bcd2e7&au=e863037d7f704e6190369651e4e0934f&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/1/8/6/3/2/3/2/300x300/22907031.thumb",
-   "posted": "2026-12-12T19:31:59+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "cupones",
-   "cat_label": "Códigos de tienda",
-   "refurb": false,
-   "glitch": false,
-   "code": "APPLEPAY",
-   "code_until": "2026-12-13",
-   "promo": "Extra 35% Off",
-   "offers": []
   },
   {
    "id": "t20d1c5132ff",
@@ -18848,7 +18812,61 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521368&tid=20521368&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=4351fc42f64711f19c83f20a33fdeced&au=070aa7247bbf4038a06b56d95e2b8eaf&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
+  },
+  {
+   "id": "t18789b00118",
+   "title": "Apple 13-inch iPad Air M4 chip Wi-Fi 256GB (available in 3 colors)",
+   "price": 949.0,
+   "old_price": null,
+   "store": "Best Buy",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20521338&tid=20521338&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=f6809a3cf70311f184297e9e955edffd&au=09bce54884cb44cfabd4e4dfa8fe5de8&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20521338&tid=20521338&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=f6809a3cf70311f184297e9e955edffd&au=09bce54884cb44cfabd4e4dfa8fe5de8&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/2/1/9/3/4/6/6/300x300/22904994.thumb",
+   "posted": "2026-12-12T15:37:15+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "tablet",
+   "cat_label": "Tablets y teléfonos",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Best Buy",
+     "price": 949.0,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20521338&tid=20521338&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=f6809a3cf70311f184297e9e955edffd&au=09bce54884cb44cfabd4e4dfa8fe5de8&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
+  {
+   "id": "t9ee410b5ba5",
+   "title": "CMF by Nothing Watch 3 Pro Smartwatch (4 Colors) + Free S&H",
+   "price": 55.0,
+   "old_price": 79.0,
+   "store": "Amazon",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20514360&pno=1385784&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=e67393a6f79411f1a52602b39dd9fea4&au=be34ee686bfd4570ac733791e736ffd9&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20514360&pno=1385784&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=e67393a6f79411f1a52602b39dd9fea4&au=be34ee686bfd4570ac733791e736ffd9&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/4/0/4/0/3/4/4/300x300/22886826.thumb",
+   "posted": "2026-12-12T14:13:44+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "tablet",
+   "cat_label": "Tablets y teléfonos",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 55.0,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20514360&pno=1385784&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=e67393a6f79411f1a52602b39dd9fea4&au=be34ee686bfd4570ac733791e736ffd9&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
   }
  ],
- "updated": "2026-12-14T08:00:01+00:00"
+ "updated": "2026-12-14T08:04:22+00:00"
 }
