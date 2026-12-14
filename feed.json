@@ -610,13 +610,13 @@
    "posted": "2026-12-13T16:07:55+00:00",
    "needs_cat": true,
    "refurb": false,
-   "checked_at": "2026-12-14T00:20:08+00:00",
-   "category_ok": true,
-   "real_price": 19.99,
-   "real_old": 39.99,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+GameStop&sdtid=20525340&tid=20525340&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=1e397d1ef75411f189c5760e61bca248&au=1c0c618e99d249739880c7af750ab325&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-12-14T00:20:08+00:00",
+   "real_price": 19.99,
+   "real_old": 39.99,
+   "category_ok": true
   },
   {
    "id": "6e9947b442ac",
@@ -676,7 +676,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Target&sdtid=20525325&tid=20525325&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=5d7495b8f72211f18e8caa2b3e334c6a&au=3a19cf0067ca425cb8d07ce1211e7e89&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-13T18:23:59+00:00",
+   "checked_at": "2026-12-14T00:24:32+00:00",
    "real_price": 29.99,
    "real_old": 39.99,
    "category_ok": true
@@ -3127,7 +3127,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+eBay&sdtid=20523417&tid=20523417&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=02ed9b72f6a911f1a23b5a37dbfaa665&au=6c6f5d5dc3d743e98d973b2174946871&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-13T22:21:59+00:00",
+   "checked_at": "2026-12-14T00:24:34+00:00",
    "real_price": 26.68,
    "real_old": 39.99,
    "category_ok": true
@@ -3219,7 +3219,7 @@
    "category_ok": true
   }
  ],
- "deku_checked": "2026-12-13T23:22:59+00:00",
+ "deku_checked": "2026-12-14T00:24:35+00:00",
  "deals": [
   {
    "id": "92bf50a39a29",
@@ -4375,7 +4375,7 @@
      "url": "https://www.walmart.com/ip/21389518898"
     }
    ],
-   "offers_checked": "2026-12-13T18:15:55+00:00",
+   "offers_checked": "2026-12-14T00:24:51+00:00",
    "first_seen": "2026-11-12T21:57:49+00:00",
    "publisher": "IDEA FACTORY",
    "digital": null,
@@ -4452,7 +4452,7 @@
      "url": "https://www.target.com/p/-/A-1014334840"
     }
    ],
-   "offers_checked": "2026-12-13T18:15:55+00:00",
+   "offers_checked": "2026-12-14T00:24:51+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Deep Silver",
    "digital": null,
@@ -4486,7 +4486,7 @@
      "url": "https://www.gamestop.com/products/lords-of-the-fallen-ii/455415.html"
     }
    ],
-   "offers_checked": "2026-12-13T18:15:55+00:00",
+   "offers_checked": "2026-12-14T00:24:51+00:00",
    "first_seen": "2026-12-11T16:29:49+00:00",
    "publisher": "CI Games",
    "digital": null,
@@ -4504,7 +4504,7 @@
    "release_date": null,
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-13T18:15:55+00:00",
+   "offers_checked": "2026-12-14T00:24:51+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "D3PUBLISHER",
    "digital": null,
@@ -4522,7 +4522,7 @@
    "release_date": null,
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-13T18:15:55+00:00",
+   "offers_checked": "2026-12-14T00:24:51+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Kalypso Media",
    "digital": null,
@@ -4566,7 +4566,7 @@
      "url": "https://www.walmart.com/ip/21250172833"
     }
    ],
-   "offers_checked": "2026-12-13T18:15:55+00:00",
+   "offers_checked": "2026-12-14T00:24:51+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "KOEI TECMO America",
    "digital": null,
@@ -4610,7 +4610,7 @@
      "url": "https://www.walmart.com/ip/19534412741"
     }
    ],
-   "offers_checked": "2026-12-13T18:15:55+00:00",
+   "offers_checked": "2026-12-14T00:24:51+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "digital": null,
    "game_key": true,
@@ -4627,7 +4627,7 @@
    "release_date": null,
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-13T18:15:55+00:00",
+   "offers_checked": "2026-12-14T00:24:51+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "D3PUBLISHER",
    "digital": null,
@@ -4668,7 +4668,7 @@
    "release_date": null,
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-13T18:15:55+00:00",
+   "offers_checked": "2026-12-14T00:24:51+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "iDiOSLAB",
    "digital": null,
@@ -4707,7 +4707,7 @@
      "url": "https://www.walmart.com/ip/20399806019"
     }
    ],
-   "offers_checked": "2026-12-13T18:15:55+00:00",
+   "offers_checked": "2026-12-14T00:24:51+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "MAX ENT GAMES",
    "digital": null,
@@ -4751,7 +4751,7 @@
      "url": "https://www.target.com/p/-/A-94948520"
     }
    ],
-   "offers_checked": "2026-12-13T18:15:55+00:00",
+   "offers_checked": "2026-12-14T00:24:51+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "IO Interactive",
    "digital": null,
@@ -4769,7 +4769,7 @@
    "release_date": null,
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-13T18:15:55+00:00",
+   "offers_checked": "2026-12-14T00:24:51+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Bushiroad",
    "digital": null,
@@ -4811,7 +4811,7 @@
      "url": "https://www.amazon.com/dp/B0HF5D2S1J"
     }
    ],
-   "offers_checked": "2026-12-13T18:15:55+00:00",
+   "offers_checked": "2026-12-14T00:24:51+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "digital": null,
    "game_key": true,
@@ -4834,7 +4834,7 @@
      "url": "https://www.amazon.com/dp/B0H8XCJLH2"
     }
    ],
-   "offers_checked": "2026-12-13T18:15:55+00:00",
+   "offers_checked": "2026-12-14T00:24:51+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "digital": null,
    "game_key": true,
@@ -4867,7 +4867,7 @@
      "url": "https://www.gamestop.com/products/hello-kitty-and-friends-freeze-tag-party/431538.html"
     }
    ],
-   "offers_checked": "2026-12-13T18:15:55+00:00",
+   "offers_checked": "2026-12-14T00:24:51+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Nighthawk Interactive",
    "digital": {
@@ -4888,7 +4888,7 @@
    "release_date": null,
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-13T18:15:55+00:00",
+   "offers_checked": "2026-12-14T00:24:51+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "G-MODE",
    "digital": null,
@@ -4906,7 +4906,7 @@
    "release_date": null,
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-13T18:15:55+00:00",
+   "offers_checked": "2026-12-14T00:24:51+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Daybreak Games",
    "digital": null,
@@ -4968,7 +4968,7 @@
      "url": "https://www.walmart.com/ip/21275204926"
     }
    ],
-   "offers_checked": "2026-12-13T18:15:55+00:00",
+   "offers_checked": "2026-12-14T00:24:51+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "KOEI TECMO America",
    "digital": null,
@@ -5012,7 +5012,7 @@
      "url": "https://www.walmart.com/ip/21226954933"
     }
    ],
-   "offers_checked": "2026-12-13T18:15:55+00:00",
+   "offers_checked": "2026-12-14T00:24:51+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "PQUBE",
    "digital": null,
@@ -5030,7 +5030,7 @@
    "release_date": null,
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-13T18:15:55+00:00",
+   "offers_checked": "2026-12-14T00:24:51+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "株式会社カプコン",
    "digital": null,
@@ -5048,7 +5048,7 @@
    "release_date": null,
    "collector": true,
    "offers": [],
-   "offers_checked": "2026-12-13T18:15:55+00:00",
+   "offers_checked": "2026-12-14T00:24:51+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "digital": null,
    "game_key": true,
@@ -5067,7 +5067,7 @@
    "offers": [
     {
      "store": "Amazon",
-     "price": 145.19,
+     "price": 156.99,
      "url": "https://www.amazon.com/dp/B0FN6JHTPM"
     },
     {
@@ -5076,7 +5076,7 @@
      "url": "https://www.gamestop.com/products/007-first-light-legacy-edition/432065.html"
     }
    ],
-   "offers_checked": "2026-12-13T18:15:55+00:00",
+   "offers_checked": "2026-12-14T00:24:51+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "digital": null,
    "game_key": true,
@@ -5111,7 +5111,7 @@
    "release_date": null,
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-13T18:15:55+00:00",
+   "offers_checked": "2026-12-14T00:24:51+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Nokta Games",
    "digital": null,
@@ -5155,7 +5155,7 @@
      "url": "https://www.walmart.com/ip/21043860036"
     }
    ],
-   "offers_checked": "2026-12-13T18:15:55+00:00",
+   "offers_checked": "2026-12-14T00:24:51+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "KOEI TECMO America",
    "digital": null,
@@ -5219,11 +5219,11 @@
    "offers": [
     {
      "store": "Amazon",
-     "price": 24.98,
+     "price": 24.49,
      "url": "https://www.amazon.com/dp/B0BW2J7N63"
     }
    ],
-   "offers_checked": "2026-12-13T18:15:55+00:00",
+   "offers_checked": "2026-12-14T00:24:51+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Aksys Games",
    "digital": {
@@ -9026,38 +9026,6 @@
    "nintendo": false
   },
   {
-   "id": "deku-the-witchs-bakery",
-   "title": "The Witch's Bakery",
-   "url": "https://www.dekudeals.com/items/the-witchs-bakery",
-   "image": "https://cdn.dekudeals.com/images/dbb9579e9827d77d619bf159817c2bee5d0ba6fc/w540.jpg",
-   "price": null,
-   "old_price": null,
-   "release": "October 14, 2026",
-   "release_date": "2026-10-14",
-   "collector": false,
-   "offers": [
-    {
-     "store": "GameStop",
-     "price": 34.99,
-     "url": "https://www.gamestop.com/products/the-witchs-bakery/442058.html"
-    },
-    {
-     "store": "Amazon",
-     "price": 34.99,
-     "url": "https://www.amazon.com/dp/B0GLHWW4GS"
-    }
-   ],
-   "offers_checked": "2026-12-13T23:23:16+00:00",
-   "first_seen": "2026-11-13T14:38:54+00:00",
-   "publisher": "Silver Lining Interactive",
-   "digital": {
-    "price": 19.99,
-    "url": "https://www.nintendo.com/us/store/products/the-witchs-bakery-switch-2/"
-   },
-   "game_key": true,
-   "nintendo": false
-  },
-  {
    "id": "deku-order-of-the-sinking-star",
    "title": "Order of the Sinking Star",
    "url": "https://www.dekudeals.com/items/order-of-the-sinking-star",
@@ -10452,7 +10420,7 @@
    "title": "Sonic Racing: CrossWorlds",
    "url": "https://www.dekudeals.com/items/sonic-racing-crossworlds",
    "image": "https://cdn.dekudeals.com/images/e5f71d94e22dc3b55b3202f6873e2648f128d8f8/w540.jpg",
-   "price": 51.12,
+   "price": 51.3,
    "old_price": 69.99,
    "release": "December 3, 2025",
    "release_date": "2025-12-03",
@@ -10592,7 +10560,7 @@
    "title": "STORY OF SEASONS: Grand Bazaar",
    "url": "https://www.dekudeals.com/items/story-of-seasons-grand-bazaar",
    "image": "https://cdn.dekudeals.com/images/a574343475a0a52ea7abbe2872859466371651ad/w540.jpg",
-   "price": 35.24,
+   "price": 34.45,
    "old_price": 49.99,
    "release": "August 27, 2025",
    "release_date": "2025-08-27",
@@ -11302,6 +11270,27 @@
  ],
  "raw_tech": [
   {
+   "id": "tac756bf3702",
+   "title": "TALIX 150W GaN Desktop Charging Station w/ 3 AC Outlets/4 USB Ports $45 + Free S&H",
+   "price": 45.0,
+   "old_price": 129.99,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20469393-talix-150w-gan-desktop-charging-station-w-3-ac-outlets-4-usb-ports-45-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/1/8/6/3/2/3/2/300x300/22917069.thumb",
+   "posted": "2026-12-14T00:22:18+00:00",
+   "cat": "pc",
+   "cat_label": "Computadoras",
+   "prio": 1,
+   "refurb": false,
+   "code": "GMUCE428",
+   "code_until": null,
+   "promo": null,
+   "checked_at": "2026-12-14T00:26:36+00:00",
+   "real_price": 45.0,
+   "real_old": 129.99,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20469393&pno=1387068&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=054b70ccf75511f1994326765e7fed53&au=92ce830042164879bada13815a9b1355&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "tc53fd54b57a",
    "title": "Wellue Tunnel-Type Auto-Fit Cuff Upper Arm Blood Pressure Monitor $99 + Free S&H",
    "price": 99.0,
@@ -11490,6 +11479,24 @@
    "real_old": 33.47
   },
   {
+   "id": "t02e78e6c3c1",
+   "title": "JBL Bar 1300XMK2 11.1.4-Channel Dolby Atmos Soundbar System $999 + Free Shipping",
+   "price": 999.0,
+   "old_price": 1699.0,
+   "store": "Greentoe",
+   "url": "https://slickdeals.net/f/20526516-jbl-bar-1300xmk2-11-1-4-channel-dolby-atmos-soundbar-system-999-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/2/1/6/8/2/2/0/300x300/22915884.thumb",
+   "posted": "2026-12-13T21:18:27+00:00",
+   "cat": "tv",
+   "cat_label": "Televisores",
+   "prio": 3,
+   "refurb": false,
+   "checked_at": "2026-12-14T00:26:37+00:00",
+   "real_price": 999.0,
+   "real_old": 1699.0,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Greentoe&sdtid=20526516&tid=20526516&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=0634b836f75511f189ff7a629012837f&au=0d1c5e23886a466fb64fca3677b314a1&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "t264a2d0c321",
    "title": "WOOT! Olight Deals Extra 10% OFF",
    "price": null,
@@ -11665,8 +11672,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20521794&pno=1386894&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=3cb88f1ef75411f183744ac9359f0883&au=09cbd8c9be694d7d81eb38163870a709&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-14T00:20:59+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20521794&pno=1386894&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=0711fda4f75511f1927696939362f34a&au=2605e2382fe94ecf9f0717fb917d4bad&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-14T00:26:39+00:00",
    "real_price": 1.98,
    "real_old": 12.99
   },
@@ -13543,8 +13550,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20522286&tid=20522286&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=3da95e1cf75411f19f0c7a629012837f&au=91a8cee3e57041928d51971071d3a3df&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-14T00:21:01+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20522286&tid=20522286&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=08099474f75511f192953691c3dff6af&au=8ba32168fac749e191857425f3457ed2&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-14T00:26:41+00:00",
    "real_price": 4.97,
    "real_old": 9.97
   },
@@ -13580,7 +13587,7 @@
    "prio": 7,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/19959900540",
-   "checked_at": "2026-12-14T00:21:03+00:00",
+   "checked_at": "2026-12-14T00:26:43+00:00",
    "real_price": 4.99,
    "real_old": 15.98
   },
@@ -13598,7 +13605,7 @@
    "prio": 7,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/19959900540",
-   "checked_at": "2026-12-14T00:21:05+00:00",
+   "checked_at": "2026-12-14T00:26:44+00:00",
    "real_price": 4.99,
    "real_old": 15.98
   },
@@ -14053,7 +14060,7 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
-   "code": "JJY05S",
+   "code": "5DEALUS",
    "code_until": null,
    "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AliExpress&sdtid=20509749&pno=1386441&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=3d77c9d0f65311f1af39f6d3a41459b1&au=b6ba239a052f49178096bfcee42a88f2&action_source=Deal+Details+-+Sticky+Bar+CTA",
@@ -14074,8 +14081,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20521794&pno=1386894&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=40dc7b50f75411f1ac8096939362f34a&au=c67e910726e84acd961f5803a8ba1d93&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-14T00:21:06+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20521794&pno=1386894&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=0b63653cf75511f1acc9f62cd1afa2ff&au=3b3f2e95e5264e7ea61c098df95b60cd&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-14T00:26:46+00:00",
    "real_price": 1.98,
    "real_old": 12.99
   },
@@ -14654,8 +14661,8 @@
    "code": "A5LTU9QB",
    "code_until": null,
    "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=41c2eed2f75411f1966e6200e7a43799&au=de0750a2697f4fc59f8f53614a4dfac9&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-14T00:21:08+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=0c674e30f75511f18047feba9b8b7619&au=0eb5ff204ffb4b6baeb319ef0f15301a&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-14T00:26:48+00:00",
    "real_price": 4.99,
    "real_old": 9.99
   },
@@ -15658,48 +15665,36 @@
    "checked_at": "2026-12-12T05:28:21+00:00",
    "real_price": 179.0,
    "real_old": 249.0
-  },
-  {
-   "id": "t6efbf29d639",
-   "title": "Jamo S 8 ATM 4\" Surround Speakers (Pair, Black or Walnut) $79 + Free S&H",
-   "price": 79.0,
-   "old_price": 219.0,
-   "store": "Adorama",
-   "url": "https://slickdeals.net/f/20517900-pair-jamo-s-8-atm-4-surround-speakers-79-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/9/5/3/2/3/300x300/22897260.thumb",
-   "posted": "2026-12-12T01:08:00+00:00",
-   "cat": "audio",
-   "cat_label": "Audio",
-   "prio": 6,
-   "refurb": false,
-   "code": "JHCE9926",
-   "code_until": null,
-   "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Adorama&sdtid=20517900&pno=1386141&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=9ab02ca4f5c811f184f916e41116b69a&au=cd5e2b9242ce4df78e088cf82b41219c&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-12T01:08:56+00:00",
-   "real_price": 79.0,
-   "real_old": 219.0
-  },
-  {
-   "id": "t6eb6514a575",
-   "title": "Milwaukee M18 HO XC6.0 Battery Starter Kit w/ 2x Batteries & Charger + Free Tool $269 + Free S&H",
-   "price": 269.0,
-   "old_price": 548.0,
-   "store": "Acme Tools",
-   "url": "https://slickdeals.net/f/20511534-milwaukee-m18-high-output-xc6-0-2-pack-battery-starter-kit-free-select-bare-tool-269-free-shipping-at-acme-tools?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/2/7/3/2/8/0/9/4/300x300/22880049.thumb",
-   "posted": "2026-12-12T01:07:26+00:00",
-   "cat": "home",
-   "cat_label": "Hogar",
-   "prio": 20,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Acme+Tools&sdtid=20511534&pno=1386135&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=9ba4af9af5c811f186c87e604704b1db&au=3e887480ee554c60bdd2f6901197dcce&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-12T01:08:58+00:00",
-   "real_price": 269.0,
-   "real_old": 548.0
   }
  ],
  "tech": [
+  {
+   "id": "tac756bf3702",
+   "title": "TALIX 150W GaN Desktop Charging Station",
+   "price": 45.0,
+   "old_price": 129.99,
+   "store": "Amazon",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20469393&pno=1387068&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=054b70ccf75511f1994326765e7fed53&au=92ce830042164879bada13815a9b1355&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20469393&pno=1387068&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=054b70ccf75511f1994326765e7fed53&au=92ce830042164879bada13815a9b1355&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/1/8/6/3/2/3/2/300x300/22917069.thumb",
+   "posted": "2026-12-14T00:22:18+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "pc",
+   "cat_label": "Computadoras",
+   "refurb": false,
+   "glitch": false,
+   "code": "GMUCE428",
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 45.0,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20469393&pno=1387068&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=054b70ccf75511f1994326765e7fed53&au=92ce830042164879bada13815a9b1355&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
   {
    "id": "tc53fd54b57a",
    "title": "Wellue Tunnel-Type Auto-Fit Cuff Upper Arm Blood Pressure Monitor + Free S&H",
@@ -15826,6 +15821,33 @@
      "store": "Best Buy",
      "price": 300.0,
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20526684&tid=20526684&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=8a725b4ef75011f1a898027ab04054e7&au=1f4a2eb5ee764f6ea686fabfeead9d46&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
+  {
+   "id": "t02e78e6c3c1",
+   "title": "JBL Bar 1300XMK2 11.1.4-Channel Dolby Atmos Soundbar System",
+   "price": 999.0,
+   "old_price": 1699.0,
+   "store": "Greentoe",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Greentoe&sdtid=20526516&tid=20526516&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=0634b836f75511f189ff7a629012837f&au=0d1c5e23886a466fb64fca3677b314a1&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Greentoe&sdtid=20526516&tid=20526516&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=0634b836f75511f189ff7a629012837f&au=0d1c5e23886a466fb64fca3677b314a1&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/2/1/6/8/2/2/0/300x300/22915884.thumb",
+   "posted": "2026-12-13T21:18:27+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "tv",
+   "cat_label": "Televisores",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Greentoe",
+     "price": 999.0,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Greentoe&sdtid=20526516&tid=20526516&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=0634b836f75511f189ff7a629012837f&au=0d1c5e23886a466fb64fca3677b314a1&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18316,8 +18338,8 @@
    "price": 4.99,
    "old_price": 9.99,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=41c2eed2f75411f1966e6200e7a43799&au=de0750a2697f4fc59f8f53614a4dfac9&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=41c2eed2f75411f1966e6200e7a43799&au=de0750a2697f4fc59f8f53614a4dfac9&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=0c674e30f75511f18047feba9b8b7619&au=0eb5ff204ffb4b6baeb319ef0f15301a&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=0c674e30f75511f18047feba9b8b7619&au=0eb5ff204ffb4b6baeb319ef0f15301a&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/2/0/3/1/1/5/0/300x300/22904283.thumb",
    "posted": "2026-12-12T14:37:31+00:00",
    "kind": "tech",
@@ -18333,7 +18355,7 @@
     {
      "store": "Amazon",
      "price": 4.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=41c2eed2f75411f1966e6200e7a43799&au=de0750a2697f4fc59f8f53614a4dfac9&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521116&tid=20521116&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=0c674e30f75511f18047feba9b8b7619&au=0eb5ff204ffb4b6baeb319ef0f15301a&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18837,61 +18859,7 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20520135&tid=20520135&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=1bbee2f8f62e11f1b113da1bc0b42575&au=6b4fb25f2a68494093954914f5f48b28&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
-  },
-  {
-   "id": "tf54999354f3",
-   "title": "Save up to on select 13\" / 15\" MacBook Air (M5)",
-   "price": 60.0,
-   "old_price": null,
-   "store": "Best Buy",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20520099&tid=20520099&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=9b896842f60511f1926ede96f6884a48&au=8391dbdb82094003b40833efb9cae459&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20520099&tid=20520099&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=9b896842f60511f1926ede96f6884a48&au=8391dbdb82094003b40833efb9cae459&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/3/3/2/8/0/4/4/7/300x300/22902885.thumb",
-   "posted": "2026-12-12T06:00:36+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "pc",
-   "cat_label": "Computadoras",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Best Buy",
-     "price": 60.0,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20520099&tid=20520099&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=9b896842f60511f1926ede96f6884a48&au=8391dbdb82094003b40833efb9cae459&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
-  },
-  {
-   "id": "t3ae7e49d8bc",
-   "title": "ORGBRO X3 Mini Bluetooth Thermal Sticker Printer + Free S&H",
-   "price": 9.99,
-   "old_price": 29.99,
-   "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20517306&pno=1386111&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=ed39d822f5ea11f19eeb2e5504083858&au=ea858390fee048a488e8174451895bed&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20517306&pno=1386111&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=ed39d822f5ea11f19eeb2e5504083858&au=ea858390fee048a488e8174451895bed&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/8/3/9/2/300x300/22895427.thumb",
-   "posted": "2026-12-12T05:10:10+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "net",
-   "cat_label": "Redes y accesorios",
-   "refurb": false,
-   "glitch": false,
-   "code": "F3F17G8A",
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 9.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20517306&pno=1386111&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=ed39d822f5ea11f19eeb2e5504083858&au=ea858390fee048a488e8174451895bed&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
   }
  ],
- "updated": "2026-12-14T00:21:45+00:00"
+ "updated": "2026-12-14T00:27:19+00:00"
 }
