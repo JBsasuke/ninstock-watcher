@@ -311,7 +311,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20528217&tid=20528217&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=599de5c2f78911f1a4990251471dd2ff&au=635d41a90fd04ac9b137780a9034f665&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-14T06:41:11+00:00",
+   "checked_at": "2026-12-14T12:45:26+00:00",
    "real_price": 59.99,
    "real_old": null,
    "category_ok": true
@@ -332,7 +332,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20528217&tid=20528217&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=5a8919acf78911f1ba9ff28146bd3d16&au=bb93c61cf8b64ba986646708af44e46c&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-14T06:41:13+00:00",
+   "checked_at": "2026-12-14T12:45:27+00:00",
    "real_price": 59.99,
    "real_old": null,
    "category_ok": true
@@ -626,7 +626,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20525406&pno=1387080&prop=diavail-true%7Cdincp-0%7Cdinpd-12%7Cdipgavail-true&pv=879dbe80f75611f1aaa312a94a669c39&au=5e0a4ab029f3498f979e5cf92f101fc2&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-14T06:41:14+00:00",
+   "checked_at": "2026-12-14T12:45:29+00:00",
    "real_price": 39.99,
    "real_old": 59.99,
    "category_ok": true
@@ -798,7 +798,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Retailer&sdtid=20525979&tid=20525979&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=35208a7af72411f1a5bffafd01b1338f&au=c498ffb0a7304f45a9d5a4d9324e5eda&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-14T06:41:16+00:00",
+   "checked_at": "2026-12-14T12:45:31+00:00",
    "real_price": 399.97,
    "real_old": 529.99,
    "category_ok": true
@@ -819,7 +819,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Retailer&sdtid=20525979&tid=20525979&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=36156f2cf72411f1b692124f5a1256bc&au=d018dce31ac244b595a1f34adadc4ab5&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-14T06:41:18+00:00",
+   "checked_at": "2026-12-14T12:45:33+00:00",
    "real_price": 399.97,
    "real_old": 529.99,
    "category_ok": true
@@ -1007,6 +1007,8 @@
    "posted": "2026-12-13T17:00:31+00:00",
    "needs_cat": false,
    "refurb": false,
+   "code": "DOUBLE10",
+   "code_until": null,
    "store_url": "https://www.amazon.com/dp/2290023466",
    "page_checked": true,
    "link_v": 3,
@@ -2060,7 +2062,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20524593&tid=20524593&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=a40381a0f6f111f19d10da3676831bf8&au=df8ae387f08443bd8d53598a457d728f&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-14T06:41:20+00:00",
+   "checked_at": "2026-12-14T12:45:35+00:00",
    "real_price": 39.99,
    "real_old": 59.99,
    "category_ok": true
@@ -2081,7 +2083,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20524593&tid=20524593&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=a4e80f6ef6f111f19c88960db8d6a7a8&au=4ce2f534e90a47019f5ecacf98c53446&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-14T06:41:21+00:00",
+   "checked_at": "2026-12-14T12:45:37+00:00",
    "real_price": 39.99,
    "real_old": 59.99,
    "category_ok": true
@@ -11632,6 +11634,24 @@
    "real_old": 199.99
   },
   {
+   "id": "t56746b46159",
+   "title": "Acer Revo Box AI Mini PC Desktop: Ryzen AI 9 465, 16GB DDR5, 512GB SSD $679.99",
+   "price": 679.99,
+   "old_price": 879.99,
+   "store": "Best Buy",
+   "url": "https://slickdeals.net/f/20528262-acer-revo-box-ai-mini-pc-desktop-ryzen-ai-9-465-16gb-ddr5-512gb-ssd-679-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/22919844.thumb",
+   "posted": "2026-12-14T06:49:20+00:00",
+   "cat": "pc",
+   "cat_label": "Computadoras",
+   "prio": 1,
+   "refurb": false,
+   "checked_at": "2026-12-14T12:46:32+00:00",
+   "real_price": 679.99,
+   "real_old": 879.99,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20528262&tid=20528262&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=6344903ef7bc11f1a10186acfabd73a3&au=6994c96d624e47b2b981b8215318d9a3&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "ted316324be0",
    "title": "Asus ExpertBook B5 14\", Intel Ultra 7 255H, 32GB DDR5, 512GB SSD, 14\" 2560 x 1600 144hz display, (B5405) Laptop - $899.99",
    "price": 899.99,
@@ -11750,10 +11770,10 @@
    "cat_label": "Computadoras",
    "prio": 1,
    "refurb": false,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20528076&tid=20528076&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=b8835f7cf7bb11f18f4c02e3a7814159&au=c1414676d0da415e95b04f6ad4ce92c8&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-14T12:41:45+00:00",
    "real_price": 499.0,
-   "real_old": 999.0,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20528076&tid=20528076&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=b8835f7cf7bb11f18f4c02e3a7814159&au=c1414676d0da415e95b04f6ad4ce92c8&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_old": 999.0
   },
   {
    "id": "t441367d0078",
@@ -13041,8 +13061,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20521794&pno=1386894&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=b98a9cdcf7bb11f1aa14aab1d3a92da9&au=b0c1c531f30f45539215166226879b7c&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-14T12:41:47+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20521794&pno=1386894&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=6448225cf7bc11f194ca0a1bf4bc64c9&au=942100fb07a745cf986e8d03c79bf163&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-14T12:46:33+00:00",
    "real_price": 1.98,
    "real_old": 12.99
   },
@@ -13708,7 +13728,7 @@
    "prio": 7,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/20119101646",
-   "checked_at": "2026-12-14T12:41:49+00:00",
+   "checked_at": "2026-12-14T12:46:35+00:00",
    "real_price": 4.99,
    "real_old": 13.99
   },
@@ -15049,8 +15069,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20522286&tid=20522286&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=bbca887cf7bb11f1b138623c7d09ff73&au=2ca7f57a8fe64487a45fc5801e91f1ee&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-14T12:41:51+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20522286&tid=20522286&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=666d8d74f7bc11f1b5a302e3a7814159&au=9a227146699647e9baf01d43c8f7444a&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-14T12:46:37+00:00",
    "real_price": 4.97,
    "real_old": 9.97
   },
@@ -15086,7 +15106,7 @@
    "prio": 7,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/19959900540",
-   "checked_at": "2026-12-14T12:41:53+00:00",
+   "checked_at": "2026-12-14T12:46:39+00:00",
    "real_price": 4.99,
    "real_old": 15.98
   },
@@ -15104,7 +15124,7 @@
    "prio": 7,
    "refurb": false,
    "store_url": "https://www.walmart.com/ip/19959900540",
-   "checked_at": "2026-12-14T12:41:55+00:00",
+   "checked_at": "2026-12-14T12:46:41+00:00",
    "real_price": 4.99,
    "real_old": 15.98
   },
@@ -15598,8 +15618,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20521794&pno=1386894&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=bf3c402cf7bb11f1a3fb0a1bf4bc64c9&au=e374116fef4c47dbbd88b7c7d16fb41e&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-14T12:41:57+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Ace+Hardware&sdtid=20521794&pno=1386894&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=69bc8782f7bc11f1a90d0a1bf4bc64c9&au=a8f51d78973c47d1b7f2b7c96f272fd9&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-14T12:46:43+00:00",
    "real_price": 1.98,
    "real_old": 12.99
   },
@@ -15696,24 +15716,6 @@
    "refurb": false,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521368&pno=1386423&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=6476eff6f64a11f1bcfb6247be4618df&au=a1758804da734d6f8a8f7b64eb796aa7&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-12T16:38:00+00:00",
-   "real_price": 104.0,
-   "real_old": 149.99
-  },
-  {
-   "id": "td49aa48d830",
-   "title": "Apple Airpods 5 w/ ANC & Wireless Charging Case $104 + Free S&H",
-   "price": 104.0,
-   "old_price": 149.99,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20521368-apple-airpods-5-w-anc-wireless-charging-case-104-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/1/5/0/7/0/1/0/300x300/22905129.thumb",
-   "posted": "2026-12-12T16:34:14+00:00",
-   "cat": "audio",
-   "cat_label": "Audio",
-   "prio": 6,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20521368&pno=1386423&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=4dcb366ef64e11f1951e9a9fe7feb245&au=41f606ba2b62400885f4ff627a697311&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-12T17:06:00+00:00",
    "real_price": 104.0,
    "real_old": 149.99
   }
@@ -15932,6 +15934,33 @@
      "store": "AppleTV",
      "price": 19.99,
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20519709&pno=1387314&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=df42d6d2f79411f18e264efd56fa2e57&au=297d522074a649e6a2160cefc2a1dad9&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
+  {
+   "id": "t56746b46159",
+   "title": "Acer Revo Box AI Mini PC Desktop: Ryzen AI 9 465, 16GB DDR5, 512GB SSD",
+   "price": 679.99,
+   "old_price": 879.99,
+   "store": "Best Buy",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20528262&tid=20528262&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=6344903ef7bc11f1a10186acfabd73a3&au=6994c96d624e47b2b981b8215318d9a3&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20528262&tid=20528262&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=6344903ef7bc11f1a10186acfabd73a3&au=6994c96d624e47b2b981b8215318d9a3&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/22919844.thumb",
+   "posted": "2026-12-14T06:49:20+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "pc",
+   "cat_label": "Computadoras",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Best Buy",
+     "price": 679.99,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20528262&tid=20528262&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=6344903ef7bc11f1a10186acfabd73a3&au=6994c96d624e47b2b981b8215318d9a3&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18875,8 +18904,8 @@
    "price": 249.99,
    "old_price": 449.99,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20519667&pno=1386414&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=c08130aaf7bb11f193bc0a1bf4bc64c9&au=73d0b316d8d94f6287cfb7cd8c7b324d&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20519667&pno=1386414&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=c08130aaf7bb11f193bc0a1bf4bc64c9&au=73d0b316d8d94f6287cfb7cd8c7b324d&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20519667&pno=1386414&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-false&pv=6ad20476f7bc11f1b17b8667e015d1ae&au=eabb88d9d04b4999a7f3d56bc3b2e040&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20519667&pno=1386414&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-false&pv=6ad20476f7bc11f1b17b8667e015d1ae&au=eabb88d9d04b4999a7f3d56bc3b2e040&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/1/1/4/9/0/0/1/2/300x300/22901475.thumb",
    "posted": "2026-12-12T16:08:15+00:00",
    "kind": "tech",
@@ -18892,37 +18921,10 @@
     {
      "store": "Amazon",
      "price": 249.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20519667&pno=1386414&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=c08130aaf7bb11f193bc0a1bf4bc64c9&au=73d0b316d8d94f6287cfb7cd8c7b324d&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
-  },
-  {
-   "id": "t9ee410b5ba5",
-   "title": "CMF by Nothing Watch 3 Pro Smartwatch (4 Colors) + Free S&H",
-   "price": 55.0,
-   "old_price": 79.0,
-   "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20514360&pno=1385784&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=c1a0f3bcf7bb11f1930b36b64ac9658b&au=c000793e55524227ac9dd3d4129d7423&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20514360&pno=1385784&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=c1a0f3bcf7bb11f1930b36b64ac9658b&au=c000793e55524227ac9dd3d4129d7423&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/4/0/4/0/3/4/4/300x300/22886826.thumb",
-   "posted": "2026-12-12T14:13:44+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "tablet",
-   "cat_label": "Tablets y teléfonos",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 55.0,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20514360&pno=1385784&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=c1a0f3bcf7bb11f1930b36b64ac9658b&au=c000793e55524227ac9dd3d4129d7423&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20519667&pno=1386414&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-false&pv=6ad20476f7bc11f1b17b8667e015d1ae&au=eabb88d9d04b4999a7f3d56bc3b2e040&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   }
  ],
- "updated": "2026-12-14T12:42:35+00:00"
+ "updated": "2026-12-14T12:47:20+00:00"
 }
