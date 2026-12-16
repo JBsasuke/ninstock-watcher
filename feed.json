@@ -14,13 +14,13 @@
    "posted": "2026-12-16T00:40:56+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-12-16T00:43:58+00:00",
-   "category_ok": true,
-   "real_price": 19.99,
-   "real_old": 29.99,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Target&sdtid=20536782&pno=1388346&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=c7507c68f8e911f1947c8e3d192841c9&au=fac7bd35972b46878f823f2a1a127b18&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-12-16T00:43:58+00:00",
+   "real_price": 19.99,
+   "real_old": 29.99,
+   "category_ok": true
   },
   {
    "id": "e7d410c4f8af",
@@ -403,7 +403,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20537685&tid=20537685&prop=diavail-true%7Cdincp-2%7Cdinpd-3%7Cdipgavail-true&pv=a021a18af8b711f18155c62002681c17&au=5d14fc91f5c6498690a0bec76960c295&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-15T18:44:57+00:00",
+   "checked_at": "2026-12-16T00:48:33+00:00",
    "real_price": 11.99,
    "real_old": 60.0,
    "category_ok": true
@@ -487,7 +487,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Target&sdtid=20536782&tid=20536782&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=a104c85cf8b711f1986972e8c48466a9&au=148c8214c0bb4047a6a88ea22499bcd1&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-15T18:44:59+00:00",
+   "checked_at": "2026-12-16T00:48:34+00:00",
    "real_price": 19.99,
    "real_old": 29.99,
    "category_ok": true
@@ -796,7 +796,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+eBay&sdtid=20536134&tid=20536134&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=144f7618f89511f1893a3ef5f75f047e&au=b3c693fac7734617a0019efe41a3786e&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-15T22:47:29+00:00",
+   "checked_at": "2026-12-16T00:48:40+00:00",
    "real_price": 21.16,
    "real_old": 39.99,
    "category_ok": true
@@ -819,7 +819,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+eBay&sdtid=20536134&tid=20536134&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=1540985ef89511f1ba2776fcc3311155&au=7d6660561de2474396f8d4e7dfd44309&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-15T22:47:31+00:00",
+   "checked_at": "2026-12-16T00:48:42+00:00",
    "real_price": 21.16,
    "real_old": 39.99,
    "category_ok": true
@@ -2702,7 +2702,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20528082&tid=20528082&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=5cfae1e0f78711f181631688f96bd087&au=38aaa446f1f347098e9670131f8da441&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-15T18:45:03+00:00",
+   "checked_at": "2026-12-16T00:48:38+00:00",
    "real_price": 329.99,
    "real_old": 399.99,
    "category_ok": true
@@ -3105,7 +3105,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Target&sdtid=20524893&pno=1386897&prop=diavail-true%7Cdincp-1%7Cdinpd-4%7Cdipgavail-true&pv=5b14dde0f78711f19253e657bbe50fd9&au=b889808753484817a302c8bb1eb970fe&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-15T18:45:00+00:00",
+   "checked_at": "2026-12-16T00:48:36+00:00",
    "real_price": 34.99,
    "real_old": 69.99,
    "category_ok": true
@@ -11072,6 +11072,27 @@
  ],
  "raw_tech": [
   {
+   "id": "ta77641ea307",
+   "title": "Energy Connoisseur Speakers: 2x CF-30 Floors + CC-5 Center + 2x CB-5 Bookshelf $279 & ESW-C8 Sub + Free S&H",
+   "price": 279.0,
+   "old_price": 1280.0,
+   "store": "Adorama",
+   "url": "https://slickdeals.net/f/20539056-energy-speakers-2x-cf-30-floors-cc-5-center-2x-cb-5-bookshelf-esw-c8-sub-279-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/9/5/3/2/3/300x300/22948593.thumb",
+   "posted": "2026-12-16T00:47:12+00:00",
+   "cat": "audio",
+   "cat_label": "Audio",
+   "prio": 6,
+   "refurb": false,
+   "code": "JHCE9926",
+   "code_until": null,
+   "promo": null,
+   "checked_at": "2026-12-16T00:49:34+00:00",
+   "real_price": 279.0,
+   "real_old": 1280.0,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Adorama&sdtid=20539056&pno=1388352&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=8f65107ef8ea11f18dcf46a98ed9e38a&au=c7852f792bab475683f24bebf2bef97d&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "t7967a2f6704",
    "title": "Costco Members: Winix C710 4-Stage WiFi HEPA Air Purifier w/ Extra Air Filter $100 + $5 S&H",
    "price": 99.99,
@@ -13253,8 +13274,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Loaded&sdtid=20529972&pno=1387848&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=e79ad676f8e911f19a4146e8b9a24b11&au=6977306ffb1f4dc8aa841d9f8e9a9842&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-16T00:44:52+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Loaded&sdtid=20529972&pno=1387848&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=90867632f8ea11f1aafa866a60fb9346&au=b01993e33eed43429960917360836fe1&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-16T00:49:35+00:00",
    "real_price": 3.29,
    "real_old": 36.97
   },
@@ -13493,8 +13514,8 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20534538&tid=20534538&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=e8a858eaf8e911f1801a46e8b9a24b11&au=dddf532b035a4cf6ba09d4076f192ffc&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-16T00:44:54+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20534538&tid=20534538&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=91834d4ef8ea11f18424e29ba5052506&au=91eb091b3baf4e8b939360de8a29f52d&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-16T00:49:37+00:00",
    "real_price": 4.99,
    "real_old": 12.99
   },
@@ -13748,8 +13769,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20533893&tid=20533893&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=e9c56c5ef8e911f1862ae29ba5052506&au=8baddb6d440741c9905ee0090909058e&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-16T00:44:56+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20533893&tid=20533893&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=927b1312f8ea11f1a944eefe4c303c2d&au=a09c2269d7c94ef5b4b96a6a9a0c57d7&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-16T00:49:39+00:00",
    "real_price": 2.99,
    "real_old": 5.99
   },
@@ -15374,8 +15395,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20530830&tid=20530830&prop=diavail-true%7Cdincp-0%7Cdinpd-13%7Cdipgavail-true&pv=eacf0542f8e911f182e7e29ba5052506&au=f4c2380c4f0a4160979696d420185c52&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-16T00:44:57+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20530830&tid=20530830&prop=diavail-true%7Cdincp-0%7Cdinpd-13%7Cdipgavail-true&pv=937e637cf8ea11f1aeac866a60fb9346&au=5970fb7ff65d4026bff9320603275435&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-16T00:49:40+00:00",
    "real_price": 3.96,
    "real_old": 161.0
   },
@@ -15470,27 +15491,36 @@
    "checked_at": "2026-12-14T16:34:32+00:00",
    "real_price": 99.0,
    "real_old": 149.0
-  },
-  {
-   "id": "t5301d9454e4",
-   "title": "Sony SA-SW3 Wireless Subwoofer for Soundbars $199.99 + Free Shipping",
-   "price": 199.99,
-   "old_price": 449.99,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20530575-sony-sa-sw3-wireless-subwoofer-for-soundbars-199-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/1/7/2/2/9/6/4/300x300/22926360.thumb",
-   "posted": "2026-12-14T15:51:04+00:00",
-   "cat": "tv",
-   "cat_label": "Televisores",
-   "prio": 3,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20530575&tid=20530575&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=6d2e2fc6f81e11f1ad589264ed820fd7&au=012cd5fc8776407a8c96912faa1a3604&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-15T00:28:19+00:00",
-   "real_price": 199.99,
-   "real_old": 449.99
   }
  ],
  "tech": [
+  {
+   "id": "ta77641ea307",
+   "title": "Energy Connoisseur Speakers: 2x CF-30 Floors + CC-5 Center + 2x CB-5 Bookshelf & ESW-C8 Sub + Free S&H",
+   "price": 279.0,
+   "old_price": 1280.0,
+   "store": "Adorama",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Adorama&sdtid=20539056&pno=1388352&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=8f65107ef8ea11f18dcf46a98ed9e38a&au=c7852f792bab475683f24bebf2bef97d&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Adorama&sdtid=20539056&pno=1388352&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=8f65107ef8ea11f18dcf46a98ed9e38a&au=c7852f792bab475683f24bebf2bef97d&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/9/5/3/2/3/300x300/22948593.thumb",
+   "posted": "2026-12-16T00:47:12+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "audio",
+   "cat_label": "Audio",
+   "refurb": false,
+   "glitch": false,
+   "code": "JHCE9926",
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Adorama",
+     "price": 279.0,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Adorama&sdtid=20539056&pno=1388352&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=8f65107ef8ea11f18dcf46a98ed9e38a&au=c7852f792bab475683f24bebf2bef97d&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
   {
    "id": "tf54de10d2f3",
    "title": "Energy Speakers: 2x CF-30 Floors + CC-5 Center + 2x CB-5 Bookshelf + ESW-C8 Sub + Free S&H",
@@ -17327,8 +17357,8 @@
    "price": 4.99,
    "old_price": 12.99,
    "store": "Woot!",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20534538&tid=20534538&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=e8a858eaf8e911f1801a46e8b9a24b11&au=dddf532b035a4cf6ba09d4076f192ffc&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20534538&tid=20534538&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=e8a858eaf8e911f1801a46e8b9a24b11&au=dddf532b035a4cf6ba09d4076f192ffc&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20534538&tid=20534538&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=91834d4ef8ea11f18424e29ba5052506&au=91eb091b3baf4e8b939360de8a29f52d&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20534538&tid=20534538&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=91834d4ef8ea11f18424e29ba5052506&au=91eb091b3baf4e8b939360de8a29f52d&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/1/5/9/4/1/5/9/300x300/22934961.thumb",
    "posted": "2026-12-15T05:46:54+00:00",
    "kind": "tech",
@@ -17344,7 +17374,7 @@
     {
      "store": "Woot!",
      "price": 4.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20534538&tid=20534538&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=e8a858eaf8e911f1801a46e8b9a24b11&au=dddf532b035a4cf6ba09d4076f192ffc&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20534538&tid=20534538&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=91834d4ef8ea11f18424e29ba5052506&au=91eb091b3baf4e8b939360de8a29f52d&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18617,8 +18647,8 @@
    "price": 3.96,
    "old_price": 161.0,
    "store": "Walmart",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20530830&tid=20530830&prop=diavail-true%7Cdincp-0%7Cdinpd-13%7Cdipgavail-true&pv=eacf0542f8e911f182e7e29ba5052506&au=f4c2380c4f0a4160979696d420185c52&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20530830&tid=20530830&prop=diavail-true%7Cdincp-0%7Cdinpd-13%7Cdipgavail-true&pv=eacf0542f8e911f182e7e29ba5052506&au=f4c2380c4f0a4160979696d420185c52&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20530830&tid=20530830&prop=diavail-true%7Cdincp-0%7Cdinpd-13%7Cdipgavail-true&pv=937e637cf8ea11f1aeac866a60fb9346&au=5970fb7ff65d4026bff9320603275435&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20530830&tid=20530830&prop=diavail-true%7Cdincp-0%7Cdinpd-13%7Cdipgavail-true&pv=937e637cf8ea11f1aeac866a60fb9346&au=5970fb7ff65d4026bff9320603275435&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/0/4/6/9/6/300x300/22926993.thumb",
    "posted": "2026-12-14T16:36:18+00:00",
    "kind": "tech",
@@ -18634,7 +18664,7 @@
     {
      "store": "Walmart",
      "price": 3.96,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20530830&tid=20530830&prop=diavail-true%7Cdincp-0%7Cdinpd-13%7Cdipgavail-true&pv=eacf0542f8e911f182e7e29ba5052506&au=f4c2380c4f0a4160979696d420185c52&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20530830&tid=20530830&prop=diavail-true%7Cdincp-0%7Cdinpd-13%7Cdipgavail-true&pv=937e637cf8ea11f1aeac866a60fb9346&au=5970fb7ff65d4026bff9320603275435&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18691,34 +18721,7 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20516502&pno=1386291&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a0245f40f7d811f19faecaef194a3c5c&au=595402fc7bd74c18ab32860403b95a06&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
-  },
-  {
-   "id": "td7f830c04ee",
-   "title": "5x 1KG Elegoo PETG Glitter 3D Printer Filament",
-   "price": 55.0,
-   "old_price": null,
-   "store": "ELEGOO",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+ELEGOO&sdtid=20530635&tid=20530635&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=c8dbf372f80411f18d6e563c70b4896e&au=da4d3e3598854981872b86cd11764405&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+ELEGOO&sdtid=20530635&tid=20530635&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=c8dbf372f80411f18d6e563c70b4896e&au=da4d3e3598854981872b86cd11764405&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/3/9/9/5/4/3/300x300/22926567.thumb",
-   "posted": "2026-12-14T16:00:12+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "net",
-   "cat_label": "Redes y accesorios",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "ELEGOO",
-     "price": 55.0,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+ELEGOO&sdtid=20530635&tid=20530635&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=c8dbf372f80411f18d6e563c70b4896e&au=da4d3e3598854981872b86cd11764405&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
   }
  ],
- "updated": "2026-12-16T00:45:36+00:00"
+ "updated": "2026-12-16T00:50:19+00:00"
 }
