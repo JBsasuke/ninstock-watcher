@@ -35,13 +35,13 @@
    "posted": "2026-12-16T01:20:04+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-12-16T01:24:19+00:00",
-   "category_ok": true,
-   "real_price": 479.0,
-   "real_old": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20539632&tid=20539632&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=6a28ec9af8ef11f184e1eef299139272&au=a7763d0bc0cd42f09eca02588086c9c8&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-12-16T01:24:19+00:00",
+   "real_price": 479.0,
+   "real_old": null,
+   "category_ok": true
   },
   {
    "id": "f8fda5480ba0",
@@ -11586,6 +11586,9 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
+   "code": "PAYPAL75",
+   "code_until": null,
+   "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Samsung&sdtid=20532765&pno=1388142&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=8a6fd9acf8bb11f18eba2600fe937710&au=1317230fa0394befaa1ab2f4eab22324&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-15T19:12:59+00:00",
    "real_price": 639.99,
@@ -11799,6 +11802,23 @@
    "checked_at": "2026-12-15T18:32:32+00:00",
    "real_price": 49.0,
    "real_old": 149.95
+  },
+  {
+   "id": "tae0f878864b",
+   "title": "YMMV: 35\" Subzero Arctic Plow Telescoping Snow Broom & Ice Scraper w/ Foam Head $4.55 + Free Store Pick-Up",
+   "price": 4.55,
+   "old_price": 22.99,
+   "store": "Advance Auto Parts",
+   "url": "https://slickdeals.net/f/20537190-ymmv-35-subzero-arctic-plow-telescoping-snow-broom-ice-scraper-w-foam-head-4-55-free-store-pick-up?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/3/0/6/6/3/5/5/9/300x300/22943073.thumb",
+   "posted": "2026-12-15T17:12:25+00:00",
+   "cat": "home",
+   "cat_label": "Hogar",
+   "prio": 20,
+   "refurb": false,
+   "checked_at": "2026-12-16T01:29:40+00:00",
+   "real_price": 4.55,
+   "real_old": 22.99
   },
   {
    "id": "t2be6e8c0e7f",
@@ -13370,8 +13390,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Loaded&sdtid=20529972&pno=1387848&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=8ca24f64f8ef11f1aa6af2461d7f870b&au=a07eb2c5c427413696d27f71906b5064&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-16T01:25:16+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Loaded&sdtid=20529972&pno=1387848&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=2a8f2440f8f011f18adb4669d791465e&au=8fa6fe1203254ca3bad2272d84c426ec&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-16T01:29:41+00:00",
    "real_price": 3.29,
    "real_old": 36.97
   },
@@ -13610,8 +13630,8 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20534538&tid=20534538&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=8da0af00f8ef11f19c6b42233fc41266&au=82a4a06a2c1b456f9668c2ec3ba013c8&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-16T01:25:18+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20534538&tid=20534538&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=2ba327b4f8f011f1a64f42233fc41266&au=fc03edbb2a154c4480247f8ca6a1f8f1&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-16T01:29:43+00:00",
    "real_price": 4.99,
    "real_old": 12.99
   },
@@ -15457,24 +15477,6 @@
    "checked_at": "2026-12-14T17:02:11+00:00",
    "real_price": 1749.0,
    "real_old": 1999.0
-  },
-  {
-   "id": "tc900e3962c0",
-   "title": "ASUS ROG G700 (2026) Gaming Desktop PC: Intel Ultra 7 265KF, RTX 5070 Prime (12GB), 32GB DDR5, 1TB SSD $1749",
-   "price": 1749.0,
-   "old_price": 1999.0,
-   "store": "Walmart",
-   "url": "https://slickdeals.net/f/20530839-asus-rog-g700-2026-gaming-desktop-pc-intel-ultra-7-265kf-rtx-5070-prime-12gb-32gb-ddr5-1tb-ssd-1749?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/22927257.thumb",
-   "posted": "2026-12-14T16:37:44+00:00",
-   "cat": "pc",
-   "cat_label": "Computadoras",
-   "prio": 1,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20530839&tid=20530839&prop=diavail-true%7Cdincp-1%7Cdinpd-0%7Cdipgavail-false&pv=416d9132f7e311f180aeba269fa7354b&au=01437d62beca402ba4fcaedcc1739e8b&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-14T17:24:45+00:00",
-   "real_price": 1749.0,
-   "real_old": 1999.0
   }
  ],
  "tech": [
@@ -15926,7 +15928,7 @@
    "cat_label": "Tablets y teléfonos",
    "refurb": false,
    "glitch": false,
-   "code": null,
+   "code": "PAYPAL75",
    "code_until": null,
    "promo": null,
    "offers": [
@@ -17476,8 +17478,8 @@
    "price": 4.99,
    "old_price": 12.99,
    "store": "Woot!",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20534538&tid=20534538&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=8da0af00f8ef11f19c6b42233fc41266&au=82a4a06a2c1b456f9668c2ec3ba013c8&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20534538&tid=20534538&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=8da0af00f8ef11f19c6b42233fc41266&au=82a4a06a2c1b456f9668c2ec3ba013c8&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20534538&tid=20534538&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=2ba327b4f8f011f1a64f42233fc41266&au=fc03edbb2a154c4480247f8ca6a1f8f1&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20534538&tid=20534538&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=2ba327b4f8f011f1a64f42233fc41266&au=fc03edbb2a154c4480247f8ca6a1f8f1&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/1/5/9/4/1/5/9/300x300/22934961.thumb",
    "posted": "2026-12-15T05:46:54+00:00",
    "kind": "tech",
@@ -17493,7 +17495,7 @@
     {
      "store": "Woot!",
      "price": 4.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20534538&tid=20534538&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=8da0af00f8ef11f19c6b42233fc41266&au=82a4a06a2c1b456f9668c2ec3ba013c8&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20534538&tid=20534538&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=2ba327b4f8f011f1a64f42233fc41266&au=fc03edbb2a154c4480247f8ca6a1f8f1&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18707,5 +18709,5 @@
    ]
   }
  ],
- "updated": "2026-12-16T01:26:02+00:00"
+ "updated": "2026-12-16T01:30:25+00:00"
 }
