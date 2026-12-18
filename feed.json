@@ -3137,13 +3137,13 @@
    "posted": "2026-12-16T04:27:44+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-12-18T13:35:22+00:00",
-   "category_ok": true,
-   "real_price": 14.99,
-   "real_old": 39.99,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20539596&pno=1388427&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=df8af20efae711f1a4ee2e0343b5a207&au=da832948bd8643c0b6ab66ca95ae1345&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-12-18T13:35:22+00:00",
+   "real_price": 14.99,
+   "real_old": 39.99,
+   "category_ok": true
   },
   {
    "id": "8ba50c6f0adb",
@@ -3158,13 +3158,13 @@
    "posted": "2026-12-16T02:24:08+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-12-18T13:35:24+00:00",
-   "category_ok": true,
-   "real_price": 39.96,
-   "real_old": 49.99,
    "store_url": "https://www.walmart.com/ip/18682050435",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-12-18T13:35:24+00:00",
+   "real_price": 39.96,
+   "real_old": 49.99,
+   "category_ok": true
   }
  ],
  "deku_checked": "2026-12-18T13:35:25+00:00",
@@ -11224,6 +11224,22 @@
  ],
  "raw_tech": [
   {
+   "id": "t2d18b1845ec",
+   "title": "The Count of Monte Cristo: Alexandre Dumas (Grapevine Press) $0",
+   "price": 0.0,
+   "old_price": null,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20553999-the-count-of-monte-cristo-alexandre-dumas-grapevine-press-0?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/3/0/4/6/9/6/300x300/22988430.thumb",
+   "posted": "2026-12-18T13:08:23+00:00",
+   "cat": "home",
+   "cat_label": "Hogar",
+   "prio": 20,
+   "refurb": false,
+   "checked_at": "2026-12-18T13:40:24+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20553999&tid=20553999&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=93e95088fae811f1a5b38606f90a8fa7&au=947f0454b30d4206a61d748caff1473f&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "t303b6e0ded9",
    "title": "Vornado Velocity 3R Whole Room Space Heater w/ Timer (White) $53 + Free S&H",
    "price": 52.99,
@@ -11346,6 +11362,24 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20552955&tid=20552955&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=4ed5f0e4fadb11f19790ea08688c03fc&au=d31d1912e37c4d06b49a62b933c8af15&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-18T12:05:25+00:00",
    "real_price": 1999.99
+  },
+  {
+   "id": "tae888efd6a2",
+   "title": "Beats Studio Pro Wireless Noise Cancelling Over-Ear Headphones (Duotone Gray) $139.99 + Free Shipping",
+   "price": 139.99,
+   "old_price": 299.99,
+   "store": "Best Buy",
+   "url": "https://slickdeals.net/f/20552922-beats-studio-pro-wireless-noise-cancelling-over-ear-headphones-duotone-gray-139-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/4/0/4/0/3/4/4/300x300/22985370.thumb",
+   "posted": "2026-12-18T08:34:07+00:00",
+   "cat": "audio",
+   "cat_label": "Audio",
+   "prio": 6,
+   "refurb": false,
+   "checked_at": "2026-12-18T13:40:26+00:00",
+   "real_price": 139.99,
+   "real_old": 299.99,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20552922&tid=20552922&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-false&pv=94d49610fae811f19d1c0e992b5a3eef&au=0482a3d07b544cd2b795906039d50719&action_source=Deal+Details+-+Sticky+Bar+CTA"
   },
   {
    "id": "t5011a78b55c",
@@ -13004,8 +13038,8 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20549058&tid=20549058&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=2f3235d8fae811f1b85922db5ef16a6b&au=51eefaa16d6a411fb79a4a56977628e4&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-18T13:37:36+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20549058&tid=20549058&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=95d9c076fae811f1b1008606f90a8fa7&au=6840d0bea80445d5a6843a599ea1fbed&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-18T13:40:28+00:00",
    "real_price": 4.99,
    "real_old": 15.99
   },
@@ -13220,8 +13254,8 @@
    "code": "COLO50M1",
    "code_until": null,
    "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20542428&pno=1389246&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=306c44a2fae811f18597deec947ed922&au=aad661781c534c89886dd1eea0121c7e&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-18T13:37:38+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20542428&pno=1389246&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=97125138fae811f1b7fd16593a7d3f84&au=91e9640ff0b940048395283187b90bf8&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-18T13:40:30+00:00",
    "real_price": 3.59,
    "real_old": 5.99
   },
@@ -13241,8 +13275,8 @@
    "code": "COLO50M1",
    "code_until": null,
    "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20542428&pno=1389246&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=318094cefae811f1aa8d22db5ef16a6b&au=ee5a48a1d6c3424aa3c43cdb82f5c5e3&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-18T13:37:40+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20542428&pno=1389246&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=980f6f26fae811f191113234be4f9162&au=f6879d3b3c1c4271af477aa5e155953a&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-18T13:40:31+00:00",
    "real_price": 3.59,
    "real_old": 5.99
   },
@@ -13645,7 +13679,7 @@
    "id": "td6b464a6931",
    "title": "Back to the Future, Ghostbusters or The Savage Dragon: The Complete Animated Series (SD Digital TV Show) $4.99 Each via AppleTV",
    "price": 4.99,
-   "old_price": 56.0,
+   "old_price": 57.0,
    "store": "AppleTV",
    "url": "https://slickdeals.net/f/20547852-back-to-the-future-ghostbusters-or-the-savage-dragon-the-complete-animated-series-sd-digital-tv-show-4-99-each-via-appletv?utm_source=rss&utm_content=ht&utm_medium=RSS2",
    "image": "https://static.slickdealscdn.com/attachment/8/6/6/3/0/300x300/22971747.thumb",
@@ -13654,10 +13688,10 @@
    "cat_label": "Televisores",
    "prio": 3,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20547852&tid=20547852&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=32c6768cfae811f1836a7e77d418161f&au=a61d4e772fa1476888359045f34d3138&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-18T13:37:42+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20547852&tid=20547852&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=99099f14fae811f1bf32c64f7285f7d0&au=2756cc596d414102a18e77a72511a63b&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-18T13:40:33+00:00",
    "real_price": 4.99,
-   "real_old": 56.0
+   "real_old": 57.0
   },
   {
    "id": "t26f4107fa3c",
@@ -13871,8 +13905,8 @@
    "cat_label": "Televisores",
    "prio": 3,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20541570&pno=1389057&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=33cd3c32fae811f1af44725f59fe4e1b&au=a82de5dd8d484cd2807e5728fea6e8cc&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-18T13:37:43+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20541570&pno=1389057&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=9a18a22efae811f1ba2eea08688c03fc&au=89e8683ed46c45798d6de44ba1ca6263&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-18T13:40:35+00:00",
    "real_price": 4.99,
    "real_old": 39.99
   },
@@ -14793,8 +14827,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Lowe%27s&sdtid=20545965&tid=20545965&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=34f25fcafae811f1a5b2fe00724d7eac&au=bf1e1b00f0b74d5cbecda95077effbb7&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-18T13:37:46+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Lowe%27s&sdtid=20545965&tid=20545965&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=9b4ec27cfae811f1ba268e868c884f89&au=2e7ba8b9ecb54fe28ccfdbc85d0d9c49&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-18T13:40:37+00:00",
    "real_price": 3.48,
    "real_old": 12.48
   },
@@ -15299,8 +15333,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20541075&pno=1388856&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=362427defae811f1ae6e0aa949976159&au=5c7f9380a6234c81bb85b0cbfa56e8cf&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-18T13:37:47+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20541075&pno=1388856&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=9c5e1ac8fae811f19852325f68fa6b15&au=7ffaa95175ba436f9b4236a24d911142&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-18T13:40:39+00:00",
    "real_price": 1.97,
    "real_old": 77.0
   },
@@ -15660,47 +15694,6 @@
    "checked_at": "2026-12-16T19:23:40+00:00",
    "real_price": 199.0,
    "real_old": 849.99
-  },
-  {
-   "id": "tf99bec20132",
-   "title": "Refurb: Dyson V11 Outsize Cordless Vacuum Cleaner (Red) $200 + Free S&H",
-   "price": 199.0,
-   "old_price": 849.99,
-   "store": "eBay",
-   "url": "https://slickdeals.net/f/20540301-refurb-dyson-v11-outsize-cordless-vacuum-cleaner-red-200-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/8/4/2/5/8/4/300x300/22951740.thumb",
-   "posted": "2026-12-16T19:19:25+00:00",
-   "cat": "home",
-   "cat_label": "Hogar",
-   "prio": 20,
-   "refurb": true,
-   "code": "SHOPGIFTS20",
-   "code_until": null,
-   "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+eBay&sdtid=20540301&pno=1388769&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=272387ccf98d11f1a72cfe7512d30925&au=920010f643c444b1a98eefe3379c118c&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-16T20:13:27+00:00",
-   "real_price": 199.0,
-   "real_old": 849.99
-  },
-  {
-   "id": "t298f09186df",
-   "title": "JAYO FilaDryer J1，2-in-1 Split Design for Simultaneous Drying & Printing + 4rolls Basic Filament 1.1kg  - 50% off $40.5",
-   "price": 40.5,
-   "old_price": 80.99,
-   "store": "Slickdeals",
-   "url": "https://slickdeals.net/f/20544387-jayo-filadryer-j1-2-in-1-split-design-for-simultaneous-drying-printing-4rolls-basic-filament-1-1kg-50-off-40-5?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/1/4/0/4/7/3/300x300/22962753.thumb",
-   "posted": "2026-12-16T19:18:04+00:00",
-   "cat": "home",
-   "cat_label": "Hogar",
-   "prio": 20,
-   "refurb": false,
-   "code": "J1FLASH50",
-   "code_until": null,
-   "promo": null,
-   "checked_at": "2026-12-17T06:52:59+00:00",
-   "real_price": 40.5,
-   "real_old": 80.99
   }
  ],
  "tech": [
@@ -15836,6 +15829,33 @@
      "store": "Best Buy",
      "price": 1999.99,
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20552955&tid=20552955&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=4ed5f0e4fadb11f19790ea08688c03fc&au=d31d1912e37c4d06b49a62b933c8af15&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
+  {
+   "id": "tae888efd6a2",
+   "title": "Beats Studio Pro Wireless Noise Cancelling Over-Ear Headphones (Duotone Gray)",
+   "price": 139.99,
+   "old_price": 299.99,
+   "store": "Best Buy",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20552922&tid=20552922&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-false&pv=94d49610fae811f19d1c0e992b5a3eef&au=0482a3d07b544cd2b795906039d50719&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20552922&tid=20552922&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-false&pv=94d49610fae811f19d1c0e992b5a3eef&au=0482a3d07b544cd2b795906039d50719&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/4/0/4/0/3/4/4/300x300/22985370.thumb",
+   "posted": "2026-12-18T08:34:07+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "audio",
+   "cat_label": "Audio",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Best Buy",
+     "price": 139.99,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20552922&tid=20552922&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-false&pv=94d49610fae811f19d1c0e992b5a3eef&au=0482a3d07b544cd2b795906039d50719&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -17540,8 +17560,8 @@
    "price": 4.99,
    "old_price": 15.99,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20549058&tid=20549058&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=2f3235d8fae811f1b85922db5ef16a6b&au=51eefaa16d6a411fb79a4a56977628e4&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20549058&tid=20549058&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=2f3235d8fae811f1b85922db5ef16a6b&au=51eefaa16d6a411fb79a4a56977628e4&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20549058&tid=20549058&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=95d9c076fae811f1b1008606f90a8fa7&au=6840d0bea80445d5a6843a599ea1fbed&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20549058&tid=20549058&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=95d9c076fae811f1b1008606f90a8fa7&au=6840d0bea80445d5a6843a599ea1fbed&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/1/6/8/8/6/8/6/7/300x300/22974987.thumb",
    "posted": "2026-12-17T17:04:47+00:00",
    "kind": "tech",
@@ -17557,7 +17577,7 @@
     {
      "store": "Amazon",
      "price": 4.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20549058&tid=20549058&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=2f3235d8fae811f1b85922db5ef16a6b&au=51eefaa16d6a411fb79a4a56977628e4&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20549058&tid=20549058&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=95d9c076fae811f1b1008606f90a8fa7&au=6840d0bea80445d5a6843a599ea1fbed&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -17729,8 +17749,8 @@
    "price": 3.59,
    "old_price": 5.99,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20542428&pno=1389246&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=306c44a2fae811f18597deec947ed922&au=aad661781c534c89886dd1eea0121c7e&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20542428&pno=1389246&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=306c44a2fae811f18597deec947ed922&au=aad661781c534c89886dd1eea0121c7e&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20542428&pno=1389246&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=97125138fae811f1b7fd16593a7d3f84&au=91e9640ff0b940048395283187b90bf8&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20542428&pno=1389246&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=97125138fae811f1b7fd16593a7d3f84&au=91e9640ff0b940048395283187b90bf8&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/2/1/7/8/3/1/2/4/300x300/22956816.thumb",
    "posted": "2026-12-17T15:43:44+00:00",
    "kind": "tech",
@@ -17746,7 +17766,7 @@
     {
      "store": "Amazon",
      "price": 3.59,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20542428&pno=1389246&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=306c44a2fae811f18597deec947ed922&au=aad661781c534c89886dd1eea0121c7e&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20542428&pno=1389246&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=97125138fae811f1b7fd16593a7d3f84&au=91e9640ff0b940048395283187b90bf8&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18105,10 +18125,10 @@
    "id": "td6b464a6931",
    "title": "Back to the Future, Ghostbusters or The Savage Dragon: The Complete Animated Series (SD Digital TV Show) Each",
    "price": 4.99,
-   "old_price": 56.0,
+   "old_price": 57.0,
    "store": "AppleTV",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20547852&tid=20547852&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=32c6768cfae811f1836a7e77d418161f&au=a61d4e772fa1476888359045f34d3138&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20547852&tid=20547852&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=32c6768cfae811f1836a7e77d418161f&au=a61d4e772fa1476888359045f34d3138&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20547852&tid=20547852&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=99099f14fae811f1bf32c64f7285f7d0&au=2756cc596d414102a18e77a72511a63b&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20547852&tid=20547852&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=99099f14fae811f1bf32c64f7285f7d0&au=2756cc596d414102a18e77a72511a63b&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/8/6/6/3/0/300x300/22971747.thumb",
    "posted": "2026-12-17T13:41:19+00:00",
    "kind": "tech",
@@ -18124,7 +18144,7 @@
     {
      "store": "AppleTV",
      "price": 4.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20547852&tid=20547852&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=32c6768cfae811f1836a7e77d418161f&au=a61d4e772fa1476888359045f34d3138&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20547852&tid=20547852&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=99099f14fae811f1bf32c64f7285f7d0&au=2756cc596d414102a18e77a72511a63b&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18296,8 +18316,8 @@
    "price": 4.99,
    "old_price": 39.99,
    "store": "AppleTV",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20541570&pno=1389057&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=33cd3c32fae811f1af44725f59fe4e1b&au=a82de5dd8d484cd2807e5728fea6e8cc&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20541570&pno=1389057&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=33cd3c32fae811f1af44725f59fe4e1b&au=a82de5dd8d484cd2807e5728fea6e8cc&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20541570&pno=1389057&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=9a18a22efae811f1ba2eea08688c03fc&au=89e8683ed46c45798d6de44ba1ca6263&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20541570&pno=1389057&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=9a18a22efae811f1ba2eea08688c03fc&au=89e8683ed46c45798d6de44ba1ca6263&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/8/6/6/3/0/300x300/22954413.thumb",
    "posted": "2026-12-17T10:57:39+00:00",
    "kind": "tech",
@@ -18313,7 +18333,7 @@
     {
      "store": "AppleTV",
      "price": 4.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20541570&pno=1389057&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=33cd3c32fae811f1af44725f59fe4e1b&au=a82de5dd8d484cd2807e5728fea6e8cc&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20541570&pno=1389057&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=9a18a22efae811f1ba2eea08688c03fc&au=89e8683ed46c45798d6de44ba1ca6263&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18910,34 +18930,7 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+B%26H+Photo+Video&sdtid=20546478&tid=20546478&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=f11c41c8fa3611f18f4b6a8f01a91d16&au=30fe3ea6b4f248519ea02d7ffc677a97&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
-  },
-  {
-   "id": "tbb8944a8d83",
-   "title": "BestBuy YMMV Samsung - Q-series Soundbar HW-Q800F 5.1.2 ch",
-   "price": 233.99,
-   "old_price": 1099.99,
-   "store": "Best Buy",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20546430&tid=20546430&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=3d6c3a76fa1211f18497b6011f79984d&au=2d256f9af30845b29e3bc42a677404ab&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20546430&tid=20546430&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=3d6c3a76fa1211f18497b6011f79984d&au=2d256f9af30845b29e3bc42a677404ab&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/1/7/2/0/4/4/8/300x300/22968300.thumb",
-   "posted": "2026-12-17T05:22:43+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "tv",
-   "cat_label": "Televisores",
-   "refurb": true,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Best Buy",
-     "price": 233.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20546430&tid=20546430&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=3d6c3a76fa1211f18497b6011f79984d&au=2d256f9af30845b29e3bc42a677404ab&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
   }
  ],
- "updated": "2026-12-18T13:38:23+00:00"
+ "updated": "2026-12-18T13:41:10+00:00"
 }
