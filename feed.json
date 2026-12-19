@@ -14,13 +14,13 @@
    "posted": "2026-12-19T21:05:18+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-12-19T21:06:43+00:00",
-   "category_ok": true,
-   "real_price": 13.99,
-   "real_old": 39.99,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20560629&pno=1390287&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=177e8726fbf011f1a3fac23a06b33226&au=3c01e582541b4d4381d68547b2c7e929&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-12-19T21:06:43+00:00",
+   "real_price": 13.99,
+   "real_old": 39.99,
+   "category_ok": true
   },
   {
    "id": "3ea805e41b11",
@@ -458,7 +458,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20559183&tid=20559183&prop=diavail-true%7Cdincp-2%7Cdinpd-3%7Cdipgavail-true&pv=19aac146fb8b11f1b2b8e2857e7b60d5&au=ec1fd348cbd64d5e961216a5f5a67a53&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-19T15:07:01+00:00",
+   "checked_at": "2026-12-19T21:11:06+00:00",
    "real_price": 55.99,
    "real_old": 69.99,
    "category_ok": true
@@ -1435,13 +1435,14 @@
    "posted": "2026-12-18T08:52:55+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-12-19T15:07:03+00:00",
+   "checked_at": "2026-12-19T21:11:08+00:00",
    "category_ok": true,
    "real_price": 39.99,
    "real_old": 69.99,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20552250&pno=1389672&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=945c6abefac011f1abbf8606f90a8fa7&au=6b310291d0a141498eba9a7ab3ae8afd&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "expired": true
   },
   {
    "id": "a72d3b89d06c",
@@ -11222,6 +11223,24 @@
  ],
  "raw_tech": [
   {
+   "id": "t2d1aa8cd063",
+   "title": "Select Accounts: 240-Ct Nature's Bounty 3mg Melatonin Quick Dissolve Tablets $3.75 w/ S&S",
+   "price": 3.74,
+   "old_price": 11.88,
+   "store": "Amazon",
+   "url": "https://slickdeals.net/f/20558037-240-count-nature-s-bounty-3mg-melatonin-quick-dissolve-tablets-cherry-3-74-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/3/5/6/4/5/1/8/7/300x300/22998918.thumb",
+   "posted": "2026-12-19T21:09:11+00:00",
+   "cat": "tablet",
+   "cat_label": "Tablets y teléfonos",
+   "prio": 5,
+   "refurb": false,
+   "checked_at": "2026-12-19T21:11:58+00:00",
+   "real_price": 3.74,
+   "real_old": 11.88,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=d34f58a4fbf011f1a2f4de71cfa3fb9d&au=285619b449f4494da7c64496716ec56c&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "tf15861150e6",
    "title": "Samsung EDU/EPP Galaxy S26U 1 TB with $300 credit for accessories $724 $724.99",
    "price": 724.99,
@@ -11251,10 +11270,9 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Samsung&sdtid=20560974&tid=20560974&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=382a3146fbf011f194586acd3a1af309&au=f8082d0b55764fd19b59325473c043e9&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-19T21:07:38+00:00",
-   "real_price": 724.99,
-   "real_old": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Samsung&sdtid=20560974&tid=20560974&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=382a3146fbf011f194586acd3a1af309&au=f8082d0b55764fd19b59325473c043e9&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_price": 724.99
   },
   {
    "id": "t29818962b51",
@@ -12728,8 +12746,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&tid=20558037&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=394e5cdcfbf011f1b291c23a06b33226&au=e7738743fa09428ca85346557048e019&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-19T21:07:40+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=d42d3c6efbf011f1ad64360289f7a255&au=89c33b3beb174783b5d396f3bd38191c&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-19T21:11:59+00:00",
    "real_price": 3.74,
    "real_old": 11.88
   },
@@ -13246,8 +13264,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Lowe%27s&sdtid=20556495&tid=20556495&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=3a9bfb08fbf011f1b934e6a9f76ef77a&au=2bad24cc76d2499d98609d416f0b63c6&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-19T21:07:42+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Lowe%27s&sdtid=20556495&tid=20556495&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=d51ea9c8fbf011f1a69d1afe3039cfb7&au=312be52ef3e74c078cb6034b581862bc&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-19T21:12:01+00:00",
    "real_price": 4.98,
    "real_old": 13.03
   },
@@ -14014,8 +14032,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20553138&pno=1389783&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=3b9160fcfbf011f19df6b222bbc8513a&au=65c1a2523cc9467183cfe7f1bad59f59&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-19T21:07:43+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20553138&pno=1389783&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=d61cd7d2fbf011f1b77c0e343f0b24f7&au=611fe35969cb405697b897edec09da0a&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-19T21:12:03+00:00",
    "real_price": 4.49,
    "real_old": 8.99
   },
@@ -14742,8 +14760,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20553138&pno=1389783&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=3c82a67efbf011f1aa2c6acd3a1af309&au=797d34e0b07d4a92b060511cb54b3687&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-19T21:07:45+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20553138&pno=1389783&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=d7069b74fbf011f1a899b222bbc8513a&au=901780b42c924762af47478405f4ffcf&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-19T21:12:04+00:00",
    "real_price": 4.49,
    "real_old": 8.99
   },
@@ -15592,30 +15610,36 @@
    "checked_at": "2026-12-18T07:32:16+00:00",
    "real_price": 12.29,
    "real_old": 35.99
-  },
-  {
-   "id": "t2501f42c3ca",
-   "title": "Tecknet X27 Bone Conduction Bluetooth 6.0 Open-Ear Headphones w/ IPX5 & 10H Playtime (Black) $9.99 + Free Shipping w/ Prime or on $35+",
-   "price": 9.99,
-   "old_price": 25.99,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20552088-tecknet-x27-bone-conduction-bluetooth-6-0-open-ear-headphones-w-ipx5-10h-playtime-black-9-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/3/1/5/9/4/1/5/9/300x300/22982991.thumb",
-   "posted": "2026-12-18T05:26:08+00:00",
-   "cat": "audio",
-   "cat_label": "Audio",
-   "prio": 6,
-   "refurb": false,
-   "code": "SENV1WKB",
-   "code_until": null,
-   "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20552088&tid=20552088&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=33c0ff76faa711f1bc5622f0afa8034e&au=07e59b50819a4e078352477e19feb891&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-18T05:52:26+00:00",
-   "real_price": 9.99,
-   "real_old": 25.99
   }
  ],
  "tech": [
+  {
+   "id": "t2d1aa8cd063",
+   "title": "240-Ct Nature's Bounty 3mg Melatonin Quick Dissolve Tablets",
+   "price": 3.74,
+   "old_price": 11.88,
+   "store": "Amazon",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=d34f58a4fbf011f1a2f4de71cfa3fb9d&au=285619b449f4494da7c64496716ec56c&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=d34f58a4fbf011f1a2f4de71cfa3fb9d&au=285619b449f4494da7c64496716ec56c&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/3/5/6/4/5/1/8/7/300x300/22998918.thumb",
+   "posted": "2026-12-19T21:09:11+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "tablet",
+   "cat_label": "Tablets y teléfonos",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 3.74,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=d34f58a4fbf011f1a2f4de71cfa3fb9d&au=285619b449f4494da7c64496716ec56c&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
   {
    "id": "t29818962b51",
    "title": "Apple MacBook Pro: 14\", M5 Pro, 24GB RAM, 2TB SSD",
@@ -16939,8 +16963,8 @@
    "price": 3.74,
    "old_price": 11.88,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&tid=20558037&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=394e5cdcfbf011f1b291c23a06b33226&au=e7738743fa09428ca85346557048e019&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&tid=20558037&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=394e5cdcfbf011f1b291c23a06b33226&au=e7738743fa09428ca85346557048e019&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=d42d3c6efbf011f1ad64360289f7a255&au=89c33b3beb174783b5d396f3bd38191c&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=d42d3c6efbf011f1ad64360289f7a255&au=89c33b3beb174783b5d396f3bd38191c&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/5/6/4/5/1/8/7/300x300/22998918.thumb",
    "posted": "2026-12-19T02:28:34+00:00",
    "kind": "tech",
@@ -16956,7 +16980,7 @@
     {
      "store": "Amazon",
      "price": 3.74,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&tid=20558037&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=394e5cdcfbf011f1b291c23a06b33226&au=e7738743fa09428ca85346557048e019&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=d42d3c6efbf011f1ad64360289f7a255&au=89c33b3beb174783b5d396f3bd38191c&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18816,34 +18840,7 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20553084&tid=20553084&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=9e562ad0fb3011f1be8e1e4c40cbac96&au=06dc7f20b0d94fa2804fb3099ecdb67a&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
-  },
-  {
-   "id": "tb47013ed0a6",
-   "title": "Nothing Ear (3) ANC True Wireless Earbuds (Black or White)",
-   "price": 94.0,
-   "old_price": 149.0,
-   "store": "Best Buy",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20553078&tid=20553078&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=125abfe0fb0411f19f37de656870bcdb&au=49d9fffecfd145358aacdb8854fa8717&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20553078&tid=20553078&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=125abfe0fb0411f19f37de656870bcdb&au=49d9fffecfd145358aacdb8854fa8717&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/4/0/4/0/3/4/4/300x300/22986018.thumb",
-   "posted": "2026-12-18T09:24:48+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "audio",
-   "cat_label": "Audio",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Best Buy",
-     "price": 94.0,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20553078&tid=20553078&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=125abfe0fb0411f19f37de656870bcdb&au=49d9fffecfd145358aacdb8854fa8717&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
   }
  ],
- "updated": "2026-12-19T21:08:22+00:00"
+ "updated": "2026-12-19T21:12:38+00:00"
 }
