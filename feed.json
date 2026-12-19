@@ -182,13 +182,13 @@
    "posted": "2026-12-19T11:54:05+00:00",
    "needs_cat": true,
    "refurb": false,
-   "checked_at": "2026-12-19T15:02:43+00:00",
-   "category_ok": true,
-   "real_price": 17.0,
-   "real_old": 57.0,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20559426&tid=20559426&prop=diavail-true%7Cdincp-0%7Cdinpd-7%7Cdipgavail-true&pv=3db4ad68fbbd11f1ac04b6746dae21d5&au=e642c2db6196422a9a6fcbd30053f594&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-12-19T15:02:43+00:00",
+   "real_price": 17.0,
+   "real_old": 57.0,
+   "category_ok": true
   },
   {
    "id": "5f9e95e4d706",
@@ -227,7 +227,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20559183&tid=20559183&prop=diavail-true%7Cdincp-2%7Cdinpd-3%7Cdipgavail-true&pv=19aac146fb8b11f1b2b8e2857e7b60d5&au=ec1fd348cbd64d5e961216a5f5a67a53&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-19T09:03:47+00:00",
+   "checked_at": "2026-12-19T15:07:01+00:00",
    "real_price": 55.99,
    "real_old": 69.99,
    "category_ok": true
@@ -1177,7 +1177,7 @@
    "posted": "2026-12-18T08:52:55+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-12-19T09:03:49+00:00",
+   "checked_at": "2026-12-19T15:07:03+00:00",
    "category_ok": true,
    "real_price": 39.99,
    "real_old": 69.99,
@@ -11157,6 +11157,24 @@
  ],
  "raw_tech": [
   {
+   "id": "t3128b63408f",
+   "title": "New Verizon Customers: 4x Unlimited Welcome + 4x 256 GB iPhone 18 Pro $100/month for 36 months after Bill Credits + Taxes & Fees + Free S&H",
+   "price": 100.0,
+   "old_price": 253.32,
+   "store": "Verizon",
+   "url": "https://slickdeals.net/f/20543277-new-verizon-customers-4x-unlimited-welcome-4x-256-gb-iphone-18-pro-100-month-for-36-months-after-bill-credits-taxes-fees?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/1/8/6/3/2/3/2/300x300/23002896.thumb",
+   "posted": "2026-12-19T15:07:30+00:00",
+   "cat": "tablet",
+   "cat_label": "Tablets y teléfonos",
+   "prio": 5,
+   "refurb": false,
+   "checked_at": "2026-12-19T15:07:53+00:00",
+   "real_price": 100.0,
+   "real_old": 253.32,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Verizon&sdtid=20543277&pno=1390215&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=f68583c6fbbd11f1890de6a9f76ef77a&au=72777567a20b4b9f95aeb8fb7267394d&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "t28f1d11e17b",
    "title": "[Costco] AT&T Port-In: 4x iPhone 18 Pro 256GB (No Trade-In) + 4 Lines ~$101/mo + $400 Shop Card",
    "price": 101.0,
@@ -11613,8 +11631,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20556954&pno=1390074&prop=diavail-true%7Cdincp-1%7Cdinpd-1%7Cdipgavail-true&pv=5b8b9202fbbd11f189619232f2448cc6&au=77a215d5a5034429a0dfc76ac076d628&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-19T15:03:33+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20556954&pno=1390074&prop=diavail-true%7Cdincp-1%7Cdinpd-1%7Cdipgavail-true&pv=f77f0914fbbd11f1b8a53af3a59eb1b5&au=edbea289a79c4cb3a6f37cad01a39375&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-19T15:07:54+00:00",
    "real_price": 1.97,
    "real_old": 4.97
   },
@@ -11801,8 +11819,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&tid=20558037&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=5c99ff26fbbd11f18809c23a06b33226&au=bf590e77e2734515a7ab9da415479c61&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-19T15:03:34+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&tid=20558037&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=f8895486fbbd11f1a09572d27be8e0d2&au=722d6274cf1e4ca29634f289dcb82852&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-19T15:07:56+00:00",
    "real_price": 3.74,
    "real_old": 11.88
   },
@@ -12010,6 +12028,9 @@
    "cat_label": "Audio",
    "prio": 6,
    "refurb": false,
+   "code": "JHCE9926",
+   "code_until": null,
+   "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Adorama&sdtid=20556735&pno=1389942&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=652e4618fb3d11f1a8bbe64f83bf7454&au=01a87b2de6634ddaa5d99b6882b8ba64&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-18T23:47:33+00:00",
    "real_price": 379.0,
@@ -12277,8 +12298,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Lowe%27s&sdtid=20556495&tid=20556495&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=5da2358cfbbd11f1b4c472d27be8e0d2&au=0fb849c364094a7881f60703ec902359&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-19T15:03:36+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Lowe%27s&sdtid=20556495&tid=20556495&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=f98cb4f4fbbd11f19f57e6a9f76ef77a&au=ab34d28a84dd4d879dcea7f85250097a&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-19T15:07:58+00:00",
    "real_price": 4.98,
    "real_old": 13.03
   },
@@ -12972,8 +12993,8 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20555313&tid=20555313&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=5ee2b6d8fbbd11f1920b921cdcd4e604&au=58589327a0cb4eef9ae474411fa69b69&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-19T15:03:38+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20555313&tid=20555313&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=fa9d7ec8fbbd11f18b22e6a9f76ef77a&au=a355e292b5a7443193d39445cd309f1b&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-19T15:08:00+00:00",
    "real_price": 0.99,
    "real_old": 8.99
   },
@@ -12990,8 +13011,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20553138&pno=1389783&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=5fe64824fbbd11f1ad57c23a06b33226&au=9a8dd30b0d484190bd5d6fffa29b089c&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-19T15:03:40+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20553138&pno=1389783&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=fb973026fbbd11f1b7273af3a59eb1b5&au=ce3ae96fb9cb46bca8f4027c9e1e9698&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-19T15:08:01+00:00",
    "real_price": 4.49,
    "real_old": 8.99
   },
@@ -13697,8 +13718,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20553138&pno=1389783&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=60de4e20fbbd11f199fcfe5b4a847068&au=fdf8410d34e64470896a194f92492b86&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-19T15:03:42+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20553138&pno=1389783&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=fc9a34b4fbbd11f1a2853af3a59eb1b5&au=b37e2f9a914d4c308ee46b05ac08d8bd&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-19T15:08:03+00:00",
    "real_price": 4.49,
    "real_old": 8.99
   },
@@ -15576,30 +15597,36 @@
    "checked_at": "2026-12-18T12:28:31+00:00",
    "real_price": 110.17,
    "real_old": 199.99
-  },
-  {
-   "id": "tc38a04d416a",
-   "title": "2-pk 45W wegear Nano Foldable USB-C Wall Charger (Black or White) $12",
-   "price": 11.99,
-   "old_price": 25.99,
-   "store": "Amazon",
-   "url": "https://slickdeals.net/f/20542557-2-count-45w-wegear-nano-foldable-usb-c-wall-chargers-black-or-white-11-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/2/0/3/1/1/5/0/300x300/22957275.thumb",
-   "posted": "2026-12-17T20:11:11+00:00",
-   "cat": "net",
-   "cat_label": "Redes y accesorios",
-   "prio": 7,
-   "refurb": false,
-   "code": "1BKN0YX3",
-   "code_until": null,
-   "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20542557&pno=1389402&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=27e06670fa5611f1ba2c5669d37fb027&au=46fb8bf69f344e8fbf66ddd5507092c0&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-17T20:12:17+00:00",
-   "real_price": 11.99,
-   "real_old": 25.99
   }
  ],
  "tech": [
+  {
+   "id": "t3128b63408f",
+   "title": "New Verizon Customers: 4x Unlimited Welcome + 4x 256 GB iPhone 18 Pro /month for 36 months after Bill Credits + Taxes & Fees + Free S&H",
+   "price": 100.0,
+   "old_price": 253.32,
+   "store": "Verizon",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Verizon&sdtid=20543277&pno=1390215&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=f68583c6fbbd11f1890de6a9f76ef77a&au=72777567a20b4b9f95aeb8fb7267394d&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Verizon&sdtid=20543277&pno=1390215&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=f68583c6fbbd11f1890de6a9f76ef77a&au=72777567a20b4b9f95aeb8fb7267394d&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/1/8/6/3/2/3/2/300x300/23002896.thumb",
+   "posted": "2026-12-19T15:07:30+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "tablet",
+   "cat_label": "Tablets y teléfonos",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Verizon",
+     "price": 100.0,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Verizon&sdtid=20543277&pno=1390215&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=f68583c6fbbd11f1890de6a9f76ef77a&au=72777567a20b4b9f95aeb8fb7267394d&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
   {
    "id": "tdfeb78cc523",
    "title": "LG Partner Store: 65\" LG B6 OLED AI 4K 120Hz Smart TV (2026) + Free Delivery",
@@ -16221,8 +16248,8 @@
    "price": 3.74,
    "old_price": 11.88,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&tid=20558037&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=5c99ff26fbbd11f18809c23a06b33226&au=bf590e77e2734515a7ab9da415479c61&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&tid=20558037&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=5c99ff26fbbd11f18809c23a06b33226&au=bf590e77e2734515a7ab9da415479c61&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&tid=20558037&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=f8895486fbbd11f1a09572d27be8e0d2&au=722d6274cf1e4ca29634f289dcb82852&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&tid=20558037&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=f8895486fbbd11f1a09572d27be8e0d2&au=722d6274cf1e4ca29634f289dcb82852&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/5/6/4/5/1/8/7/300x300/22998918.thumb",
    "posted": "2026-12-19T02:28:34+00:00",
    "kind": "tech",
@@ -16238,7 +16265,7 @@
     {
      "store": "Amazon",
      "price": 3.74,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&tid=20558037&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=5c99ff26fbbd11f18809c23a06b33226&au=bf590e77e2734515a7ab9da415479c61&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&tid=20558037&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=f8895486fbbd11f1a09572d27be8e0d2&au=722d6274cf1e4ca29634f289dcb82852&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -16420,7 +16447,7 @@
    "cat_label": "Audio",
    "refurb": false,
    "glitch": false,
-   "code": null,
+   "code": "JHCE9926",
    "code_until": null,
    "promo": null,
    "offers": [
@@ -17355,8 +17382,8 @@
    "price": 0.99,
    "old_price": 8.99,
    "store": "Best Buy",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20555313&tid=20555313&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=5ee2b6d8fbbd11f1920b921cdcd4e604&au=58589327a0cb4eef9ae474411fa69b69&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20555313&tid=20555313&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=5ee2b6d8fbbd11f1920b921cdcd4e604&au=58589327a0cb4eef9ae474411fa69b69&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20555313&tid=20555313&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=fa9d7ec8fbbd11f18b22e6a9f76ef77a&au=a355e292b5a7443193d39445cd309f1b&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20555313&tid=20555313&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=fa9d7ec8fbbd11f18b22e6a9f76ef77a&au=a355e292b5a7443193d39445cd309f1b&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/1/3/0/6/8/2/0/7/300x300/22992570.thumb",
    "posted": "2026-12-18T16:28:30+00:00",
    "kind": "tech",
@@ -17372,7 +17399,7 @@
     {
      "store": "Best Buy",
      "price": 0.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20555313&tid=20555313&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=5ee2b6d8fbbd11f1920b921cdcd4e604&au=58589327a0cb4eef9ae474411fa69b69&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20555313&tid=20555313&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=fa9d7ec8fbbd11f18b22e6a9f76ef77a&au=a355e292b5a7443193d39445cd309f1b&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18800,34 +18827,7 @@
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20552283&tid=20552283&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=ea240cd4fad111f1b123fe00724d7eac&au=f5560d251b7c4f4187ede6d623d486a7&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
-  },
-  {
-   "id": "t6580bce6ff3",
-   "title": "Google Pixel 11 Pro 256 Unlocked with 12 mo GoogleFi Unlim Essentials",
-   "price": 674.0,
-   "old_price": 1099.0,
-   "store": "Google Play",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Google+Play&sdtid=20552280&tid=20552280&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=c9372c02face11f1aa4d965f273eb481&au=3ed3d1b01ce041eb84f784fb7fd11d2e&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Google+Play&sdtid=20552280&tid=20552280&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=c9372c02face11f1aa4d965f273eb481&au=3ed3d1b01ce041eb84f784fb7fd11d2e&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/9/0/8/5/9/8/300x300/22983249.thumb",
-   "posted": "2026-12-18T06:05:31+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "tablet",
-   "cat_label": "Tablets y teléfonos",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Google Play",
-     "price": 674.0,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Google+Play&sdtid=20552280&tid=20552280&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=c9372c02face11f1aa4d965f273eb481&au=3ed3d1b01ce041eb84f784fb7fd11d2e&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
   }
  ],
- "updated": "2026-12-19T15:04:16+00:00"
+ "updated": "2026-12-19T15:08:35+00:00"
 }
