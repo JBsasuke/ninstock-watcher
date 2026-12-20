@@ -20,15 +20,40 @@ permissions:
   contents: write
   actions: write
 
-concurrency:
-  group: vigilante
-  # Solo el botón manual corta la corrida en marcha; el respaldo y la cadena esperan su turno
-  cancel-in-progress: ${{ github.event_name == 'workflow_dispatch' && !inputs.cadena }}
-
 jobs:
+  # El respaldo (reloj de GitHub) solo arranca si la cadena NO está corriendo. Antes se quedaba en cola y GitHub lo
+  # cancelaba, y en Actions salían muchas corridas grises (canceladas) que parecían errores.
+  ver:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    outputs:
+      correr: ${{ steps.mirar.outputs.correr }}
+    steps:
+      - id: mirar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then echo "correr=si" >> "$GITHUB_OUTPUT"; exit 0; fi
+          otras=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow vigilante.yml --limit 20 \
+                    --json databaseId,status --jq '[.[] | select(.databaseId != ${{ github.run_id }}) |
+                    select(.status == "in_progress" or .status == "queued" or .status == "pending" or .status == "waiting")] | length' || echo 0)
+          if [ "${otras:-0}" -gt 0 ]; then
+            echo "La cadena ya está corriendo ($otras); el respaldo no hace falta."
+            echo "correr=no" >> "$GITHUB_OUTPUT"
+          else
+            echo "La cadena no está corriendo: el respaldo la arranca."
+            echo "correr=si" >> "$GITHUB_OUTPUT"
+          fi
+
   revisar:
+    needs: ver
+    if: needs.ver.outputs.correr == 'si'
     runs-on: ubuntu-latest
     timeout-minutes: 345
+    concurrency:
+      group: vigilante
+      # Solo el botón manual corta la corrida en marcha; la cadena espera su turno
+      cancel-in-progress: ${{ github.event_name == 'workflow_dispatch' && !inputs.cadena }}
     steps:
       - uses: actions/checkout@v4
         with:
