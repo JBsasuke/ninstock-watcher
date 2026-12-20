@@ -12,7 +12,9 @@
     "re2-ns2": "https://cdn.dekudeals.com/images/73e6c732df603bfd4d3abdf46dec8728d4a96076/w540.jpg",
     "re3-ns2": "https://cdn.dekudeals.com/images/4053919b9e1d206a1b73838ba4d3605ec4c95854/w540.jpg",
     "re4-ns2": "https://cdn.dekudeals.com/images/3d5ab5a8ab7628d890ce8a9b431bf87de427395e/w540.jpg",
-    "ff7-revelation-ns2": "https://cdn.dekudeals.com/images/e29eab46242cf65c1390a4f853d600792bd69e95/w540.jpg"
+    "ff7-revelation-ns2": "https://cdn.dekudeals.com/images/e29eab46242cf65c1390a4f853d600792bd69e95/w540.jpg",
+    "duskbloods-consola": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Hardware/121640-nintendo-switch-2-the-duskbloods-limited-edition-package-2000x2000",
+    "duskbloods-ce": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Software/128779-nintendo-switch-2-the-duskbloods-collectors-edition-all-items-1200x675"
   },
   "zelda40-consola:nintendo": {
     "status": "agotado",
@@ -290,7 +292,11 @@
     "re2-ns2": "2026-11-13",
     "re3-ns2": "2026-11-13",
     "re4-ns2": "2026-11-13",
-    "ff7-revelation-ns2": "2026-11-13"
+    "ff7-revelation-ns2": "2026-11-13",
+    "duskbloods-consola": "2026-12-20",
+    "duskbloods-ce": "2026-12-20",
+    "auto-injustice-3-collector-s-edition": "2026-12-20",
+    "auto-rain-world-anthology-collector-s-edition": "2026-12-20"
   },
   "ff7-revelation-ns2:amazon": {
     "status": "disponible",
@@ -687,5 +693,77 @@
   "amiibo-young-zelda:nintendo": {
     "status": "agotado",
     "since": "2026-12-12T02:37:32+00:00"
+  },
+  "duskbloods-consola:nintendo": {
+    "status": "agotado",
+    "since": "2026-12-20T08:54:27+00:00"
+  },
+  "duskbloods-ce:nintendo": {
+    "status": "disponible",
+    "since": "2026-12-20T08:54:27+00:00"
+  },
+  "_auto_products": [
+    {
+      "id": "auto-injustice-3-collector-s-edition",
+      "name": "Injustice 3 Collector's Edition",
+      "kind": "juego",
+      "auto": true,
+      "stores": [],
+      "image_pages": [
+        "https://www.dekudeals.com/items/injustice-3-collectors-edition"
+      ],
+      "added": "2026-12-20",
+      "deku_page": "https://www.dekudeals.com/items/injustice-3-collectors-edition",
+      "release_date": "2027-04-22",
+      "image": "https://cdn.dekudeals.com/images/851cbdecea3bf163098f7d588e11a8bfae3f02e9/w540.jpg",
+      "seen": "2026-12-20"
+    },
+    {
+      "id": "auto-rain-world-anthology-collector-s-edition",
+      "name": "Rain World Anthology Collector's Edition",
+      "kind": "juego",
+      "auto": true,
+      "stores": [],
+      "image_pages": [
+        "https://www.dekudeals.com/items/rain-world-anthology-collectors-edition"
+      ],
+      "added": "2026-12-20",
+      "deku_page": "https://www.dekudeals.com/items/rain-world-anthology-collectors-edition",
+      "release_date": "2027-02-18",
+      "image": "https://cdn.dekudeals.com/images/040f9268d22a9dcc642ad2a05921ef1073028f8a/w540.jpg",
+      "seen": "2026-12-20"
+    }
+  ],
+  "auto-injustice-3-collector-s-edition:target": {
+    "status": "disponible",
+    "since": "2026-12-20T08:55:58+00:00"
+  },
+  "auto-injustice-3-collector-s-edition:walmart": {
+    "status": "disponible",
+    "since": "2026-12-20T08:55:59+00:00"
+  },
+  "auto-injustice-3-collector-s-edition:best buy": {
+    "status": "agotado",
+    "since": "2026-12-20T08:55:59+00:00"
+  },
+  "auto-injustice-3-collector-s-edition:gamestop": {
+    "status": "agotado",
+    "since": "2026-12-20T08:55:59+00:00"
+  },
+  "auto-rain-world-anthology-collector-s-edition:amazon": {
+    "status": "disponible",
+    "since": "2026-12-20T08:55:59+00:00"
+  },
+  "auto-rain-world-anthology-collector-s-edition:gamestop": {
+    "status": "disponible",
+    "since": "2026-12-20T08:55:59+00:00"
+  },
+  "auto-rain-world-anthology-collector-s-edition:target": {
+    "status": "disponible",
+    "since": "2026-12-20T08:56:00+00:00"
+  },
+  "auto-rain-world-anthology-collector-s-edition:walmart": {
+    "status": "disponible",
+    "since": "2026-12-20T08:56:00+00:00"
   }
 }

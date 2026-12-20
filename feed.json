@@ -1893,7 +1893,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20552901&tid=20552901&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=27293118fabe11f19a250aa949976159&au=ad9fd0963e2a404a8b062b064a16046a&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-20T02:54:17+00:00",
+   "checked_at": "2026-12-20T08:55:55+00:00",
    "real_price": 23.99,
    "real_old": 59.99,
    "category_ok": true
@@ -2593,7 +2593,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20551611&tid=20551611&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=9c8eb1aefa8b11f199955289cb1dcdd0&au=b13730fb498446e8a866122f93b4088b&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-20T02:54:19+00:00",
+   "checked_at": "2026-12-20T08:55:56+00:00",
    "real_price": 19.99,
    "real_old": 29.99,
    "category_ok": true
@@ -10593,6 +10593,53 @@
    ]
   },
   {
+   "id": "duskbloods-consola",
+   "name": "Switch 2 The Duskbloods Edición Limitada",
+   "kind": "consola",
+   "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Hardware/121640-nintendo-switch-2-the-duskbloods-limited-edition-package-2000x2000",
+   "note": "Sale el 18 mar 2027 · $519.99 (no trae el juego)",
+   "release_date": "2027-03-18",
+   "added": "2026-12-20",
+   "stores": [
+    {
+     "store": "Nintendo",
+     "url": "https://www.nintendo.com/us/store/products/nintendo-switch-2-the-duskbloods-limited-edition-121640/",
+     "status": "agotado",
+     "since": "2026-12-20T08:54:27+00:00"
+    },
+    {
+     "store": "Best Buy",
+     "url": "https://www.bestbuy.com/product/switch-2-the-duskbloods-limited-edition/J7GSL57HHP",
+     "status": "desconocido",
+     "since": null
+    }
+   ]
+  },
+  {
+   "id": "duskbloods-ce",
+   "name": "The Duskbloods Collector's Edition",
+   "kind": "juego",
+   "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Software/128779-nintendo-switch-2-the-duskbloods-collectors-edition-all-items-1200x675",
+   "note": "Sale el 18 mar 2027 · $189.99",
+   "release_date": "2027-03-18",
+   "added": "2026-12-20",
+   "stores": [
+    {
+     "store": "Nintendo",
+     "url": "https://www.nintendo.com/us/store/products/the-duskbloods-collectors-edition-128779/",
+     "price": 189.99,
+     "status": "disponible",
+     "since": "2026-12-20T08:54:27+00:00"
+    },
+    {
+     "store": "Nintendo",
+     "url": "https://www.nintendo.com/us/store/products/the-duskbloods-collectors-edition-128779/",
+     "status": "disponible",
+     "since": "2026-12-20T08:54:27+00:00"
+    }
+   ]
+  },
+  {
    "id": "amiibo-young-link",
    "name": "amiibo Young Link (Ocarina of Time)",
    "kind": "amiibo",
@@ -10721,6 +10768,84 @@
      "url": "https://www.gamestop.com/products/final-fantasy-vii-revelation/451548.html",
      "status": "disponible",
      "since": "2026-11-13T18:01:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "auto-injustice-3-collector-s-edition",
+   "name": "Injustice 3 Collector's Edition",
+   "kind": "juego",
+   "image": "https://cdn.dekudeals.com/images/851cbdecea3bf163098f7d588e11a8bfae3f02e9/w540.jpg",
+   "note": null,
+   "release_date": "2027-04-22",
+   "added": "2026-12-20",
+   "stores": [
+    {
+     "store": "Target",
+     "url": "https://www.target.com/p/-/A-1016607472",
+     "price": 299.99,
+     "status": "disponible",
+     "since": "2026-12-20T08:55:58+00:00"
+    },
+    {
+     "store": "Walmart",
+     "url": "https://www.walmart.com/ip/21746074916",
+     "price": 299.99,
+     "status": "disponible",
+     "since": "2026-12-20T08:55:59+00:00"
+    },
+    {
+     "store": "Best Buy",
+     "url": "https://www.bestbuy.com/site/6699509.p?skuId=6699509",
+     "price": null,
+     "status": "agotado",
+     "since": "2026-12-20T08:55:59+00:00"
+    },
+    {
+     "store": "GameStop",
+     "url": "https://www.gamestop.com/products/injustice-3-collectors-edition/455455.html",
+     "price": null,
+     "status": "agotado",
+     "since": "2026-12-20T08:55:59+00:00"
+    }
+   ]
+  },
+  {
+   "id": "auto-rain-world-anthology-collector-s-edition",
+   "name": "Rain World Anthology Collector's Edition",
+   "kind": "juego",
+   "image": "https://cdn.dekudeals.com/images/040f9268d22a9dcc642ad2a05921ef1073028f8a/w540.jpg",
+   "note": null,
+   "release_date": "2027-02-18",
+   "added": "2026-12-20",
+   "stores": [
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/dp/B0HJ6K9CMK",
+     "price": 119.99,
+     "status": "disponible",
+     "since": "2026-12-20T08:55:59+00:00"
+    },
+    {
+     "store": "GameStop",
+     "url": "https://www.gamestop.com/products/rain-world-anthology-collectors-edition/451975.html",
+     "price": 119.99,
+     "status": "disponible",
+     "since": "2026-12-20T08:55:59+00:00"
+    },
+    {
+     "store": "Target",
+     "url": "https://www.target.com/p/-/A-1013618092",
+     "price": 119.99,
+     "status": "disponible",
+     "since": "2026-12-20T08:56:00+00:00"
+    },
+    {
+     "store": "Walmart",
+     "url": "https://www.walmart.com/ip/20944173701",
+     "price": 119.99,
+     "status": "disponible",
+     "since": "2026-12-20T08:56:00+00:00"
     }
    ]
   }
@@ -11294,8 +11419,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&tid=20562279&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=9d5f2c30fc5211f192ab3275277b0703&au=c22ff48355f54edaafebcf502dbcc725&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-20T08:51:58+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&tid=20562279&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=493f80a4fc5311f18bb786377272eec8&au=464ed13745674ae7b6448109a5fc534f&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-20T08:56:47+00:00",
    "real_price": 2.83,
    "real_old": 6.58
   },
@@ -11677,8 +11802,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=9e7fb45efc5211f19449364aab7c5096&au=a8c8e3dc1c2e4ba7af7b34157ca437cd&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-20T08:52:00+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=4a720a3cfc5311f19c8fbe8f617db88f&au=6579bfd5d897464b8fb4d77637ddf248&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-20T08:56:49+00:00",
    "real_price": 3.74,
    "real_old": 11.88
   },
@@ -11695,8 +11820,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=9f619108fc5211f199a47e11743c7a94&au=4c936d2bdfef4a7b9e0073160760bfe3&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-20T08:52:02+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=4b51271cfc5311f1b07b6ecefc041ab8&au=c6a08f68598e43319e38c8949b7b079c&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-20T08:56:50+00:00",
    "real_price": 3.74,
    "real_old": 11.88
   },
@@ -13408,8 +13533,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=a08781f0fc5211f1b1b286377272eec8&au=e11517dce9bd4fa5b35288f3f0469df0&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-20T08:52:03+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=4c6bd5fcfc5311f1a9ad021375b53503&au=09b2caf211fc4a0baf13b5d24426735f&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-20T08:56:52+00:00",
    "real_price": 3.74,
    "real_old": 11.88
   },
@@ -13962,8 +14087,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Lowe%27s&sdtid=20556495&tid=20556495&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=a17b7d0afc5211f199a47e11743c7a94&au=02eca346f1904445a9cf52c66dded067&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-20T08:52:05+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Lowe%27s&sdtid=20556495&tid=20556495&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-false&pv=4d52988efc5311f1a33886377272eec8&au=5d198d3a044e48cbb0d2faf5d0af4a3f&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-20T08:56:53+00:00",
    "real_price": 4.98,
    "real_old": 13.03
   },
@@ -14441,6 +14566,9 @@
    "cat_label": "Computadoras",
    "prio": 1,
    "refurb": false,
+   "code": "YOGAHOLIDAYS",
+   "code_until": null,
+   "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Lenovo&sdtid=20543016&pno=1389813&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=e2567f3cfb0d11f18f3afa61b93f3a7e&au=37016a61a91149a289560bf2669ad757&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-18T18:07:27+00:00",
    "real_price": 799.99,
@@ -14745,8 +14873,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20553138&pno=1389783&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=a263b250fc5211f1b2530607952fed78&au=a6cb42c3cf314642a9cfec9595b42d04&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-20T08:52:07+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20553138&pno=1389783&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=4e3a5584fc5311f18c7f6e362a4d72ad&au=087aadc884a24b5e85cd11c61b482ff7&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-20T08:56:55+00:00",
    "real_price": 4.49,
    "real_old": 8.99
   },
@@ -14838,8 +14966,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20555037&tid=20555037&prop=diavail-true%7Cdincp-1%7Cdinpd-2%7Cdipgavail-true&pv=a35a61d6fc5211f1af137e11743c7a94&au=8ed90de782a04cca86fb1533247ba109&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-20T08:52:08+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20555037&tid=20555037&prop=diavail-true%7Cdincp-1%7Cdinpd-2%7Cdipgavail-true&pv=4f41b5f8fc5311f1b8f796367fed0cc9&au=213d433ae7054f3e804c08e114572c14&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-20T08:56:57+00:00",
    "real_price": 0.98,
    "real_old": 77.0
   },
@@ -15510,8 +15638,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20553138&pno=1389783&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=a44b817efc5211f1a26c0e7cc160e52c&au=df69932a488c47838a3f4790e7dc7a65&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-20T08:52:10+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20553138&pno=1389783&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=5015e882fc5311f187fedacab8b53805&au=26ca6e73ab1a4c5db382de2a87955487&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-20T08:56:58+00:00",
    "real_price": 4.49,
    "real_old": 8.99
   },
@@ -15730,8 +15858,8 @@
    "price": 2.83,
    "old_price": 6.58,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&tid=20562279&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=9d5f2c30fc5211f192ab3275277b0703&au=c22ff48355f54edaafebcf502dbcc725&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&tid=20562279&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=9d5f2c30fc5211f192ab3275277b0703&au=c22ff48355f54edaafebcf502dbcc725&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&tid=20562279&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=493f80a4fc5311f18bb786377272eec8&au=464ed13745674ae7b6448109a5fc534f&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&tid=20562279&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=493f80a4fc5311f18bb786377272eec8&au=464ed13745674ae7b6448109a5fc534f&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23008350.thumb",
    "posted": "2026-12-20T05:15:07+00:00",
    "kind": "tech",
@@ -15747,7 +15875,7 @@
     {
      "store": "Amazon",
      "price": 2.83,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&tid=20562279&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=9d5f2c30fc5211f192ab3275277b0703&au=c22ff48355f54edaafebcf502dbcc725&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&tid=20562279&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=493f80a4fc5311f18bb786377272eec8&au=464ed13745674ae7b6448109a5fc534f&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -15865,8 +15993,8 @@
    "price": 3.74,
    "old_price": 11.88,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=9e7fb45efc5211f19449364aab7c5096&au=a8c8e3dc1c2e4ba7af7b34157ca437cd&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=9e7fb45efc5211f19449364aab7c5096&au=a8c8e3dc1c2e4ba7af7b34157ca437cd&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=4a720a3cfc5311f19c8fbe8f617db88f&au=6579bfd5d897464b8fb4d77637ddf248&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=4a720a3cfc5311f19c8fbe8f617db88f&au=6579bfd5d897464b8fb4d77637ddf248&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/5/6/4/5/1/8/7/300x300/22998918.thumb",
    "posted": "2026-12-19T21:09:11+00:00",
    "kind": "tech",
@@ -15882,7 +16010,7 @@
     {
      "store": "Amazon",
      "price": 3.74,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=9e7fb45efc5211f19449364aab7c5096&au=a8c8e3dc1c2e4ba7af7b34157ca437cd&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=4a720a3cfc5311f19c8fbe8f617db88f&au=6579bfd5d897464b8fb4d77637ddf248&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -17263,8 +17391,8 @@
    "price": 3.74,
    "old_price": 11.88,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=a08781f0fc5211f1b1b286377272eec8&au=e11517dce9bd4fa5b35288f3f0469df0&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=a08781f0fc5211f1b1b286377272eec8&au=e11517dce9bd4fa5b35288f3f0469df0&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=4c6bd5fcfc5311f1a9ad021375b53503&au=09b2caf211fc4a0baf13b5d24426735f&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=4c6bd5fcfc5311f1a9ad021375b53503&au=09b2caf211fc4a0baf13b5d24426735f&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/5/6/4/5/1/8/7/300x300/22998918.thumb",
    "posted": "2026-12-19T02:28:34+00:00",
    "kind": "tech",
@@ -17280,7 +17408,7 @@
     {
      "store": "Amazon",
      "price": 3.74,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=a08781f0fc5211f1b1b286377272eec8&au=e11517dce9bd4fa5b35288f3f0469df0&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=4c6bd5fcfc5311f1a9ad021375b53503&au=09b2caf211fc4a0baf13b5d24426735f&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18218,7 +18346,7 @@
    "cat_label": "Computadoras",
    "refurb": false,
    "glitch": false,
-   "code": null,
+   "code": "YOGAHOLIDAYS",
    "code_until": null,
    "promo": null,
    "offers": [
@@ -18824,5 +18952,5 @@
    ]
   }
  ],
- "updated": "2026-12-20T08:52:39+00:00"
+ "updated": "2026-12-20T08:57:28+00:00"
 }
