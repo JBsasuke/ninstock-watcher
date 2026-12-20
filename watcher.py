@@ -264,6 +264,112 @@ EXTRA_PASSES_UNTIL_S = 210   # vueltas extra hasta ~3,5 min desde que arrancó l
 PASS_GAP_S = 45
 
 
+# ------------------------------------------------------------------ Colección automática
+# Las ediciones de coleccionista nuevas (consolas de edición limitada, Collector's Edition, ediciones especiales) que
+# aparecen en las ofertas o en los lanzamientos se agregan solas a Colección, con las tiendas que se conozcan.
+# Se guardan en state["_auto_products"]; si ya están a mano en products.json no se repiten.
+# Juegos: solo Collector's Edition (de los lanzamientos). Consolas: ediciones limitadas, especiales o de aniversario.
+AUTO_GAME_RE = re.compile(r"collector'?s'? edition|edici[oó]n de coleccionista", re.I)
+AUTO_CONSOLE_RE = re.compile(r"limited edition|special edition|anniversary edition|collector'?s'? edition|"
+                             r"edici[oó]n (limitada|especial|de aniversario)", re.I)
+AUTO_HW_RE = re.compile(r"\bconsole\b|\bconsola\b|\bsystem\b|switch 2 (bundle|edition)|\bbundle\b", re.I)
+AUTO_KEEP_DAYS = 45
+STORE_CODES = {"nintendo": "nintendo", "amazon": "amazon", "walmart": "walmart", "target": "target",
+               "best buy": "bestbuy", "bestbuy": "bestbuy", "gamestop": "gamestop"}
+_STOP = {"nintendo", "switch", "edition", "edicion", "edición", "the", "of", "and", "for", "with", "pre", "order",
+         "preorder", "console", "consola", "bundle", "limited", "collector", "collectors", "special", "fisico", "físico",
+         "new", "game", "video", "physical", "w", "de", "la", "el", "del", "con", "y"}
+_TRANS = {"aniversario": "anniversary", "edicion": "edition", "edición": "edition", "consola": "console"}
+
+
+def _tokens(name):
+    words = re.findall(r"[a-záéíóúñ0-9]+", name.lower())
+    words = [_TRANS.get(w, w) for w in words]
+    return {w for w in words if w not in _STOP and (len(w) >= 3 or w.isdigit()) and w != "2"}
+
+
+def _auto_name(title):
+    t = re.sub(r"\[[^\]]*\]|^\W*\*?\s*\|", " ", title)
+    t = re.sub(r"\(?\bpre-?orders?\b\)?|\bnintendo switch 2 console:?|\bconsole\b:?", " ", t, flags=re.I)
+    t = feeds.clean_name(t) or t
+    t = re.sub(r"\s+", " ", t).strip(" -:|*")
+    if re.search(r"switch 2", title, re.I) and not re.search(r"switch 2", t, re.I) and AUTO_HW_RE.search(title):
+        t = "Switch 2 " + t
+    return t
+
+
+def _same_product(a, b):
+    ta, tb = _tokens(a), _tokens(b)
+    if not ta or not tb:
+        return False
+    return len(ta & tb) / min(len(ta), len(tb)) >= 0.6
+
+
+def auto_collectors(slick, cards, catalog, state, today):
+    """Agrega a Colección las ediciones de coleccionista nuevas. Devuelve True si cambió algo."""
+    autos = state.setdefault("_auto_products", [])
+    manual = [p for p in catalog if not p.get("auto")]
+    changed = False
+    candidates = []
+    recent = (datetime.date.fromisoformat(today) - datetime.timedelta(days=30)).isoformat()
+    for d in slick:
+        t = d.get("title", "")
+        # De las ofertas solo consolas de edición especial (los juegos salen de los lanzamientos)
+        if not (AUTO_CONSOLE_RE.search(t) and AUTO_HW_RE.search(t)) or feeds.not_for_app(d) or d.get("refurb"):
+            continue
+        if not (feeds.IS_NINTENDO_WORD.search(t) or re.search(r"\bswitch\b", t, re.I)) or feeds.IS_POKEMON_MERCH.search(t):
+            continue
+        url = d.get("store_url") or ""
+        code = STORE_CODES.get((d.get("store") or "").lower())
+        store = {"store": code, "url": url} if code and url.startswith("http") and "slickdeals" not in url else None
+        candidates.append((_auto_name(t), "consola", store, None, None, d.get("image")))
+    for c in cards:
+        t = c.get("title", "")
+        # Solo las que salen pronto o salieron hace poco (no ediciones viejas que siguen en la lista)
+        if not AUTO_GAME_RE.search(t) or not c.get("release_date") or c["release_date"] < recent:
+            continue
+        candidates.append((_auto_name(t), "juego", None, c.get("url"), c.get("release_date"), c.get("image")))
+    for name, kind, store, deku, release, image in candidates:
+        if not name or any(p.get("kind", kind) == kind and _same_product(name, p["name"]) for p in manual):
+            continue
+        prod = next((p for p in autos if p.get("kind") == kind and _same_product(name, p["name"])), None)
+        if prod is None:
+            pid = "auto-" + re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")[:50]
+            prod = {"id": pid, "name": name, "kind": kind, "auto": True, "stores": [], "image_pages": [],
+                    "added": today}
+            autos.append(prod)
+            catalog.append(prod)
+            log(f"Colección: se agregó solo «{name}»")
+            changed = True
+        if store and not any(s["store"] == store["store"] for s in prod["stores"]):
+            prod["stores"].append(store)
+            if store["url"] not in prod["image_pages"]:
+                prod["image_pages"].append(store["url"])   # para sacar la foto de la página de la tienda
+            changed = True
+        if deku and not prod.get("deku_page"):
+            prod["deku_page"] = deku
+            prod["image_pages"] = [deku] + prod["image_pages"]
+            changed = True
+        if release and prod.get("release_date") != release:
+            prod["release_date"] = release
+            changed = True
+        if image and not prod.get("image"):
+            prod["image"] = image
+            changed = True
+        if prod.get("seen") != today:
+            prod["seen"] = today
+            changed = True
+    # Se quitan las que no se han vuelto a ver en 45 días y ya salieron (o no tienen fecha)
+    limit = (datetime.date.fromisoformat(today) - datetime.timedelta(days=AUTO_KEEP_DAYS)).isoformat()
+    keep = [p for p in autos if p.get("seen", today) >= limit or (p.get("release_date") or "") > today]
+    if len(keep) != len(autos):
+        gone = {p["id"] for p in autos} - {p["id"] for p in keep}
+        catalog[:] = [p for p in catalog if p["id"] not in gone]
+        state["_auto_products"] = keep
+        changed = True
+    return changed
+
+
 def check_products(catalog, state, images):
     """Revisa cada tienda de los productos de Colección. Devuelve True si algo cambió."""
     now = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
@@ -332,6 +438,7 @@ def main():
 
     catalog = [p for p in load_json(PRODUCTS_FILE, []) if p.get("enabled", True)]
     state = load_json(STATE_FILE, {})
+    catalog += [p for p in state.get("_auto_products", []) if p.get("enabled", True)]
     images = state.setdefault("_images", {})
     now = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
     changed = False
@@ -465,6 +572,13 @@ def write_feed(catalog, state):
             state_changed = True
     if len(released) > 300:
         del released[:-300]
+
+    # 4b) Ediciones de coleccionista nuevas -> Colección (solas)
+    try:
+        if auto_collectors(slick, cards, catalog, state, today):
+            state_changed = True
+    except Exception as e:
+        log(f"Colección automática falló ({e.__class__.__name__}: {e})")
 
     points = [(d["id"], d.get("price")) for d in deals]
     points += [(c["id"], (c.get("offers") or [{}])[0].get("price") or c.get("price")) for c in cards + archive]
