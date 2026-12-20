@@ -63,6 +63,9 @@ STORE_TEXT = {
 }
 DEFAULT_TEXT = {"in": ["add to cart"], "out": ["out of stock", "sold out", "unavailable"]}
 BLOCK_HINTS = ["captcha", "robot check", "are you a human", "verify you are human", "access denied", "px-captcha"]
+AMAZON_SELLER_ID = "ATVPDKIKX0DER"       # el vendedor «Amazon.com» en sus páginas
+AMAZON_SOLD_RE = re.compile(r"(ships from and sold by|sold by)\s+amazon(\.com)?\b", re.I)
+CONFIRM_STORES = {"amazon"}             # tiendas donde «disponible» se confirma con una segunda revisión antes de avisar
 SCHEMA_RE = re.compile(r"schema\.org/(InStock|OutOfStock|PreOrder|SoldOut|BackOrder|Discontinued|LimitedAvailability)", re.I)
 
 
@@ -106,6 +109,22 @@ def check_page(st):
 
     m = feeds.OG_IMAGE_RE.search(r.text)
     image = html.unescape(m.group(1) or m.group(2)) if m else None
+
+    # Amazon: solo cuenta si el botón de compra es de Amazon mismo. Antes, cuando Amazon mostraba una versión de la
+    # página sin el aviso de agotado, cualquier «Add to Cart» (de otro vendedor o de otro producto de la página)
+    # daba «disponible» por unos minutos y llegaba la alerta sin que se pudiera comprar.
+    if code == "amazon":
+        raw = r.text
+        low = text
+        if 'id="outofstock"' in low or "currently unavailable" in low or "temporarily out of stock" in low:
+            return SOLD_OUT, url, "Amazon: no disponible", image
+        has_button = 'id="add-to-cart-button"' in raw or 'id="buy-now-button"' in raw
+        sold_by_amazon = AMAZON_SELLER_ID in raw or bool(AMAZON_SOLD_RE.search(re.sub(r"<[^>]+>", " ", raw)))
+        if has_button and sold_by_amazon:
+            return AVAILABLE, url, "Amazon lo vende (botón de compra de Amazon)", image
+        if has_button:
+            return SOLD_OUT, url, "solo otros vendedores (Amazon no lo tiene)", image
+        return UNKNOWN, url, "Amazon: sin botón de compra en la página", image
 
     # 1) Lo que se VE en la página manda (sin scripts: ahí suele haber datos de otros productos)
     visible = re.sub(r"<(script|style|noscript)\b.*?</\1>", " ", r.text, flags=re.S | re.I)
@@ -264,6 +283,17 @@ def check_products(catalog, state, images):
                 changed = True
             if status != UNKNOWN:
                 prev = state.get(key, {}).get("status")
+                # Confirmación: en estas tiendas el primer «disponible» solo se anota; si la siguiente revisión
+                # (unos segundos o minutos después) también dice disponible, entonces sí se avisa.
+                if status == AVAILABLE and prev != AVAILABLE and st["store"].lower() in CONFIRM_STORES:
+                    if not state.get(key, {}).get("pending"):
+                        state.setdefault(key, {"status": prev or SOLD_OUT, "since": now})["pending"] = True
+                        changed = True
+                        log("  primera señal de disponible: se confirma en la próxima revisión")
+                        time.sleep(2)
+                        continue
+                elif state.get(key, {}).pop("pending", None):
+                    changed = True
                 if status == AVAILABLE and prev != AVAILABLE:
                     notify(f"¡Disponible! {prod['name']}",
                            f"Ya se puede comprar en {store_name(st['store'])}. Toca para abrir la tienda.",
