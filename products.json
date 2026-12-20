@@ -84,6 +84,44 @@
     ]
   },
   {
+    "id": "duskbloods-consola",
+    "name": "Switch 2 The Duskbloods Edición Limitada",
+    "kind": "consola",
+    "release_date": "2027-03-18",
+    "note": "Sale el 18 mar 2027 · $519.99 (no trae el juego)",
+    "image_pages": [
+      "https://www.nintendo.com/us/store/products/nintendo-switch-2-the-duskbloods-limited-edition-121640/"
+    ],
+    "stores": [
+      {
+        "store": "nintendo",
+        "url": "https://www.nintendo.com/us/store/products/nintendo-switch-2-the-duskbloods-limited-edition-121640/"
+      },
+      {
+        "store": "bestbuy",
+        "url": "https://www.bestbuy.com/product/switch-2-the-duskbloods-limited-edition/J7GSL57HHP"
+      }
+    ]
+  },
+  {
+    "id": "duskbloods-ce",
+    "name": "The Duskbloods Collector's Edition",
+    "kind": "juego",
+    "release_date": "2027-03-18",
+    "note": "Sale el 18 mar 2027 · $189.99",
+    "image_pages": [
+      "https://www.nintendo.com/us/store/products/the-duskbloods-collectors-edition-128779/",
+      "https://www.dekudeals.com/items/the-duskbloods-collectors-edition"
+    ],
+    "deku_page": "https://www.dekudeals.com/items/the-duskbloods-collectors-edition",
+    "stores": [
+      {
+        "store": "nintendo",
+        "url": "https://www.nintendo.com/us/store/products/the-duskbloods-collectors-edition-128779/"
+      }
+    ]
+  },
+  {
     "id": "amiibo-young-link",
     "name": "amiibo Young Link (Ocarina of Time)",
     "kind": "amiibo",
