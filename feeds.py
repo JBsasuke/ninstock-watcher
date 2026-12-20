@@ -30,6 +30,9 @@ DEAL_FEEDS = [
     "https://slickdeals.net/newsearch.php?mode=frontpage&searcharea=deals&searchin=first&rss=1&q=pokemon",
     "https://slickdeals.net/newsearch.php?mode=frontpage&searcharea=deals&searchin=first&rss=1&q=nintendo",
     "https://slickdeals.net/newsearch.php?mode=frontpage&searcharea=deals&searchin=first&rss=1&q=switch",
+    # Ediciones de coleccionista y consolas de edición limitada (se agregan solas a Colección)
+    "https://slickdeals.net/newsearch.php?searchin=first&forumchoice%5B%5D=9&rss=1&q=limited+edition",
+    "https://slickdeals.net/newsearch.php?searchin=first&forumchoice%5B%5D=9&rss=1&q=collector%27s+edition",
 ]
 # Solo fuentes oficiales de Nintendo
 # (fuente, url, idioma). Solo canales oficiales de Nintendo; la app traduce al otro idioma.
