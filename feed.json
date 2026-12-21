@@ -437,7 +437,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565024&tid=20565024&prop=diavail-true%7Cdincp-0%7Cdinpd-10%7Cdipgavail-true&pv=17f3e1defcee11f1bf7f021375b53503&au=9a55e63e4a244112862cf30be4c1a93a&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-21T15:27:33+00:00",
+   "checked_at": "2026-12-21T21:27:34+00:00",
    "real_price": 39.99,
    "real_old": 69.99,
    "category_ok": true
@@ -1224,7 +1224,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Target&sdtid=20563539&tid=20563539&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=e590d0d6fc8811f1ba66ca71a7b7b9d5&au=3fd3fd6f72354f9aae3cb76c11a605cd&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-21T15:27:35+00:00",
+   "checked_at": "2026-12-21T21:27:36+00:00",
    "real_price": 29.99,
    "real_old": 43.49,
    "category_ok": true
@@ -1245,7 +1245,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Target&sdtid=20563539&tid=20563539&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=e690ba1efc8811f18e6bd2a1c609bf3c&au=7750896b65c240229aaa19da6cf1edd0&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-21T15:27:37+00:00",
+   "checked_at": "2026-12-21T21:27:38+00:00",
    "real_price": 29.99,
    "real_old": 43.49,
    "category_ok": true
@@ -2207,10 +2207,10 @@
    "page_checked": true,
    "link_v": 3,
    "checked_at": "2026-12-21T21:22:16+00:00",
+   "expired": true,
    "real_price": 13.99,
    "real_old": 39.99,
-   "category_ok": true,
-   "expired": true
+   "category_ok": true
   },
   {
    "id": "3ea805e41b11",
@@ -2700,7 +2700,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20559183&tid=20559183&prop=diavail-true%7Cdincp-2%7Cdinpd-3%7Cdipgavail-true&pv=19aac146fb8b11f1b2b8e2857e7b60d5&au=ec1fd348cbd64d5e961216a5f5a67a53&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-21T15:27:39+00:00",
+   "checked_at": "2026-12-21T21:27:40+00:00",
    "real_price": 55.99,
    "real_old": 69.99,
    "category_ok": true
@@ -3194,8 +3194,33 @@
    "category_ok": true
   }
  ],
- "deku_checked": "2026-12-21T20:22:41+00:00",
+ "deku_checked": "2026-12-21T21:27:41+00:00",
  "deals": [
+  {
+   "id": "7003f2679d3f",
+   "title": "The Legend of Zelda: Ocarina of Time (Nintendo Switch 2)",
+   "price": 59.97,
+   "old_price": 69.99,
+   "store": "Amazon",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558604&pno=1390323&prop=diavail-true%7Cdincp-1%7Cdinpd-11%7Cdipgavail-true&pv=60ba89aafc9d11f1abbae6a9f76ef77a&au=ca0d15a8fc904c6cb1fe089ff103ff08&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558604&pno=1390323&prop=diavail-true%7Cdincp-1%7Cdinpd-11%7Cdipgavail-true&pv=60ba89aafc9d11f1abbae6a9f76ef77a&au=ca0d15a8fc904c6cb1fe089ff103ff08&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 59.97,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558604&pno=1390323&prop=diavail-true%7Cdincp-1%7Cdinpd-11%7Cdipgavail-true&pv=60ba89aafc9d11f1abbae6a9f76ef77a&au=ca0d15a8fc904c6cb1fe089ff103ff08&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ],
+   "image": "https://static.slickdealscdn.com/attachment/9/4/6/5/6/8/300x300/23000298.thumb",
+   "kind": "game",
+   "collector": false,
+   "posted": "2026-12-21T21:27:41+00:00",
+   "digital": null,
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null
+  },
   {
    "id": "dc9c6f31c83c",
    "title": "STORY OF SEASONS: Grand Bazaar Premium Edition (Nintendo Switch 2)",
@@ -3575,31 +3600,6 @@
    "kind": "game",
    "collector": false,
    "posted": "2026-12-20T17:54:48+00:00",
-   "digital": null,
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null
-  },
-  {
-   "id": "7003f2679d3f",
-   "title": "The Legend of Zelda: Ocarina of Time (Switch 2) + Free S&H",
-   "price": 59.97,
-   "old_price": 69.99,
-   "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558604&pno=1390323&prop=diavail-true%7Cdincp-1%7Cdinpd-11%7Cdipgavail-true&pv=60ba89aafc9d11f1abbae6a9f76ef77a&au=ca0d15a8fc904c6cb1fe089ff103ff08&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558604&pno=1390323&prop=diavail-true%7Cdincp-1%7Cdinpd-11%7Cdipgavail-true&pv=60ba89aafc9d11f1abbae6a9f76ef77a&au=ca0d15a8fc904c6cb1fe089ff103ff08&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 59.97,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558604&pno=1390323&prop=diavail-true%7Cdincp-1%7Cdinpd-11%7Cdipgavail-true&pv=60ba89aafc9d11f1abbae6a9f76ef77a&au=ca0d15a8fc904c6cb1fe089ff103ff08&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ],
-   "image": "https://static.slickdealscdn.com/attachment/9/4/6/5/6/8/300x300/23000298.thumb",
-   "kind": "game",
-   "collector": false,
-   "posted": "2026-12-20T17:43:01+00:00",
    "digital": null,
    "refurb": false,
    "glitch": false,
@@ -4195,6 +4195,44 @@
  ],
  "releases": [
   {
+   "id": "deku-neptunia-unlimited",
+   "title": "Hyperspace Neptunia: Unlimited",
+   "url": "https://www.dekudeals.com/items/neptunia-unlimited",
+   "image": "https://cdn.dekudeals.com/images/6dd96f6c5a2281e7d7b16f57af7448ca9951adaa/w540.jpg",
+   "price": 49.99,
+   "old_price": null,
+   "release": "2027",
+   "release_date": null,
+   "collector": false,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 49.99,
+     "url": "https://www.amazon.com/dp/B0HR1HNDXH"
+    },
+    {
+     "store": "Best Buy",
+     "price": 49.99,
+     "url": "https://www.bestbuy.com/site/6698404.p?skuId=6698404"
+    },
+    {
+     "store": "GameStop",
+     "price": 49.99,
+     "url": "https://www.gamestop.com/products/hyperspace-neptunia-unlimited/454681.html"
+    },
+    {
+     "store": "Walmart",
+     "price": 49.99,
+     "url": "https://www.walmart.com/ip/21389518898"
+    }
+   ],
+   "offers_checked": "2026-12-21T19:19:08+00:00",
+   "first_seen": "2026-11-12T21:57:49+00:00",
+   "publisher": "IDEA FACTORY",
+   "digital": null,
+   "nintendo": false
+  },
+  {
    "id": "deku-kingdom-come-deliverance-ii-gold-edition",
    "title": "Kingdom Come: Deliverance II Royal Edition",
    "url": "https://www.dekudeals.com/items/kingdom-come-deliverance-ii-gold-edition",
@@ -4234,45 +4272,6 @@
    "offers_checked": "2026-12-21T19:19:08+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Deep Silver",
-   "digital": null,
-   "game_key": true,
-   "nintendo": false
-  },
-  {
-   "id": "deku-neptunia-unlimited",
-   "title": "Hyperspace Neptunia: Unlimited",
-   "url": "https://www.dekudeals.com/items/neptunia-unlimited",
-   "image": "https://cdn.dekudeals.com/images/6dd96f6c5a2281e7d7b16f57af7448ca9951adaa/w540.jpg",
-   "price": null,
-   "old_price": null,
-   "release": "2027",
-   "release_date": null,
-   "collector": false,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 49.99,
-     "url": "https://www.amazon.com/dp/B0HR1HNDXH"
-    },
-    {
-     "store": "Best Buy",
-     "price": 49.99,
-     "url": "https://www.bestbuy.com/site/6698404.p?skuId=6698404"
-    },
-    {
-     "store": "GameStop",
-     "price": 49.99,
-     "url": "https://www.gamestop.com/products/hyperspace-neptunia-unlimited/454681.html"
-    },
-    {
-     "store": "Walmart",
-     "price": 49.99,
-     "url": "https://www.walmart.com/ip/21389518898"
-    }
-   ],
-   "offers_checked": "2026-12-21T19:19:08+00:00",
-   "first_seen": "2026-11-12T21:57:49+00:00",
-   "publisher": "IDEA FACTORY",
    "digital": null,
    "game_key": true,
    "nintendo": false
@@ -4348,7 +4347,7 @@
      "url": "https://www.walmart.com/ip/21635158865"
     }
    ],
-   "offers_checked": "2026-12-21T14:05:53+00:00",
+   "offers_checked": "2026-12-21T21:28:00+00:00",
    "first_seen": "2026-12-11T17:30:25+00:00",
    "publisher": "Bandai Namco Entertainment",
    "digital": null,
@@ -4491,7 +4490,7 @@
      "url": "https://www.walmart.com/ip/5511020138"
     }
    ],
-   "offers_checked": "2026-12-21T15:07:37+00:00",
+   "offers_checked": "2026-12-21T21:28:00+00:00",
    "first_seen": "2026-12-11T18:31:17+00:00",
    "publisher": "Marvelous USA (XSEED)",
    "digital": null,
@@ -5110,7 +5109,7 @@
      "url": "https://www.walmart.com/ip/21226954933"
     }
    ],
-   "offers_checked": "2026-12-21T13:05:07+00:00",
+   "offers_checked": "2026-12-21T21:28:00+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "PQUBE",
    "digital": null,
@@ -5134,6 +5133,43 @@
    "digital": null,
    "game_key": true,
    "nintendo": false
+  },
+  {
+   "id": "deku-order-up11",
+   "title": "Order Up!!",
+   "url": "https://www.dekudeals.com/items/order-up11",
+   "image": "https://cdn.dekudeals.com/images/9bd21dff4f3db0b11ac6b4d7178445c82717c229/w540.jpg",
+   "price": 49.99,
+   "old_price": null,
+   "release": "June 30, 2027",
+   "release_date": "2027-06-30",
+   "collector": false,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 49.99,
+     "url": "https://www.amazon.com/dp/B0FWTR58F4"
+    },
+    {
+     "store": "Best Buy",
+     "price": 49.99,
+     "url": "https://www.bestbuy.com/site/6664955.p?skuId=6664955"
+    },
+    {
+     "store": "GameStop",
+     "price": 49.99,
+     "url": "https://www.gamestop.com/products/order-up/436133.html"
+    },
+    {
+     "store": "Target",
+     "price": 49.99,
+     "url": "https://www.target.com/p/-/A-95076259"
+    }
+   ],
+   "first_seen": "2026-12-21T21:27:41+00:00",
+   "nintendo": false,
+   "digital": null,
+   "offers_checked": "2026-12-21T21:28:00+00:00"
   },
   {
    "id": "deku-persona-4-revival",
@@ -5211,7 +5247,7 @@
      "url": "https://www.walmart.com/ip/21671207669"
     }
    ],
-   "offers_checked": "2026-12-21T12:04:33+00:00",
+   "offers_checked": "2026-12-21T21:28:00+00:00",
    "first_seen": "2026-12-11T21:33:22+00:00",
    "publisher": "WB Games",
    "digital": {
@@ -5539,8 +5575,71 @@
    "offers_checked": "2026-12-21T20:23:44+00:00",
    "first_seen": "2026-11-12T21:57:49+00:00",
    "digital": null,
-   "game_key": true,
    "nintendo": false
+  },
+  {
+   "id": "deku-pastry-panic",
+   "title": "Pastry Panic!",
+   "url": "https://www.dekudeals.com/items/pastry-panic",
+   "image": "https://cdn.dekudeals.com/images/392c49490864c83a1073dff147d6af41014ca8f5/w540.jpg",
+   "price": 49.99,
+   "old_price": null,
+   "release": "March 31, 2027",
+   "release_date": "2027-03-31",
+   "collector": false,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 49.99,
+     "url": "https://www.amazon.com/dp/B0FZNLRKM1"
+    },
+    {
+     "store": "GameStop",
+     "price": 49.99,
+     "url": "https://www.gamestop.com/products/pastry-panic/436129.html"
+    },
+    {
+     "store": "Target",
+     "price": 49.99,
+     "url": "https://www.target.com/p/-/A-95076256"
+    }
+   ],
+   "first_seen": "2026-12-21T21:27:41+00:00",
+   "nintendo": false,
+   "digital": null,
+   "offers_checked": "2026-12-21T21:28:00+00:00"
+  },
+  {
+   "id": "deku-thief-the-dark-project-remastered-steelbook-edition",
+   "title": "Thief: The Dark Project Remastered SteelBook Edition",
+   "url": "https://www.dekudeals.com/items/thief-the-dark-project-remastered-steelbook-edition",
+   "image": "https://cdn.dekudeals.com/images/c7a70dd38eb6a0ea09476b5935e76ca83f208ca1/w540.jpg",
+   "price": null,
+   "old_price": null,
+   "release": "March 20, 2027",
+   "release_date": "2027-03-20",
+   "collector": true,
+   "offers": [],
+   "first_seen": "2026-12-21T21:27:41+00:00",
+   "nintendo": false,
+   "digital": null,
+   "offers_checked": "2026-12-21T21:28:00+00:00"
+  },
+  {
+   "id": "deku-thief-the-dark-project-remastered-trapezoid-edition",
+   "title": "Thief: The Dark Project Remastered Trapezoid Edition",
+   "url": "https://www.dekudeals.com/items/thief-the-dark-project-remastered-trapezoid-edition",
+   "image": "https://cdn.dekudeals.com/images/02a7ddb2d3a36addd51e89b11c942e6938f7c5a5/w540.jpg",
+   "price": null,
+   "old_price": null,
+   "release": "March 20, 2027",
+   "release_date": "2027-03-20",
+   "collector": false,
+   "offers": [],
+   "first_seen": "2026-12-21T21:27:41+00:00",
+   "nintendo": false,
+   "digital": null,
+   "offers_checked": "2026-12-21T21:28:00+00:00"
   },
   {
    "id": "deku-the-duskbloods",
@@ -5584,7 +5683,7 @@
      "url": "https://www.target.com/p/-/A-1016446188"
     }
    ],
-   "offers_checked": "2026-12-21T14:05:53+00:00",
+   "offers_checked": "2026-12-21T21:28:00+00:00",
    "first_seen": "2026-12-11T17:30:25+00:00",
    "publisher": "Nintendo",
    "digital": {
@@ -5698,6 +5797,49 @@
    "nintendo": false
   },
   {
+   "id": "deku-eternal-anima",
+   "title": "Eternal Anima",
+   "url": "https://www.dekudeals.com/items/eternal-anima",
+   "image": "https://cdn.dekudeals.com/images/89db26af1ccddb4655882919af0297a0f8602973/w540.jpg",
+   "price": 59.99,
+   "old_price": null,
+   "release": "March 4, 2027",
+   "release_date": "2027-03-04",
+   "collector": false,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 59.99,
+     "url": "https://www.amazon.com/dp/B0HJB75W6D"
+    },
+    {
+     "store": "Best Buy",
+     "price": 59.99,
+     "url": "https://www.bestbuy.com/site/6691961.p?skuId=6691961"
+    },
+    {
+     "store": "GameStop",
+     "price": 59.99,
+     "url": "https://www.gamestop.com/products/eternal-anima/452005.html"
+    },
+    {
+     "store": "Target",
+     "price": 59.99,
+     "url": "https://www.target.com/p/-/A-1013618069"
+    },
+    {
+     "store": "Walmart",
+     "price": 59.99,
+     "url": "https://www.walmart.com/ip/20969569759"
+    }
+   ],
+   "offers_checked": "2026-12-21T21:28:00+00:00",
+   "first_seen": "2026-11-12T21:57:49+00:00",
+   "publisher": "Marvelous",
+   "digital": null,
+   "nintendo": false
+  },
+  {
    "id": "deku-kirby-and-the-world-beyond",
    "title": "Kirby and the World Beyond",
    "url": "https://www.dekudeals.com/items/kirby-and-the-world-beyond",
@@ -5734,7 +5876,7 @@
      "url": "https://www.target.com/p/-/A-1015843562"
     }
    ],
-   "offers_checked": "2026-12-21T14:05:53+00:00",
+   "offers_checked": "2026-12-21T21:28:00+00:00",
    "first_seen": "2026-12-01T14:48:29+00:00",
    "publisher": "Nintendo",
    "digital": {
@@ -5745,48 +5887,41 @@
    "nintendo": true
   },
   {
-   "id": "deku-eternal-anima",
-   "title": "Eternal Anima",
-   "url": "https://www.dekudeals.com/items/eternal-anima",
-   "image": "https://cdn.dekudeals.com/images/89db26af1ccddb4655882919af0297a0f8602973/w540.jpg",
-   "price": null,
+   "id": "deku-bubble-bobble-4-friends-the-baron-is-back-nintendo-switch-2-edition-plus-stardrop-mountain",
+   "title": "Bubble Bobble 4 Friends: The Baron is Back! - Nintendo Switch 2 Edition + Stardrop Mountain",
+   "url": "https://www.dekudeals.com/items/bubble-bobble-4-friends-the-baron-is-back-nintendo-switch-2-edition-plus-stardrop-mountain",
+   "image": "https://cdn.dekudeals.com/images/168a38e5f9ca15ef6e69fa038dd6d4e7ad90d05d/w540.jpg",
+   "price": 39.99,
    "old_price": null,
-   "release": "March 4, 2027",
-   "release_date": "2027-03-04",
+   "release": "February 25, 2027",
+   "release_date": "2027-02-25",
    "collector": false,
    "offers": [
     {
      "store": "Amazon",
-     "price": 59.99,
-     "url": "https://www.amazon.com/dp/B0HJB75W6D"
+     "price": 39.99,
+     "url": "https://www.amazon.com/dp/B0HLMF93HM"
     },
     {
      "store": "Best Buy",
-     "price": 59.99,
-     "url": "https://www.bestbuy.com/site/6691961.p?skuId=6691961"
-    },
-    {
-     "store": "GameStop",
-     "price": 59.99,
-     "url": "https://www.gamestop.com/products/eternal-anima/452005.html"
+     "price": 39.99,
+     "url": "https://www.bestbuy.com/site/6694673.p?skuId=6694673"
     },
     {
      "store": "Target",
-     "price": 59.99,
-     "url": "https://www.target.com/p/-/A-1013618069"
+     "price": 39.99,
+     "url": "https://www.target.com/p/-/A-1014430243"
     },
     {
      "store": "Walmart",
-     "price": 59.99,
-     "url": "https://www.walmart.com/ip/20969569759"
+     "price": 39.99,
+     "url": "https://www.walmart.com/ip/21127017185"
     }
    ],
-   "offers_checked": "2026-12-21T14:05:53+00:00",
-   "first_seen": "2026-11-12T21:57:49+00:00",
-   "publisher": "Marvelous",
+   "first_seen": "2026-12-21T21:27:41+00:00",
+   "nintendo": false,
    "digital": null,
-   "game_key": true,
-   "nintendo": false
+   "offers_checked": "2026-12-21T21:28:00+00:00"
   },
   {
    "id": "deku-hyrule-warriors-age-of-calamity-definitive-edition",
@@ -5825,7 +5960,7 @@
      "url": "https://www.target.com/p/-/A-1013551453"
     }
    ],
-   "offers_checked": "2026-12-21T14:05:53+00:00",
+   "offers_checked": "2026-12-21T21:28:00+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Nintendo",
    "digital": {
@@ -5884,7 +6019,7 @@
      "url": "https://www.gamestop.com/products/ys-viii-lacrimosa-of-dana/454366.html"
     }
    ],
-   "offers_checked": "2026-12-21T14:05:53+00:00",
+   "offers_checked": "2026-12-21T21:28:00+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "NIS America",
    "digital": {
@@ -5893,6 +6028,80 @@
    },
    "game_key": true,
    "nintendo": false
+  },
+  {
+   "id": "deku-rain-world-anthology",
+   "title": "Rain World Anthology",
+   "url": "https://www.dekudeals.com/items/rain-world-anthology",
+   "image": "https://cdn.dekudeals.com/images/88b8a7e6ed50ddade584c8defa85b3b6b4ffdcc0/w540.jpg",
+   "price": 59.99,
+   "old_price": null,
+   "release": "February 18, 2027",
+   "release_date": "2027-02-18",
+   "collector": false,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 59.99,
+     "url": "https://www.amazon.com/dp/B0HJ6MJMYT"
+    },
+    {
+     "store": "GameStop",
+     "price": 59.99,
+     "url": "https://www.gamestop.com/products/rain-world-anthology/451971.html"
+    },
+    {
+     "store": "Target",
+     "price": 59.99,
+     "url": "https://www.target.com/p/-/A-1013618089"
+    },
+    {
+     "store": "Walmart",
+     "price": 59.99,
+     "url": "https://www.walmart.com/ip/20983303920"
+    }
+   ],
+   "first_seen": "2026-12-21T21:27:41+00:00",
+   "nintendo": false,
+   "digital": null,
+   "offers_checked": "2026-12-21T21:28:00+00:00"
+  },
+  {
+   "id": "deku-rain-world-anthology-collectors-edition",
+   "title": "Rain World Anthology Collector's Edition",
+   "url": "https://www.dekudeals.com/items/rain-world-anthology-collectors-edition",
+   "image": "https://cdn.dekudeals.com/images/040f9268d22a9dcc642ad2a05921ef1073028f8a/w540.jpg",
+   "price": 119.99,
+   "old_price": null,
+   "release": "February 18, 2027",
+   "release_date": "2027-02-18",
+   "collector": true,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 119.99,
+     "url": "https://www.amazon.com/dp/B0HJ6K9CMK"
+    },
+    {
+     "store": "GameStop",
+     "price": 119.99,
+     "url": "https://www.gamestop.com/products/rain-world-anthology-collectors-edition/451975.html"
+    },
+    {
+     "store": "Target",
+     "price": 119.99,
+     "url": "https://www.target.com/p/-/A-1013618092"
+    },
+    {
+     "store": "Walmart",
+     "price": 119.99,
+     "url": "https://www.walmart.com/ip/20944173701"
+    }
+   ],
+   "first_seen": "2026-12-21T21:27:41+00:00",
+   "nintendo": false,
+   "digital": null,
+   "offers_checked": "2026-12-21T21:28:00+00:00"
   },
   {
    "id": "deku-yu-gi-oh-tag-force-gx",
@@ -5931,7 +6140,7 @@
      "url": "https://www.walmart.com/ip/20958523571"
     }
    ],
-   "offers_checked": "2026-12-21T15:07:37+00:00",
+   "offers_checked": "2026-12-21T21:28:00+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "KONAMI",
    "digital": {
@@ -5978,7 +6187,7 @@
      "url": "https://www.walmart.com/ip/20299574937"
     }
    ],
-   "offers_checked": "2026-12-21T15:07:37+00:00",
+   "offers_checked": "2026-12-21T21:28:00+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Amazon Games",
    "digital": {
@@ -6025,7 +6234,7 @@
      "url": "https://www.walmart.com/ip/20354268698"
     }
    ],
-   "offers_checked": "2026-12-21T15:07:37+00:00",
+   "offers_checked": "2026-12-21T21:28:00+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Amazon Games",
    "digital": {
@@ -6072,7 +6281,7 @@
      "url": "https://www.walmart.com/ip/20926366396"
     }
    ],
-   "offers_checked": "2026-12-21T15:07:37+00:00",
+   "offers_checked": "2026-12-21T21:28:00+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "SQUARE ENIX",
    "digital": {
@@ -6083,11 +6292,73 @@
    "nintendo": false
   },
   {
+   "id": "deku-metroid-ravenous",
+   "title": "Metroid Ravenous",
+   "url": "https://www.dekudeals.com/items/metroid-ravenous",
+   "image": "https://cdn.dekudeals.com/images/082859773c28ee8f776f97d238380fa26a85f1d5/w540.jpg",
+   "price": 69.99,
+   "old_price": null,
+   "release": "January 28, 2027",
+   "release_date": "2027-01-28",
+   "collector": false,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 69.99,
+     "url": "https://www.amazon.com/dp/B0HJ9V4W8G"
+    },
+    {
+     "store": "Best Buy",
+     "price": 69.99,
+     "url": "https://www.bestbuy.com/site/6691938.p?skuId=6691938"
+    },
+    {
+     "store": "GameStop",
+     "price": 69.99,
+     "url": "https://www.gamestop.com/products/metroid-ravenous/451617.html"
+    },
+    {
+     "store": "Nintendo",
+     "price": 69.99,
+     "url": "https://www.nintendo.com/us/store/products/metroid-ravenous-125700/"
+    },
+    {
+     "store": "Target",
+     "price": 69.99,
+     "url": "https://www.target.com/p/-/A-1013551450"
+    }
+   ],
+   "first_seen": "2026-12-21T21:27:41+00:00",
+   "nintendo": true,
+   "digital": {
+    "price": 59.99,
+    "url": "https://www.amazon.com/dp/B0HJ94F7FL"
+   },
+   "publisher": "Nintendo",
+   "offers_checked": "2026-12-21T21:28:00+00:00"
+  },
+  {
+   "id": "deku-metroid-ravenous-special-edition",
+   "title": "Metroid Ravenous Special Edition",
+   "url": "https://www.dekudeals.com/items/metroid-ravenous-special-edition",
+   "image": "https://cdn.dekudeals.com/images/ee56651a3730a3001a2504a17ecf812811bc591e/w540.jpg?c=0.392.2000.1211",
+   "price": null,
+   "old_price": null,
+   "release": "January 28, 2027",
+   "release_date": "2027-01-28",
+   "collector": true,
+   "offers": [],
+   "first_seen": "2026-12-21T21:27:41+00:00",
+   "nintendo": true,
+   "digital": null,
+   "offers_checked": "2026-12-21T21:28:00+00:00"
+  },
+  {
    "id": "deku-gal-guardians-servants-of-the-dark",
    "title": "Gal Guardians: Servants of the Dark",
    "url": "https://www.dekudeals.com/items/gal-guardians-servants-of-the-dark",
    "image": "https://cdn.dekudeals.com/images/33b9aadf7b5b08639d6298849e96b69966063bf0/w540.jpg",
-   "price": null,
+   "price": 34.99,
    "old_price": null,
    "release": "January 28, 2027",
    "release_date": "2027-01-28",
@@ -6097,16 +6368,20 @@
      "store": "Amazon",
      "price": 34.99,
      "url": "https://www.amazon.com/dp/B0HW2XGVCH"
+    },
+    {
+     "store": "Best Buy",
+     "price": 34.99,
+     "url": "https://www.bestbuy.com/site/6700183.p?skuId=6700183"
     }
    ],
-   "offers_checked": "2026-12-21T15:07:37+00:00",
+   "offers_checked": "2026-12-21T21:28:00+00:00",
    "first_seen": "2026-12-14T19:16:30+00:00",
    "publisher": "PQube",
    "digital": {
-    "price": 29.99,
+    "price": 14.99,
     "url": "https://www.nintendo.com/us/store/products/gal-guardians-servants-of-the-dark-switch/"
    },
-   "game_key": true,
    "nintendo": false
   },
   {
@@ -6114,7 +6389,7 @@
    "title": "Fate/EXTRA Record",
    "url": "https://www.dekudeals.com/items/fate-extra-record",
    "image": "https://cdn.dekudeals.com/images/ea133314906e6c80bd110ff25e08ec29fd857313/w540.jpg",
-   "price": null,
+   "price": 69.99,
    "old_price": null,
    "release": "January 28, 2027",
    "release_date": "2027-01-28",
@@ -6146,14 +6421,13 @@
      "url": "https://www.walmart.com/ip/20931659611"
     }
    ],
-   "offers_checked": "2026-12-21T11:00:08+00:00",
+   "offers_checked": "2026-12-21T21:28:00+00:00",
    "first_seen": "2026-12-03T13:34:06+00:00",
    "publisher": "Marvelous",
    "digital": {
     "price": 59.99,
     "url": "https://www.nintendo.com/us/store/products/fate-extra-record-switch-2/"
    },
-   "game_key": true,
    "nintendo": false
   },
   {
@@ -6161,7 +6435,7 @@
    "title": "Fate EXTRA/Record Limited Edition",
    "url": "https://www.dekudeals.com/items/fate-extra-record-limited-edition",
    "image": "https://cdn.dekudeals.com/images/e010e62246bb13bafb91fb95f11db937de1308c1/w540.jpg",
-   "price": null,
+   "price": 99.99,
    "old_price": null,
    "release": "January 28, 2027",
    "release_date": "2027-01-28",
@@ -6193,10 +6467,9 @@
      "url": "https://www.walmart.com/ip/20980064944"
     }
    ],
-   "offers_checked": "2026-12-21T15:07:37+00:00",
+   "offers_checked": "2026-12-21T21:28:00+00:00",
    "first_seen": "2026-11-12T21:57:49+00:00",
    "digital": null,
-   "game_key": true,
    "nintendo": false
   },
   {
@@ -6232,6 +6505,34 @@
    "first_seen": "2026-11-13T14:38:54+00:00",
    "digital": null,
    "game_key": true,
+   "nintendo": false
+  },
+  {
+   "id": "deku-terranigma",
+   "title": "Terranigma",
+   "url": "https://www.dekudeals.com/items/terranigma",
+   "image": "https://cdn.dekudeals.com/images/e4e1ef95e6226bcd9e37784a6526f6561455d0bf/w540.jpg",
+   "price": 44.99,
+   "old_price": null,
+   "release": "January 14, 2027",
+   "release_date": "2027-01-14",
+   "collector": false,
+   "offers": [],
+   "first_seen": "2026-12-21T21:27:41+00:00",
+   "nintendo": false
+  },
+  {
+   "id": "deku-terranigma-steelbook-edition",
+   "title": "Terranigma: SteelBook Edition",
+   "url": "https://www.dekudeals.com/items/terranigma-steelbook-edition",
+   "image": "https://cdn.dekudeals.com/images/229f43c987a0cd3597b1d05c86bf7bb98cb90363/w540.jpg",
+   "price": null,
+   "old_price": null,
+   "release": "January 14, 2027",
+   "release_date": "2027-01-14",
+   "collector": true,
+   "offers": [],
+   "first_seen": "2026-12-21T21:27:41+00:00",
    "nintendo": false
   },
   {
@@ -6279,6 +6580,76 @@
     "url": "https://www.nintendo.com/us/store/products/danganronpa-2x2-switch-2/"
    },
    "game_key": true,
+   "nintendo": false
+  },
+  {
+   "id": "deku-armatus",
+   "title": "Armatus",
+   "url": "https://www.dekudeals.com/items/armatus",
+   "image": "https://cdn.dekudeals.com/images/4684a246e58d24b57add0f781fac1d7f3bb8008a/w540.jpg",
+   "price": 39.99,
+   "old_price": null,
+   "release": "January 7, 2027",
+   "release_date": "2027-01-07",
+   "collector": false,
+   "offers": [],
+   "first_seen": "2026-12-21T21:27:41+00:00",
+   "nintendo": false
+  },
+  {
+   "id": "deku-caves-of-qud",
+   "title": "Caves of Qud",
+   "url": "https://www.dekudeals.com/items/caves-of-qud",
+   "image": "https://cdn.dekudeals.com/images/1c09af8b5332424cda0cc4244929967c61482820/w540.jpg",
+   "price": 49.99,
+   "old_price": null,
+   "release": "December 17, 2026",
+   "release_date": "2026-12-17",
+   "collector": false,
+   "offers": [],
+   "first_seen": "2026-12-21T21:27:41+00:00",
+   "nintendo": false
+  },
+  {
+   "id": "deku-stardust-nn87dj48fw",
+   "title": "STARDUST: Wish of Witch",
+   "url": "https://www.dekudeals.com/items/stardust-nn87dj48fw",
+   "image": "https://cdn.dekudeals.com/images/f612319110325b81ae35119fad80bc0647919bf9/w540.jpg",
+   "price": null,
+   "old_price": null,
+   "release": "December 14, 2026",
+   "release_date": "2026-12-14",
+   "collector": false,
+   "offers": [],
+   "first_seen": "2026-12-21T21:27:41+00:00",
+   "nintendo": false
+  },
+  {
+   "id": "deku-ravenswatch-standard-edition",
+   "title": "Ravenswatch",
+   "url": "https://www.dekudeals.com/items/ravenswatch-standard-edition",
+   "image": "https://cdn.dekudeals.com/images/f107b31b68f2f4e2fca7631a8f299b2d98f55ce4/w540.jpg",
+   "price": 59.99,
+   "old_price": null,
+   "release": "December 10, 2026",
+   "release_date": "2026-12-10",
+   "collector": false,
+   "offers": [],
+   "first_seen": "2026-12-21T21:27:41+00:00",
+   "nintendo": false
+  },
+  {
+   "id": "deku-shikhondo-blue-pieta",
+   "title": "Shikhondo: Blue Pieta",
+   "url": "https://www.dekudeals.com/items/shikhondo-blue-pieta",
+   "image": "https://cdn.dekudeals.com/images/fcd6ac5db0a48c12a231f7e01f8c7d5861c376a2/w540.jpg",
+   "price": 59.99,
+   "old_price": null,
+   "release": "December 10, 2026",
+   "release_date": "2026-12-10",
+   "collector": false,
+   "offers": [],
+   "first_seen": "2026-12-21T21:27:41+00:00",
    "nintendo": false
   },
   {
@@ -6352,6 +6723,20 @@
    "nintendo": false
   },
   {
+   "id": "deku-ninja-baseball-league-man-bases-loaded",
+   "title": "Ninja Baseball League-Man: Bases Loaded",
+   "url": "https://www.dekudeals.com/items/ninja-baseball-league-man-bases-loaded",
+   "image": "https://cdn.dekudeals.com/images/6f43aba3c3390c35c2f8e918c34c7d52eb4e8d89/w540.jpg",
+   "price": 59.99,
+   "old_price": null,
+   "release": "December 9, 2026",
+   "release_date": "2026-12-09",
+   "collector": false,
+   "offers": [],
+   "first_seen": "2026-12-21T21:27:41+00:00",
+   "nintendo": false
+  },
+  {
    "id": "deku-professor-layton-and-the-new-world-of-steam",
    "title": "Professor Layton and The New World of Steam",
    "url": "https://www.dekudeals.com/items/professor-layton-and-the-new-world-of-steam",
@@ -6404,6 +6789,34 @@
    "publisher": "Capcom",
    "digital": null,
    "game_key": true,
+   "nintendo": false
+  },
+  {
+   "id": "deku-xenoblade-chronicles-3-nintendo-switch-2-edition",
+   "title": "Xenoblade Chronicles 3 – Nintendo Switch 2 Edition",
+   "url": "https://www.dekudeals.com/items/xenoblade-chronicles-3-nintendo-switch-2-edition",
+   "image": "https://cdn.dekudeals.com/images/5640c68cbb9c35bc61e695495b9712d7317bdcd3/w540.jpg",
+   "price": 69.99,
+   "old_price": null,
+   "release": "December 3, 2026",
+   "release_date": "2026-12-03",
+   "collector": false,
+   "offers": [],
+   "first_seen": "2026-12-21T21:27:41+00:00",
+   "nintendo": true
+  },
+  {
+   "id": "deku-thief-the-dark-project-remastered",
+   "title": "Thief: The Dark Project Remastered",
+   "url": "https://www.dekudeals.com/items/thief-the-dark-project-remastered",
+   "image": "https://cdn.dekudeals.com/images/cda45a5af238fa91602947690c31086e957dc795/w540.jpg",
+   "price": 44.99,
+   "old_price": null,
+   "release": "December 3, 2026",
+   "release_date": "2026-12-03",
+   "collector": false,
+   "offers": [],
+   "first_seen": "2026-12-21T21:27:41+00:00",
    "nintendo": false
   },
   {
@@ -6685,6 +7098,20 @@
    "nintendo": false
   },
   {
+   "id": "deku-the-binding-of-isaac-repentance-plus",
+   "title": "The Binding of Isaac: Repentance+",
+   "url": "https://www.dekudeals.com/items/the-binding-of-isaac-repentance-plus",
+   "image": "https://cdn.dekudeals.com/images/57d160edbb2f738660b759c1335747b8213492a1/w540.jpg",
+   "price": null,
+   "old_price": null,
+   "release": "November 19, 2026",
+   "release_date": "2026-11-19",
+   "collector": false,
+   "offers": [],
+   "first_seen": "2026-12-21T21:27:41+00:00",
+   "nintendo": false
+  },
+  {
    "id": "deku-sumikkogurashi-pokapoka-onsen-ni-youkoso",
    "title": "Sumikkogurashi Pokapoka Onsen ni Youkoso",
    "url": "https://www.dekudeals.com/items/sumikkogurashi-pokapoka-onsen-ni-youkoso",
@@ -6700,6 +7127,20 @@
    "digital": null,
    "game_key": true,
    "nintendo": false
+  },
+  {
+   "id": "deku-pikmin-4-nintendo-switch-2-edition",
+   "title": "Pikmin 4 – Nintendo Switch 2 Edition + Dandori Academy",
+   "url": "https://www.dekudeals.com/items/pikmin-4-nintendo-switch-2-edition",
+   "image": "https://cdn.dekudeals.com/images/1c22309513781100ec005d03a341965d8c2efaf7/w540.jpg",
+   "price": 69.99,
+   "old_price": null,
+   "release": "November 12, 2026",
+   "release_date": "2026-11-12",
+   "collector": false,
+   "offers": [],
+   "first_seen": "2026-12-21T21:27:41+00:00",
+   "nintendo": true
   },
   {
    "id": "deku-moomin-midsummer-madness",
@@ -6894,6 +7335,20 @@
    "nintendo": false
   },
   {
+   "id": "deku-stellar-blade-complete-edition-steelbook-edition",
+   "title": "Stellar Blade Complete SteelBook Edition",
+   "url": "https://www.dekudeals.com/items/stellar-blade-complete-edition-steelbook-edition",
+   "image": "https://cdn.dekudeals.com/images/f60b5db9255d6fbc272a8cdc4ced5c211a979413/w540.jpg",
+   "price": 69.99,
+   "old_price": null,
+   "release": "November 6, 2026",
+   "release_date": "2026-11-06",
+   "collector": true,
+   "offers": [],
+   "first_seen": "2026-12-21T21:27:41+00:00",
+   "nintendo": false
+  },
+  {
    "id": "deku-hasbro-games-junior-collection",
    "title": "Hasbro Games Junior Collection",
    "url": "https://www.dekudeals.com/items/hasbro-games-junior-collection",
@@ -6933,6 +7388,34 @@
     "url": "https://www.nintendo.com/us/store/products/hasbro-games-junior-collection-switch-2/"
    },
    "game_key": true,
+   "nintendo": false
+  },
+  {
+   "id": "deku-the-legend-of-zelda-the-ocarina-of-time",
+   "title": "The Legend of Zelda: Ocarina of Time",
+   "url": "https://www.dekudeals.com/items/the-legend-of-zelda-the-ocarina-of-time",
+   "image": "https://cdn.dekudeals.com/images/1a897b341a4c90e9732c7be5345d6edc1eb7fd51/w540.jpg",
+   "price": 59.97,
+   "old_price": 69.99,
+   "release": "November 5, 2026",
+   "release_date": "2026-11-05",
+   "collector": false,
+   "offers": [],
+   "first_seen": "2026-12-21T21:27:41+00:00",
+   "nintendo": true
+  },
+  {
+   "id": "deku-stellar-blade-complete-edition",
+   "title": "Stellar Blade Complete Edition",
+   "url": "https://www.dekudeals.com/items/stellar-blade-complete-edition",
+   "image": "https://cdn.dekudeals.com/images/023b99c9aa233967b42693cfa070d39ad4b95c5f/w540.jpg",
+   "price": 59.99,
+   "old_price": null,
+   "release": "November 5, 2026",
+   "release_date": "2026-11-05",
+   "collector": false,
+   "offers": [],
+   "first_seen": "2026-12-21T21:27:41+00:00",
    "nintendo": false
   },
   {
@@ -6996,6 +7479,34 @@
     "url": "https://www.nintendo.com/us/store/products/crymelight-switch-2/"
    },
    "game_key": true,
+   "nintendo": false
+  },
+  {
+   "id": "deku-godzilla-destroy-all-monsters-melee-remastered",
+   "title": "Godzilla: Destroy All Monsters Melee Remastered",
+   "url": "https://www.dekudeals.com/items/godzilla-destroy-all-monsters-melee-remastered",
+   "image": "https://cdn.dekudeals.com/images/fa43c5c5df9cb3b3d1907e9d3bbea5db4d47b6ab/w540.jpg",
+   "price": 34.99,
+   "old_price": 39.99,
+   "release": "November 3, 2026",
+   "release_date": "2026-11-03",
+   "collector": false,
+   "offers": [],
+   "first_seen": "2026-12-21T21:27:41+00:00",
+   "nintendo": false
+  },
+  {
+   "id": "deku-sonic-racing-crossworlds-year-one-edition",
+   "title": "Sonic Racing: CrossWorlds - Year One Edition",
+   "url": "https://www.dekudeals.com/items/sonic-racing-crossworlds-year-one-edition",
+   "image": "https://cdn.dekudeals.com/images/68deb8d5f18d924658ee6dbb027a2d6ae5f17e0a/w540.jpg",
+   "price": 59.99,
+   "old_price": null,
+   "release": "November 3, 2026",
+   "release_date": "2026-11-03",
+   "collector": false,
+   "offers": [],
+   "first_seen": "2026-12-21T21:27:41+00:00",
    "nintendo": false
   },
   {
@@ -7075,6 +7586,48 @@
    "nintendo": false
   },
   {
+   "id": "deku-steinsgate-reboot",
+   "title": "STEINS;GATE RE:BOOT",
+   "url": "https://www.dekudeals.com/items/steinsgate-reboot",
+   "image": "https://cdn.dekudeals.com/images/5e269f7575b25b0fd4dc3b330fd4d357f17d028b/w540.jpg",
+   "price": 51.29,
+   "old_price": 59.99,
+   "release": "October 29, 2026",
+   "release_date": "2026-10-29",
+   "collector": false,
+   "offers": [],
+   "first_seen": "2026-12-21T21:27:41+00:00",
+   "nintendo": false
+  },
+  {
+   "id": "deku-steinsgate-reboot-steelbook-edition",
+   "title": "STEINS;GATE RE:BOOT SteelBook Edition",
+   "url": "https://www.dekudeals.com/items/steinsgate-reboot-steelbook-edition",
+   "image": "https://cdn.dekudeals.com/images/a1e42da15e374b985d67b307fc6bd33a09aea766/w540.jpg",
+   "price": 69.99,
+   "old_price": null,
+   "release": "October 29, 2026",
+   "release_date": "2026-10-29",
+   "collector": true,
+   "offers": [],
+   "first_seen": "2026-12-21T21:27:41+00:00",
+   "nintendo": false
+  },
+  {
+   "id": "deku-demon-slayer-kimetsu-no-yaiba-the-hinokami-chronicles-2-nintendo-switch-2-edition-plus-infinity-castle-character-pass",
+   "title": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2 - Nintendo Switch 2 Edition + Infinity Castle Character Pass",
+   "url": "https://www.dekudeals.com/items/demon-slayer-kimetsu-no-yaiba-the-hinokami-chronicles-2-nintendo-switch-2-edition-plus-infinity-castle-character-pass",
+   "image": "https://cdn.dekudeals.com/images/b1e7b5b9cd49dfd49f1ffbd3232a0b7fb8f1a512/w540.jpg",
+   "price": 58.0,
+   "old_price": null,
+   "release": "October 29, 2026",
+   "release_date": "2026-10-29",
+   "collector": false,
+   "offers": [],
+   "first_seen": "2026-12-21T21:27:41+00:00",
+   "nintendo": false
+  },
+  {
    "id": "deku-hello-kitty-party-land",
    "title": "Hello Kitty Party Land",
    "url": "https://www.dekudeals.com/items/hello-kitty-party-land",
@@ -7146,6 +7699,20 @@
     "url": "https://www.nintendo.com/us/store/products/anomalith-switch-2/"
    },
    "game_key": true,
+   "nintendo": false
+  },
+  {
+   "id": "deku-eldritch-house",
+   "title": "The Séance of Blake Manor",
+   "url": "https://www.dekudeals.com/items/eldritch-house",
+   "image": "https://cdn.dekudeals.com/images/6e0dd22c9b345851d2aaa1fb0af359631d2d69ee/w540.jpg",
+   "price": 49.99,
+   "old_price": null,
+   "release": "October 27, 2026",
+   "release_date": "2026-10-27",
+   "collector": false,
+   "offers": [],
+   "first_seen": "2026-12-21T21:27:41+00:00",
    "nintendo": false
   },
   {
@@ -9141,7 +9708,7 @@
    "title": "STORY OF SEASONS: Grand Bazaar",
    "url": "https://www.dekudeals.com/items/story-of-seasons-grand-bazaar",
    "image": "https://cdn.dekudeals.com/images/a574343475a0a52ea7abbe2872859466371651ad/w540.jpg",
-   "price": 35.47,
+   "price": 34.67,
    "old_price": 49.99,
    "release": "August 27, 2025",
    "release_date": "2025-08-27",
@@ -11226,8 +11793,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=bd33d7f8fd8411f1b0c116689ae43163&au=351357c0c9194027b7968bd9a4f4c54c&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-21T21:23:18+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=a6af53eefd8511f1aa43c609fd3e59ad&au=a0fa40d1b6fb4dd790ee3f4ed600117d&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-21T21:29:49+00:00",
    "real_price": 2.73,
    "real_old": 7.69
   },
@@ -11283,9 +11850,6 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
-   "code": "QBNCHTSL",
-   "code_until": null,
-   "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20544111&pno=1390902&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=71068764fcfc11f1b8979ade1ee13fbd&au=935662d78dd3443d83b4429a036fe534&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-21T05:07:38+00:00",
    "real_price": 21.99,
@@ -11304,8 +11868,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=be200a2efd8411f1ae59ae68ee59bff3&au=c2e1c490f1c044999174b5851b3ac5ae&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-21T21:23:19+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=a7ad68e4fd8511f1bc96b205815a718d&au=ccdc3ad5c6834da78363d034f9027901&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-21T21:29:51+00:00",
    "real_price": 2.73,
    "real_old": 7.69
   },
@@ -11322,8 +11886,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20555037&pno=1390893&prop=diavail-true%7Cdincp-1%7Cdinpd-2%7Cdipgavail-true&pv=bf2a4d80fd8411f1bae39efc7564ccf0&au=f7363c40672b4a259742f85690a985f8&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-21T21:23:21+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20555037&pno=1390893&prop=diavail-true%7Cdincp-1%7Cdinpd-2%7Cdipgavail-true&pv=a892b08efd8511f1b0b0b205815a718d&au=d699dd66719f4faf8d5b83f3beab9a37&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-21T21:29:53+00:00",
    "real_price": 0.98,
    "real_old": 77.0
   },
@@ -11622,8 +12186,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565297&tid=20565297&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=c036d0e0fd8411f1bee586cbb6699401&au=fa3d8e9784ae4f8b91ba2eca01e9454d&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-21T21:23:23+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565297&tid=20565297&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=a9a03672fd8511f1b0cbaeacf36daa4b&au=3d5669f0308e49bfa6dc7e8db7045212&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-21T21:29:54+00:00",
    "real_price": 4.74,
    "real_old": 9.49
   },
@@ -12930,8 +13494,8 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20563218&tid=20563218&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=c13dd1a0fd8411f1a3bcb2e67f90f1aa&au=0de1338f0b6641bcabc8a1469fda1104&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-21T21:23:25+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20563218&tid=20563218&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=aab313b8fd8511f18b16326c1fd95b18&au=627a8646d5a3465399738a3ebba9b1b5&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-21T21:29:56+00:00",
    "real_price": 4.99,
    "real_old": 12.99
   },
@@ -13092,8 +13656,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&pno=1390569&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=c2695ba8fd8411f1aa7c16ea667d859b&au=236c33d25a8a4f8a813e336208cd1721&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-21T21:23:26+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&pno=1390569&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=abd2533afd8511f1a7933e594633296c&au=ef7636f47c0c4350ab264b25f7fc113d&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-21T21:29:58+00:00",
    "real_price": 2.83,
    "real_old": 6.58
   },
@@ -13498,8 +14062,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&pno=1390569&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=c362a24efd8411f19c14ae68ee59bff3&au=2dfa4d9ecc3d44b7b821ad5f3384b0f6&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-21T21:23:28+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&pno=1390569&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=acdebf70fd8511f1ac031e19a7a60ae8&au=fd2892c5540545c9a796f8de34bd3c9d&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-21T21:30:00+00:00",
    "real_price": 2.83,
    "real_old": 6.58
   },
@@ -14007,8 +14571,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=c506fdd4fd8411f1b2c6b205815a718d&au=e708f50c056949369da4f89fd310a9ce&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-21T21:23:31+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=ae1976a0fd8511f196ed16689ae43163&au=8db54d0a6e9f4c3dabfa5984019ada36&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-21T21:30:02+00:00",
    "real_price": 3.74,
    "real_old": 11.88
   },
@@ -14025,8 +14589,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=c6244de8fd8411f1b969c609fd3e59ad&au=fc26394f86e644829bf520227fd46ee0&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-21T21:23:33+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=af20f244fd8511f1b0b0b205815a718d&au=9d7a6463691147a0b3b6cf768eac2b7a&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-21T21:30:03+00:00",
    "real_price": 3.74,
    "real_old": 11.88
   },
@@ -15373,8 +15937,8 @@
    "price": 2.73,
    "old_price": 7.69,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=bd33d7f8fd8411f1b0c116689ae43163&au=351357c0c9194027b7968bd9a4f4c54c&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=bd33d7f8fd8411f1b0c116689ae43163&au=351357c0c9194027b7968bd9a4f4c54c&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=a6af53eefd8511f1aa43c609fd3e59ad&au=a0fa40d1b6fb4dd790ee3f4ed600117d&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=a6af53eefd8511f1aa43c609fd3e59ad&au=a0fa40d1b6fb4dd790ee3f4ed600117d&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23016486.thumb",
    "posted": "2026-12-21T05:58:43+00:00",
    "kind": "tech",
@@ -15390,7 +15954,7 @@
     {
      "store": "Amazon",
      "price": 2.73,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=bd33d7f8fd8411f1b0c116689ae43163&au=351357c0c9194027b7968bd9a4f4c54c&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=a6af53eefd8511f1aa43c609fd3e59ad&au=a0fa40d1b6fb4dd790ee3f4ed600117d&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -15464,7 +16028,7 @@
    "cat_label": "Redes y accesorios",
    "refurb": false,
    "glitch": false,
-   "code": "QBNCHTSL",
+   "code": null,
    "code_until": null,
    "promo": null,
    "offers": [
@@ -15481,8 +16045,8 @@
    "price": 2.73,
    "old_price": 7.69,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=be200a2efd8411f1ae59ae68ee59bff3&au=c2e1c490f1c044999174b5851b3ac5ae&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=be200a2efd8411f1ae59ae68ee59bff3&au=c2e1c490f1c044999174b5851b3ac5ae&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=a7ad68e4fd8511f1bc96b205815a718d&au=ccdc3ad5c6834da78363d034f9027901&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=a7ad68e4fd8511f1bc96b205815a718d&au=ccdc3ad5c6834da78363d034f9027901&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23016486.thumb",
    "posted": "2026-12-21T04:48:49+00:00",
    "kind": "tech",
@@ -15498,7 +16062,7 @@
     {
      "store": "Amazon",
      "price": 2.73,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=be200a2efd8411f1ae59ae68ee59bff3&au=c2e1c490f1c044999174b5851b3ac5ae&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=a7ad68e4fd8511f1bc96b205815a718d&au=ccdc3ad5c6834da78363d034f9027901&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -16651,8 +17215,8 @@
    "price": 4.99,
    "old_price": 12.99,
    "store": "Woot!",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20563218&tid=20563218&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=c13dd1a0fd8411f1a3bcb2e67f90f1aa&au=0de1338f0b6641bcabc8a1469fda1104&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20563218&tid=20563218&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=c13dd1a0fd8411f1a3bcb2e67f90f1aa&au=0de1338f0b6641bcabc8a1469fda1104&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20563218&tid=20563218&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=aab313b8fd8511f18b16326c1fd95b18&au=627a8646d5a3465399738a3ebba9b1b5&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20563218&tid=20563218&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=aab313b8fd8511f18b16326c1fd95b18&au=627a8646d5a3465399738a3ebba9b1b5&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/23010558.thumb",
    "posted": "2026-12-20T13:17:06+00:00",
    "kind": "tech",
@@ -16668,7 +17232,7 @@
     {
      "store": "Woot!",
      "price": 4.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20563218&tid=20563218&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=c13dd1a0fd8411f1a3bcb2e67f90f1aa&au=0de1338f0b6641bcabc8a1469fda1104&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20563218&tid=20563218&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=aab313b8fd8511f18b16326c1fd95b18&au=627a8646d5a3465399738a3ebba9b1b5&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -16861,8 +17425,8 @@
    "price": 2.83,
    "old_price": 6.58,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&pno=1390569&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=c2695ba8fd8411f1aa7c16ea667d859b&au=236c33d25a8a4f8a813e336208cd1721&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&pno=1390569&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=c2695ba8fd8411f1aa7c16ea667d859b&au=236c33d25a8a4f8a813e336208cd1721&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&pno=1390569&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=abd2533afd8511f1a7933e594633296c&au=ef7636f47c0c4350ab264b25f7fc113d&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&pno=1390569&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=abd2533afd8511f1a7933e594633296c&au=ef7636f47c0c4350ab264b25f7fc113d&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23008350.thumb",
    "posted": "2026-12-20T11:26:03+00:00",
    "kind": "tech",
@@ -16878,7 +17442,7 @@
     {
      "store": "Amazon",
      "price": 2.83,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&pno=1390569&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=c2695ba8fd8411f1aa7c16ea667d859b&au=236c33d25a8a4f8a813e336208cd1721&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&pno=1390569&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=abd2533afd8511f1a7933e594633296c&au=ef7636f47c0c4350ab264b25f7fc113d&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -17254,8 +17818,8 @@
    "price": 2.83,
    "old_price": 6.58,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&pno=1390569&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=c362a24efd8411f19c14ae68ee59bff3&au=2dfa4d9ecc3d44b7b821ad5f3384b0f6&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&pno=1390569&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=c362a24efd8411f19c14ae68ee59bff3&au=2dfa4d9ecc3d44b7b821ad5f3384b0f6&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&pno=1390569&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=acdebf70fd8511f1ac031e19a7a60ae8&au=fd2892c5540545c9a796f8de34bd3c9d&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&pno=1390569&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=acdebf70fd8511f1ac031e19a7a60ae8&au=fd2892c5540545c9a796f8de34bd3c9d&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23008350.thumb",
    "posted": "2026-12-20T05:15:07+00:00",
    "kind": "tech",
@@ -17271,7 +17835,7 @@
     {
      "store": "Amazon",
      "price": 2.83,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&pno=1390569&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=c362a24efd8411f19c14ae68ee59bff3&au=2dfa4d9ecc3d44b7b821ad5f3384b0f6&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&pno=1390569&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=acdebf70fd8511f1ac031e19a7a60ae8&au=fd2892c5540545c9a796f8de34bd3c9d&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -17470,8 +18034,8 @@
    "price": 3.74,
    "old_price": 11.88,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=c506fdd4fd8411f1b2c6b205815a718d&au=e708f50c056949369da4f89fd310a9ce&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=c506fdd4fd8411f1b2c6b205815a718d&au=e708f50c056949369da4f89fd310a9ce&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=ae1976a0fd8511f196ed16689ae43163&au=8db54d0a6e9f4c3dabfa5984019ada36&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=ae1976a0fd8511f196ed16689ae43163&au=8db54d0a6e9f4c3dabfa5984019ada36&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/5/6/4/5/1/8/7/300x300/22998918.thumb",
    "posted": "2026-12-19T21:09:11+00:00",
    "kind": "tech",
@@ -17487,10 +18051,10 @@
     {
      "store": "Amazon",
      "price": 3.74,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=c506fdd4fd8411f1b2c6b205815a718d&au=e708f50c056949369da4f89fd310a9ce&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=ae1976a0fd8511f196ed16689ae43163&au=8db54d0a6e9f4c3dabfa5984019ada36&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   }
  ],
- "updated": "2026-12-21T21:24:05+00:00"
+ "updated": "2026-12-21T21:30:33+00:00"
 }
