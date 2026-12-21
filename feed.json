@@ -374,7 +374,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565024&tid=20565024&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=0381e1b0fccb11f1aee442921f271393&au=e0f13c0a61e64044a2c7312c7a4ff1bd&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-21T11:18:54+00:00",
+   "checked_at": "2026-12-21T17:23:08+00:00",
    "real_price": 39.99,
    "real_old": 69.99,
    "category_ok": true
@@ -395,7 +395,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565024&tid=20565024&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=0464b422fccb11f196186e7f6f8be856&au=5c4637b41d1547349a05f665212e04a4&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-21T11:18:56+00:00",
+   "checked_at": "2026-12-21T17:23:10+00:00",
    "real_price": 39.99,
    "real_old": 69.99,
    "category_ok": true
@@ -1585,7 +1585,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Target&sdtid=20562984&tid=20562984&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=c9c8be0efc6511f1a0594ee14660e2ec&au=708cbc15044246ab830b0e22b296bfaf&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-21T11:18:58+00:00",
+   "checked_at": "2026-12-21T17:23:12+00:00",
    "real_price": 29.99,
    "real_old": 59.99,
    "category_ok": true
@@ -1669,7 +1669,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Target&sdtid=20562972&tid=20562972&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=cad4a060fc6511f1803286377272eec8&au=c34d1c7908b941b1b977b2a92a87d54e&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-21T11:19:00+00:00",
+   "checked_at": "2026-12-21T17:23:15+00:00",
    "real_price": 34.99,
    "real_old": 64.99,
    "category_ok": true
@@ -1690,7 +1690,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Target&sdtid=20562972&tid=20562972&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=cbadaaeafc6511f1a0117e11743c7a94&au=834d200ffdf24ab1a32d51fbd23eeff1&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-21T11:19:02+00:00",
+   "checked_at": "2026-12-21T17:23:17+00:00",
    "real_price": 34.99,
    "real_old": 64.99,
    "category_ok": true
@@ -10475,7 +10475,22 @@
    "note": null,
    "release_date": null,
    "added": "2026-11-13",
-   "stores": []
+   "stores": [
+    {
+     "store": "Best Buy",
+     "url": "https://www.bestbuy.com/site/6691850.p?skuId=6691850",
+     "price": 24.99,
+     "status": "disponible",
+     "since": "2026-12-20T23:29:50+00:00"
+    },
+    {
+     "store": "Amazon",
+     "url": "https://www.amazon.com/dp/B0HJ6TYPWF",
+     "price": null,
+     "status": "agotado",
+     "since": "2026-12-17T03:00:24+00:00"
+    }
+   ]
   },
   {
    "id": "re2-ns2",
@@ -10581,6 +10596,18 @@
   }
  ],
  "news": [
+  {
+   "id": "d5cbff77a328",
+   "date_ok": true,
+   "seeded": true,
+   "title": "Fortnite Reload – Doomsday Trailer – Nintendo Switch 2",
+   "summary": "Fight alongside the Avengers or Doctor Doom on the new Doomsday Island in Fortnite Reload! Wield Stormbreaker, Cyclops’ Visor and Gambit’s Cards, or capture Doctor Doom’s Cauldron on the map to Ultra Doom yourself. Drop into Doomsday Island and fight for your side at the returning Doom’s Castle, Doomstadt, the Raft, and the all-new X-Mansion POIs.",
+   "lang": "en",
+   "source": "Nintendo",
+   "url": "https://www.youtube.com/watch?v=yQp2XzK9eyk",
+   "image": "https://i.ytimg.com/vi/yQp2XzK9eyk/hqdefault.jpg",
+   "posted": "2026-12-21T17:00:14+00:00"
+  },
   {
    "id": "4ecee427f0fe",
    "date_ok": true,
@@ -10840,18 +10867,6 @@
    "posted": "2026-12-14T17:00:10+00:00"
   },
   {
-   "id": "30ad2e10ff07",
-   "date_ok": true,
-   "seeded": true,
-   "title": "Mario Kart World Fall Cup 2026 – 12.12.2026",
-   "summary": "Welcome to the Mario Kart World Fall Cup 2026! The top racers from the Mario Kart World Open September, October, and November events are competing today. Cheer them on in the chat!",
-   "lang": "en",
-   "source": "Nintendo",
-   "url": "https://www.youtube.com/watch?v=MQ9kmfMOGSw",
-   "image": "https://i.ytimg.com/vi/MQ9kmfMOGSw/hqdefault.jpg",
-   "posted": "2026-12-13T01:42:36+00:00"
-  },
-  {
    "id": "ced3d34801c7",
    "date_ok": true,
    "seeded": true,
@@ -10926,6 +10941,27 @@
  ],
  "raw_tech": [
   {
+   "id": "t81bf19c4b0f",
+   "title": "Energy Speakers: 2x CF-70 Floors + CC-10 Center + 2x CB-20 Books + C10 Sub $299 + Free S&H",
+   "price": 299.0,
+   "old_price": 1499.99,
+   "store": "Adorama",
+   "url": "https://slickdeals.net/f/20556672-energy-speakers-2x-cf-70-floors-cc-10-center-cb-20-bookshelves-c10-sub-299-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/2/8/9/1/1/300x300/23023452.thumb",
+   "posted": "2026-12-21T17:24:53+00:00",
+   "cat": "audio",
+   "cat_label": "Audio",
+   "prio": 6,
+   "refurb": false,
+   "code": "JHCE9926",
+   "code_until": null,
+   "promo": null,
+   "checked_at": "2026-12-21T17:25:57+00:00",
+   "real_price": 299.0,
+   "real_old": 1499.99,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Adorama&sdtid=20556672&pno=1391112&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=94daee70fd6311f196d2baa398cd7451&au=c3e758b30de14ceebc0e872409b09963&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "t3427250f30c",
    "title": "WOLFBOX 50A J1772 Hardwired Level 2 EV Charger w/ NEMA 14-50 Plug $249.40 + Free S&H",
    "price": 249.4,
@@ -10941,10 +10977,10 @@
    "code": "WOLFBOX42",
    "code_until": null,
    "promo": null,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20547972&pno=1391106&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=e0b6269efd6211f1a2afb28eaf41d055&au=d73b0d38b77a407cbef6fc0bf21cccba&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-21T17:20:54+00:00",
    "real_price": 249.4,
-   "real_old": 429.99,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20547972&pno=1391106&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=e0b6269efd6211f1a2afb28eaf41d055&au=d73b0d38b77a407cbef6fc0bf21cccba&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_old": 429.99
   },
   {
    "id": "t358a7569897",
@@ -11703,10 +11739,10 @@
    "cat_label": "Audio",
    "prio": 6,
    "refurb": false,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20566191&tid=20566191&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=e1b4def0fd6211f199aea240af31fa7a&au=807eafcf2fec4c1abc99064e83798ed8&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-21T17:20:56+00:00",
    "real_price": 75.99,
-   "real_old": 149.95,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20566191&tid=20566191&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=e1b4def0fd6211f199aea240af31fa7a&au=807eafcf2fec4c1abc99064e83798ed8&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_old": 149.95
   },
   {
    "id": "tab8b5400140",
@@ -11775,8 +11811,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=e2b533aefd6211f1b31076f645335626&au=c588dc2803dc43f18061682fa5eed3a8&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-21T17:20:58+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=9605912efd6311f1a242722f03dc78e3&au=8ebb85a7e7654bdf9f0cbb122961f581&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-21T17:25:59+00:00",
    "real_price": 2.73,
    "real_old": 7.69
   },
@@ -11850,8 +11886,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=e3be3796fd6211f1bbd9baa398cd7451&au=bd84ee96bc614c1d900903b2251c9a08&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-21T17:21:00+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=96fc87eafd6311f18eaaf25a6132f0c5&au=dfe85452459040688bfd55d56151b198&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-21T17:26:00+00:00",
    "real_price": 2.73,
    "real_old": 7.69
   },
@@ -11868,8 +11904,8 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20555037&pno=1390893&prop=diavail-true%7Cdincp-1%7Cdinpd-2%7Cdipgavail-true&pv=e504a112fd6211f18268da64db1b3725&au=a93cbfd1d9aa4e708d9ed7a6e8330bfd&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-21T17:21:02+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20555037&pno=1390893&prop=diavail-true%7Cdincp-1%7Cdinpd-2%7Cdipgavail-true&pv=97ed0652fd6311f19f4ce681643f2049&au=7a32f266836144ed8138582548c594e7&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-21T17:26:02+00:00",
    "real_price": 0.98,
    "real_old": 77.0
   },
@@ -13387,8 +13423,8 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20563218&tid=20563218&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=e661bf54fd6211f18b172e82876dfa9e&au=02496013ec094075ac36907859aab92e&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-21T17:21:04+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20563218&tid=20563218&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=990107a0fd6311f188a1b28eaf41d055&au=e5dcfd7e4dbc4f0284ffb379316c95ea&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-21T17:26:04+00:00",
    "real_price": 4.99,
    "real_old": 12.99
   },
@@ -13549,8 +13585,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&pno=1390569&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=e762fadafd6211f180e5a240af31fa7a&au=7b66f7a0e0704eb6bd30570d12f1e397&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-21T17:21:06+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&pno=1390569&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=9a26121afd6311f188aaa240af31fa7a&au=54e3c690b6ae49178ac0d4dd093a3a95&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-21T17:26:06+00:00",
    "real_price": 2.83,
    "real_old": 6.58
   },
@@ -13624,10 +13660,9 @@
    "code": "NEW27",
    "code_until": null,
    "promo": "60% Off",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walgreens+Photo&sdtid=20562867&tid=20562867&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=e85c5af8fd6211f1a6d976f645335626&au=746611b0369c4f86893db33d1dcc1f49&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-21T17:21:07+00:00",
-   "real_price": 60.0,
-   "real_old": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walgreens+Photo&sdtid=20562867&tid=20562867&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=e85c5af8fd6211f1a6d976f645335626&au=746611b0369c4f86893db33d1dcc1f49&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_price": 60.0
   },
   {
    "id": "t5845f80c7be",
@@ -13956,8 +13991,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&pno=1390569&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=e95acc5afd6211f18be772a38fd40337&au=39082404ac5a437c859d3579d8d736fb&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-21T17:21:09+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&pno=1390569&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=9b2f5d1afd6311f1bd0af25a6132f0c5&au=1a075b6972184319ada9165b298a4dfb&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-21T17:26:08+00:00",
    "real_price": 2.83,
    "real_old": 6.58
   },
@@ -14465,8 +14500,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=eaa7725cfd6211f1b31076f645335626&au=91d5fa9ea2604910bf4bdcc2ade95b5d&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-21T17:21:11+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=9cc212f8fd6311f18eaaf25a6132f0c5&au=44d9368f8c324802b399f26514858725&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-21T17:26:10+00:00",
    "real_price": 3.74,
    "real_old": 11.88
   },
@@ -14483,8 +14518,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=eb974f52fd6211f1b62da2dd5d98ca84&au=e9200ee2dc4446df9aa4c11e91edcda3&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-21T17:21:13+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=9dbc4f7afd6311f18eaaf25a6132f0c5&au=c7d5fd3903b64a77ab12dda20ae5aee7&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-21T17:26:12+00:00",
    "real_price": 3.74,
    "real_old": 11.88
   },
@@ -15276,23 +15311,6 @@
    "checked_at": "2026-12-21T09:51:59+00:00",
    "real_price": 11.98,
    "real_old": 16.98
-  },
-  {
-   "id": "tb2b6bc03ea9",
-   "title": "$999.99 MSI Cyborg 17 17.3\" 144Hz Gaming Laptop Intel Core 5 210H 16GB RAM 512GB SSD, NVIDIA RTX 5060",
-   "price": 999.99,
-   "old_price": null,
-   "store": "BJs Wholesale",
-   "url": "https://slickdeals.net/f/20559423-999-99-msi-cyborg-17-17-3-144hz-gaming-laptop-intel-core-5-210h-16gb-ram-512gb-ssd-nvidia-rtx-5060?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/2/1/9/3/4/6/6/300x300/23001948.thumb",
-   "posted": "2026-12-19T11:50:57+00:00",
-   "cat": "pc",
-   "cat_label": "Computadoras",
-   "prio": 1,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+BJs+Wholesale&sdtid=20559423&tid=20559423&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=aa571716fbc811f183ddb6746dae21d5&au=ecf895f409fe4003ac49569c6ba87f51&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-19T16:24:29+00:00",
-   "real_price": 999.99
   }
  ],
  "tech": [
@@ -16031,8 +16049,8 @@
    "price": 2.73,
    "old_price": 7.69,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=e2b533aefd6211f1b31076f645335626&au=c588dc2803dc43f18061682fa5eed3a8&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=e2b533aefd6211f1b31076f645335626&au=c588dc2803dc43f18061682fa5eed3a8&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=9605912efd6311f1a242722f03dc78e3&au=8ebb85a7e7654bdf9f0cbb122961f581&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=9605912efd6311f1a242722f03dc78e3&au=8ebb85a7e7654bdf9f0cbb122961f581&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23016486.thumb",
    "posted": "2026-12-21T05:58:43+00:00",
    "kind": "tech",
@@ -16048,7 +16066,7 @@
     {
      "store": "Amazon",
      "price": 2.73,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=e2b533aefd6211f1b31076f645335626&au=c588dc2803dc43f18061682fa5eed3a8&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=9605912efd6311f1a242722f03dc78e3&au=8ebb85a7e7654bdf9f0cbb122961f581&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -16139,8 +16157,8 @@
    "price": 2.73,
    "old_price": 7.69,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=e3be3796fd6211f1bbd9baa398cd7451&au=bd84ee96bc614c1d900903b2251c9a08&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=e3be3796fd6211f1bbd9baa398cd7451&au=bd84ee96bc614c1d900903b2251c9a08&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=96fc87eafd6311f18eaaf25a6132f0c5&au=dfe85452459040688bfd55d56151b198&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=96fc87eafd6311f18eaaf25a6132f0c5&au=dfe85452459040688bfd55d56151b198&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23016486.thumb",
    "posted": "2026-12-21T04:48:49+00:00",
    "kind": "tech",
@@ -16156,7 +16174,7 @@
     {
      "store": "Amazon",
      "price": 2.73,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=e3be3796fd6211f1bbd9baa398cd7451&au=bd84ee96bc614c1d900903b2251c9a08&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=96fc87eafd6311f18eaaf25a6132f0c5&au=dfe85452459040688bfd55d56151b198&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -17282,8 +17300,8 @@
    "price": 4.99,
    "old_price": 12.99,
    "store": "Woot!",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20563218&tid=20563218&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=e661bf54fd6211f18b172e82876dfa9e&au=02496013ec094075ac36907859aab92e&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20563218&tid=20563218&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=e661bf54fd6211f18b172e82876dfa9e&au=02496013ec094075ac36907859aab92e&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20563218&tid=20563218&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=990107a0fd6311f188a1b28eaf41d055&au=e5dcfd7e4dbc4f0284ffb379316c95ea&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20563218&tid=20563218&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=990107a0fd6311f188a1b28eaf41d055&au=e5dcfd7e4dbc4f0284ffb379316c95ea&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/23010558.thumb",
    "posted": "2026-12-20T13:17:06+00:00",
    "kind": "tech",
@@ -17299,7 +17317,7 @@
     {
      "store": "Woot!",
      "price": 4.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20563218&tid=20563218&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=e661bf54fd6211f18b172e82876dfa9e&au=02496013ec094075ac36907859aab92e&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20563218&tid=20563218&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=990107a0fd6311f188a1b28eaf41d055&au=e5dcfd7e4dbc4f0284ffb379316c95ea&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -17492,8 +17510,8 @@
    "price": 2.83,
    "old_price": 6.58,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&pno=1390569&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=e762fadafd6211f180e5a240af31fa7a&au=7b66f7a0e0704eb6bd30570d12f1e397&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&pno=1390569&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=e762fadafd6211f180e5a240af31fa7a&au=7b66f7a0e0704eb6bd30570d12f1e397&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&pno=1390569&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=9a26121afd6311f188aaa240af31fa7a&au=54e3c690b6ae49178ac0d4dd093a3a95&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&pno=1390569&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=9a26121afd6311f188aaa240af31fa7a&au=54e3c690b6ae49178ac0d4dd093a3a95&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23008350.thumb",
    "posted": "2026-12-20T11:26:03+00:00",
    "kind": "tech",
@@ -17509,7 +17527,7 @@
     {
      "store": "Amazon",
      "price": 2.83,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&pno=1390569&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=e762fadafd6211f180e5a240af31fa7a&au=7b66f7a0e0704eb6bd30570d12f1e397&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&pno=1390569&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=9a26121afd6311f188aaa240af31fa7a&au=54e3c690b6ae49178ac0d4dd093a3a95&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -17912,8 +17930,8 @@
    "price": 2.83,
    "old_price": 6.58,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&pno=1390569&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=e95acc5afd6211f18be772a38fd40337&au=39082404ac5a437c859d3579d8d736fb&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&pno=1390569&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=e95acc5afd6211f18be772a38fd40337&au=39082404ac5a437c859d3579d8d736fb&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&pno=1390569&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=9b2f5d1afd6311f1bd0af25a6132f0c5&au=1a075b6972184319ada9165b298a4dfb&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&pno=1390569&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=9b2f5d1afd6311f1bd0af25a6132f0c5&au=1a075b6972184319ada9165b298a4dfb&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23008350.thumb",
    "posted": "2026-12-20T05:15:07+00:00",
    "kind": "tech",
@@ -17929,7 +17947,7 @@
     {
      "store": "Amazon",
      "price": 2.83,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&pno=1390569&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=e95acc5afd6211f18be772a38fd40337&au=39082404ac5a437c859d3579d8d736fb&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20562279&pno=1390569&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=9b2f5d1afd6311f1bd0af25a6132f0c5&au=1a075b6972184319ada9165b298a4dfb&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18128,8 +18146,8 @@
    "price": 3.74,
    "old_price": 11.88,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=eaa7725cfd6211f1b31076f645335626&au=91d5fa9ea2604910bf4bdcc2ade95b5d&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=eaa7725cfd6211f1b31076f645335626&au=91d5fa9ea2604910bf4bdcc2ade95b5d&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=9cc212f8fd6311f18eaaf25a6132f0c5&au=44d9368f8c324802b399f26514858725&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=9cc212f8fd6311f18eaaf25a6132f0c5&au=44d9368f8c324802b399f26514858725&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/5/6/4/5/1/8/7/300x300/22998918.thumb",
    "posted": "2026-12-19T21:09:11+00:00",
    "kind": "tech",
@@ -18145,7 +18163,7 @@
     {
      "store": "Amazon",
      "price": 3.74,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=eaa7725cfd6211f1b31076f645335626&au=91d5fa9ea2604910bf4bdcc2ade95b5d&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20558037&pno=1390284&prop=diavail-true%7Cdincp-0%7Cdinpd-9%7Cdipgavail-true&pv=9cc212f8fd6311f18eaaf25a6132f0c5&au=44d9368f8c324802b399f26514858725&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18501,5 +18519,5 @@
    ]
   }
  ],
- "updated": "2026-12-21T17:21:39+00:00"
+ "updated": "2026-12-21T17:26:43+00:00"
 }
