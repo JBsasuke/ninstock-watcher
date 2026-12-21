@@ -490,13 +490,27 @@ def record_history(points, today):
         log(f"historial de precios: {written} juegos actualizados")
 
 
+def direct_link(item):
+    """Link para el aviso: siempre a la tienda (el producto si se conoce; si no, la búsqueda en la tienda).
+    Nunca la página de Deku Deals ni la de Slickdeals."""
+    for o in item.get("offers") or []:
+        if o.get("url") and "dekudeals.com" not in o["url"]:
+            return o["url"]
+    u = item.get("store_url") or ""
+    if u.startswith("http") and "dekudeals.com" not in u and not u.startswith("https://slickdeals.net/f/"):
+        return u
+    name = feeds.clean_name(item.get("title") or item.get("name") or "")
+    store = item.get("store") if item.get("store") in feeds.STORE_SEARCH else "Amazon"
+    return feeds._search_url(store, name)
+
+
 def cheapest_text(c):
     offers = c.get("offers") or []
     if offers:
-        return f"desde ${offers[0]['price']:.2f} en {offers[0]['store']}", offers[0]["url"]
+        return f"desde ${offers[0]['price']:.2f} en {offers[0]['store']}", direct_link(c)
     if c.get("price"):
-        return f"desde ${c['price']:.2f}", c["url"]
-    return "", c["url"]
+        return f"desde ${c['price']:.2f}", direct_link(c)
+    return "", direct_link(c)
 
 
 def write_feed(catalog, state):
@@ -528,7 +542,7 @@ def write_feed(catalog, state):
             pct = pct_off(d.get("price"), d.get("old_price"))
             notify(f"¡Buena oferta! -{pct}%",
                    f"{d['title']}: ${d['price']:.2f} (antes ${d['old_price']:.2f}) en {d['store']}",
-                   d.get("store_url") or d["url"], topics=(DEALS_TOPIC,))
+                   direct_link(d), topics=(DEALS_TOPIC,))
             notified.append(d["id"])
             state_changed = True
         if len(nuevas) > MAX_DEAL_ALERTS:
@@ -543,8 +557,7 @@ def write_feed(catalog, state):
         for d in new_collectors[:3]:
             extra = f" · sale {d['release']}" if d.get("release") else ""
             price = f" · ${d['price']:.2f}" if d.get("price") else ""
-            notify("Nueva edición de coleccionista", f"{d['title']}{price}{extra}",
-                   d.get("store_url") or d["url"])
+            notify("Nueva edición de coleccionista", f"{d['title']}{price}{extra}", direct_link(d))
 
     # 3) Juegos guardados (tema r-<id>): bajada de precio y día de salida
     prices = state.setdefault("_prices", {})
@@ -648,7 +661,7 @@ def write_feed(catalog, state):
             pct = pct_off(d.get("price"), d.get("old_price"))
             notify("⚡ ¡Posible error de precio!" + (f" -{pct}%" if pct else ""),
                    f"{d['title']}: ${d['price']:.2f}{antes} en {d['store']}. Puede durar poco.",
-                   d.get("store_url") or d["url"], topics=(DEALS_TOPIC, GENERAL_TOPIC), urgent=True)
+                   direct_link(d), topics=(DEALS_TOPIC, GENERAL_TOPIC), urgent=True)
             glitch_done.append(d["id"])
             state_changed = True
         if len(glitch_done) > 500:
