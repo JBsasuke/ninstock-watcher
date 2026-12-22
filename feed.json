@@ -186,13 +186,13 @@
    "posted": "2026-12-22T13:25:17+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-12-22T15:55:21+00:00",
-   "category_ok": true,
-   "real_price": 17.9,
-   "real_old": 60.0,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20573151&tid=20573151&prop=diavail-true%7Cdincp-0%7Cdinpd-12%7Cdipgavail-true&pv=176383f4fe2011f18bfe26eda156f57b&au=801a7e0dfd6a40aeb545f83fc75cff31&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-12-22T15:55:21+00:00",
+   "real_price": 17.9,
+   "real_old": 60.0,
+   "category_ok": true
   },
   {
    "id": "9ebc34089275",
@@ -608,8 +608,6 @@
    "posted": "2026-12-22T00:07:05+00:00",
    "needs_cat": false,
    "refurb": false,
-   "code": "SAVE3X",
-   "code_until": null,
    "store_url": "https://www.walmart.com/ip/1349013407",
    "page_checked": true,
    "link_v": 3,
@@ -1033,7 +1031,7 @@
    "store_url": "https://www.walmart.com/ip/16243219292",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-22T09:56:27+00:00",
+   "checked_at": "2026-12-22T16:00:42+00:00",
    "real_price": 29.97,
    "real_old": 49.0,
    "category_ok": true
@@ -1054,7 +1052,7 @@
    "store_url": "https://www.walmart.com/ip/16243219292",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-22T09:56:29+00:00",
+   "checked_at": "2026-12-22T16:00:44+00:00",
    "real_price": 29.97,
    "real_old": 49.0,
    "category_ok": true
@@ -1177,7 +1175,7 @@
    "posted": "2026-12-20T21:07:41+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-12-22T09:56:31+00:00",
+   "checked_at": "2026-12-22T16:00:46+00:00",
    "category_ok": true,
    "real_price": 29.99,
    "real_old": 59.99,
@@ -1880,7 +1878,7 @@
    "posted": "2026-12-20T15:28:40+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-12-22T09:56:33+00:00",
+   "checked_at": "2026-12-22T16:00:48+00:00",
    "category_ok": true,
    "real_price": 29.99,
    "real_old": 59.99,
@@ -3500,7 +3498,7 @@
    "digital": null,
    "refurb": false,
    "glitch": false,
-   "code": "SAVE3X",
+   "code": null,
    "code_until": null
   },
   {
@@ -11124,10 +11122,10 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": true,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511012&pno=1386000&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=3a1df488fe2011f19964523ab93e020c&au=af7d07f897884f0eb1bec1aed0889bf3&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-22T15:56:19+00:00",
    "real_price": 535.26,
-   "real_old": 1000.0,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20511012&pno=1386000&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=3a1df488fe2011f19964523ab93e020c&au=af7d07f897884f0eb1bec1aed0889bf3&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_old": 1000.0
   },
   {
    "id": "tfc7dfc137ee",
@@ -12864,10 +12862,10 @@
    "cat_label": "Audio",
    "prio": 6,
    "refurb": false,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20569707&pno=1391223&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=3b39eed0fe2011f1804172b43e178528&au=6dc8efcf341d41d691d302692cd25900&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-22T15:56:21+00:00",
    "real_price": 149.0,
-   "real_old": 249.0,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20569707&pno=1391223&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=3b39eed0fe2011f1804172b43e178528&au=6dc8efcf341d41d691d302692cd25900&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_old": 249.0
   },
   {
    "id": "t894b91fa76c",
@@ -14540,6 +14538,24 @@
    "real_old": 193.0
   },
   {
+   "id": "t88a5e87f321",
+   "title": "Milwaukee M12 12-Volt Lithium-Ion Compact Battery Pack 2.0Ah and Charger Starter Kit w Soldering Iron $99",
+   "price": 99.0,
+   "old_price": 199.0,
+   "store": "Home Depot",
+   "url": "https://slickdeals.net/f/20566353-milwaukee-m12-12-volt-lithium-ion-compact-battery-pack-2-0ah-and-charger-starter-kit-w-soldering-iron-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/3/4/5/6/0/3/7/8/300x300/23017311.thumb",
+   "posted": "2026-12-21T08:02:27+00:00",
+   "cat": "home",
+   "cat_label": "Hogar",
+   "prio": 20,
+   "refurb": false,
+   "checked_at": "2026-12-22T16:01:44+00:00",
+   "real_price": 99.0,
+   "real_old": 199.0,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20566353&tid=20566353&prop=diavail-true%7Cdincp-1%7Cdinpd-1%7Cdipgavail-true&pv=fbc11a98fe2011f1900cf2ebc7274a98&au=b01e65bdc4f44fa08fd686ad6da95308&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "t9f7945aa153",
    "title": "Milwaukee M12 12-Volt Lithium-Ion Compact Battery Pack 2.0Ah and Charger Starter Kit & M12 Inflator $99",
    "price": 99.0,
@@ -14842,8 +14858,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=3c355f2cfe2011f1b2d99a6464b15fea&au=4efe3cdf8c5841a7948a0b4d9188831a&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-22T15:56:23+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=fce7ec62fe2011f1bbd0babbb02e54fc&au=379257a74ce94011994db903e29903e0&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-22T16:01:46+00:00",
    "real_price": 2.73,
    "real_old": 7.69
   },
@@ -14917,8 +14933,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=3d7d173afe2011f1b7f9fac6649cc423&au=f7a8772125f24fc8adeacc145786c377&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-22T15:56:25+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=fde75c24fe2011f1b52a6a3f17f0260a&au=3bbac3a51cf442789dad1b4e1d5fa2e4&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-22T16:01:48+00:00",
    "real_price": 2.73,
    "real_old": 7.69
   },
@@ -14926,7 +14942,7 @@
    "id": "t9e4e0bd2fc2",
    "title": "Anvil Mini 6' SAE Tape Measure $1 + Free S&H",
    "price": 0.98,
-   "old_price": 77.0,
+   "old_price": 76.0,
    "store": "Home Depot",
    "url": "https://slickdeals.net/f/20555037-avil-mini-6-ft-sae-tape-measure-0-98?utm_source=rss&utm_content=fp&utm_medium=RSS2",
    "image": "https://static.slickdealscdn.com/attachment/2/9/0/9/7/3/8/5/300x300/22991640.thumb",
@@ -14935,10 +14951,10 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20555037&pno=1390893&prop=diavail-true%7Cdincp-1%7Cdinpd-2%7Cdipgavail-true&pv=3e95f0c4fe2011f1bfbefac6649cc423&au=61d52b8358c441bf975fc064294f4ae7&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-22T15:56:27+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20555037&pno=1390893&prop=diavail-true%7Cdincp-1%7Cdinpd-2%7Cdipgavail-true&pv=ff00a9f8fe2011f18c3fc2d228bfe187&au=7ee90d690e4045f6b15f6a77135538fa&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-22T16:01:50+00:00",
    "real_price": 0.98,
-   "real_old": 77.0
+   "real_old": 76.0
   },
   {
    "id": "tb5496b7c66c",
@@ -15472,23 +15488,6 @@
    "checked_at": "2026-12-20T22:53:59+00:00",
    "real_price": 52.49,
    "real_old": 109.99
-  },
-  {
-   "id": "t7c35d8ac70e",
-   "title": "$199, FS, HD, DEWALT 12V/20V/60V MAX 4-Amp 4-Port Lithium-Ion Battery Charger and 20V MAX Lithium-Ion 6.0Ah and 4.0Ah Battery and Charger Kit",
-   "price": 199.0,
-   "old_price": null,
-   "store": "Home Depot",
-   "url": "https://slickdeals.net/f/20564934-199-fs-hd-dewalt-12v-20v-60v-max-4-amp-4-port-lithium-ion-battery-charger-and-20v-max-lithium-ion-6-0ah-and-4-0ah-battery-and-charger-kit?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/1/3/8/5/0/5/5/300x300/23014365.thumb",
-   "posted": "2026-12-20T22:48:15+00:00",
-   "cat": "home",
-   "cat_label": "Hogar",
-   "prio": 20,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20564934&tid=20564934&prop=diavail-true%7Cdincp-1%7Cdinpd-2%7Cdipgavail-true&pv=a43e35b2fcd111f1b7220284b7cea214&au=3739e780e07e4e42983a7c69c34e5547&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-21T00:01:16+00:00",
-   "real_price": 199.0
   }
  ],
  "tech": [
@@ -18093,8 +18092,8 @@
    "price": 2.73,
    "old_price": 7.69,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=3c355f2cfe2011f1b2d99a6464b15fea&au=4efe3cdf8c5841a7948a0b4d9188831a&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=3c355f2cfe2011f1b2d99a6464b15fea&au=4efe3cdf8c5841a7948a0b4d9188831a&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=fce7ec62fe2011f1bbd0babbb02e54fc&au=379257a74ce94011994db903e29903e0&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=fce7ec62fe2011f1bbd0babbb02e54fc&au=379257a74ce94011994db903e29903e0&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23016486.thumb",
    "posted": "2026-12-21T05:58:43+00:00",
    "kind": "tech",
@@ -18110,7 +18109,7 @@
     {
      "store": "Amazon",
      "price": 2.73,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=3c355f2cfe2011f1b2d99a6464b15fea&au=4efe3cdf8c5841a7948a0b4d9188831a&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=fce7ec62fe2011f1bbd0babbb02e54fc&au=379257a74ce94011994db903e29903e0&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18174,8 +18173,8 @@
    "price": 2.73,
    "old_price": 7.69,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=3d7d173afe2011f1b7f9fac6649cc423&au=f7a8772125f24fc8adeacc145786c377&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=3d7d173afe2011f1b7f9fac6649cc423&au=f7a8772125f24fc8adeacc145786c377&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=fde75c24fe2011f1b52a6a3f17f0260a&au=3bbac3a51cf442789dad1b4e1d5fa2e4&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=fde75c24fe2011f1b52a6a3f17f0260a&au=3bbac3a51cf442789dad1b4e1d5fa2e4&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23016486.thumb",
    "posted": "2026-12-21T04:48:49+00:00",
    "kind": "tech",
@@ -18191,7 +18190,7 @@
     {
      "store": "Amazon",
      "price": 2.73,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=3d7d173afe2011f1b7f9fac6649cc423&au=f7a8772125f24fc8adeacc145786c377&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20565885&pno=1390926&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=fde75c24fe2011f1b52a6a3f17f0260a&au=3bbac3a51cf442789dad1b4e1d5fa2e4&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18601,40 +18600,13 @@
    ]
   },
   {
-   "id": "t36b66f47809",
-   "title": "2-Pack 10' Tagzilo 25W Qi2 Magnetic Wireless Charging Pads for iPhone & AirPods (White)",
-   "price": 11.99,
-   "old_price": 32.99,
-   "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20564907&tid=20564907&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=1debfbfafcd311f1b55e0607952fed78&au=2cfa961ac37c47eda11bc1f070c77825&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20564907&tid=20564907&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=1debfbfafcd311f1b55e0607952fed78&au=2cfa961ac37c47eda11bc1f070c77825&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/3/1/5/9/4/1/5/9/300x300/23014299.thumb",
-   "posted": "2026-12-20T22:35:02+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "tablet",
-   "cat_label": "Tablets y teléfonos",
-   "refurb": false,
-   "glitch": false,
-   "code": "F2GX4C67",
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 11.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20564907&tid=20564907&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=1debfbfafcd311f1b55e0607952fed78&au=2cfa961ac37c47eda11bc1f070c77825&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
-  },
-  {
    "id": "t1d2b08a0dcb",
    "title": "2-pk 45W wegear Nano Foldable USB-C Wall Charger (Black or White)",
    "price": 11.99,
    "old_price": 25.99,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20542557&pno=1390734&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=3fbd8eeefe2011f190b272b43e178528&au=85f182bf3bdb4b518b4a3b181a3e5dbe&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20542557&pno=1390734&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=3fbd8eeefe2011f190b272b43e178528&au=85f182bf3bdb4b518b4a3b181a3e5dbe&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20542557&pno=1390734&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=0016b60cfe2111f1b38172b43e178528&au=e6b9af1616554e708dc941a57d8a206e&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20542557&pno=1390734&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=0016b60cfe2111f1b38172b43e178528&au=e6b9af1616554e708dc941a57d8a206e&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/8/0/3/8/5/8/300x300/23013984.thumb",
    "posted": "2026-12-20T21:59:57+00:00",
    "kind": "tech",
@@ -18650,7 +18622,7 @@
     {
      "store": "Amazon",
      "price": 11.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20542557&pno=1390734&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=3fbd8eeefe2011f190b272b43e178528&au=85f182bf3bdb4b518b4a3b181a3e5dbe&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20542557&pno=1390734&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=0016b60cfe2111f1b38172b43e178528&au=e6b9af1616554e708dc941a57d8a206e&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18660,8 +18632,8 @@
    "price": 799.99,
    "old_price": 1349.99,
    "store": "Best Buy",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20553216&pno=1390704&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=40ee1338fe2011f1ba5e9a6464b15fea&au=73c3b79578fc4d50814dd9907fb929a3&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20553216&pno=1390704&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=40ee1338fe2011f1ba5e9a6464b15fea&au=73c3b79578fc4d50814dd9907fb929a3&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20553216&pno=1390704&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=0138dc90fe2111f1ba5746cc332518c7&au=bf6df6d614d644aab79f595b10b12c9c&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20553216&pno=1390704&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=0138dc90fe2111f1ba5746cc332518c7&au=bf6df6d614d644aab79f595b10b12c9c&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/22986306.thumb",
    "posted": "2026-12-20T20:18:23+00:00",
    "kind": "tech",
@@ -18677,7 +18649,7 @@
     {
      "store": "Best Buy",
      "price": 799.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20553216&pno=1390704&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=40ee1338fe2011f1ba5e9a6464b15fea&au=73c3b79578fc4d50814dd9907fb929a3&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20553216&pno=1390704&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=0138dc90fe2111f1ba5746cc332518c7&au=bf6df6d614d644aab79f595b10b12c9c&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18687,8 +18659,8 @@
    "price": 549.99,
    "old_price": 1199.99,
    "store": "Best Buy",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20552337&pno=1390692&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=41fdf338fe2011f1804172b43e178528&au=8848383dd44346aea63f41bcfa58298d&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20552337&pno=1390692&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=41fdf338fe2011f1804172b43e178528&au=8848383dd44346aea63f41bcfa58298d&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20552337&pno=1390692&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=025d8a94fe2111f1b530c2d228bfe187&au=67887188326c4db2858af9a16d014878&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20552337&pno=1390692&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=025d8a94fe2111f1b530c2d228bfe187&au=67887188326c4db2858af9a16d014878&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/2/7/3/8/6/3/8/7/300x300/22983369.thumb",
    "posted": "2026-12-20T19:30:50+00:00",
    "kind": "tech",
@@ -18704,10 +18676,37 @@
     {
      "store": "Best Buy",
      "price": 549.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20552337&pno=1390692&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=41fdf338fe2011f1804172b43e178528&au=8848383dd44346aea63f41bcfa58298d&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20552337&pno=1390692&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=025d8a94fe2111f1b530c2d228bfe187&au=67887188326c4db2858af9a16d014878&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
+  {
+   "id": "tfe97ad449b5",
+   "title": "Anker 715 Nano II 65W GaN II PPS USB-C Fast Wall Charger",
+   "price": 21.49,
+   "old_price": 29.99,
+   "store": "Amazon",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20559345&pno=1390326&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=05e76126fe2111f1950072b43e178528&au=f1097c03c050448fb4d5e6968d5ef4fd&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20559345&pno=1390326&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=05e76126fe2111f1950072b43e178528&au=f1097c03c050448fb4d5e6968d5ef4fd&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/3/5/7/5/0/9/1/3/300x300/23001855.thumb",
+   "posted": "2026-12-20T17:52:22+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "net",
+   "cat_label": "Redes y accesorios",
+   "refurb": false,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 21.49,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20559345&pno=1390326&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=05e76126fe2111f1950072b43e178528&au=f1097c03c050448fb4d5e6968d5ef4fd&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   }
  ],
- "updated": "2026-12-22T15:57:05+00:00"
+ "updated": "2026-12-22T16:02:31+00:00"
 }
