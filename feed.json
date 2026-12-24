@@ -61,7 +61,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20581185&tid=20581185&prop=diavail-true%7Cdincp-0%7Cdinpd-8%7Cdipgavail-true&pv=fa37ceecff3311f1a9c232de45ed27ab&au=2bd6cbf5c5e34b1d88b28ac076939c84&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-24T00:50:13+00:00",
+   "checked_at": "2026-12-24T02:52:47+00:00",
    "real_price": 39.94,
    "real_old": 69.0,
    "category_ok": true
@@ -84,7 +84,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20581185&tid=20581185&prop=diavail-true%7Cdincp-0%7Cdinpd-8%7Cdipgavail-true&pv=fb20928aff3311f192cb1e5afb7fb6ea&au=656ef4cbcb474ef58ac4b24ffa45438c&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-24T00:50:15+00:00",
+   "checked_at": "2026-12-24T02:52:49+00:00",
    "real_price": 39.94,
    "real_old": 69.0,
    "category_ok": true
@@ -3205,7 +3205,7 @@
    "category_ok": true
   }
  ],
- "deku_checked": "2026-12-24T01:48:23+00:00",
+ "deku_checked": "2026-12-24T02:52:50+00:00",
  "deals": [
   {
    "id": "affee7ff930b",
@@ -4594,7 +4594,7 @@
      "url": "https://www.walmart.com/ip/21389518898"
     }
    ],
-   "offers_checked": "2026-12-23T20:39:11+00:00",
+   "offers_checked": "2026-12-24T02:53:06+00:00",
    "first_seen": "2026-11-12T21:57:49+00:00",
    "publisher": "IDEA FACTORY",
    "digital": null,
@@ -4640,6 +4640,45 @@
    "nintendo": false
   },
   {
+   "id": "deku-lords-of-the-fallen-ii",
+   "title": "Lords of the Fallen II",
+   "url": "https://www.dekudeals.com/items/lords-of-the-fallen-ii",
+   "image": "https://cdn.dekudeals.com/images/a739690edafe413dd2dd32dc665c802507182ea8/w540.jpg",
+   "price": null,
+   "old_price": null,
+   "release": "2027",
+   "release_date": null,
+   "collector": false,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 59.99,
+     "url": "https://www.amazon.com/dp/B0HVLXXRH8"
+    },
+    {
+     "store": "Best Buy",
+     "price": 59.99,
+     "url": "https://www.bestbuy.com/site/6699460.p?skuId=6699460"
+    },
+    {
+     "store": "GameStop",
+     "price": 59.99,
+     "url": "https://www.gamestop.com/products/lords-of-the-fallen-ii/455415.html"
+    },
+    {
+     "store": "Walmart",
+     "price": 59.99,
+     "url": "https://www.walmart.com/ip/21694110618"
+    }
+   ],
+   "offers_checked": "2026-12-24T02:53:06+00:00",
+   "first_seen": "2026-12-11T16:29:49+00:00",
+   "publisher": "CI Games",
+   "digital": null,
+   "game_key": true,
+   "nintendo": false
+  },
+  {
    "id": "deku-kingdom-come-deliverance-ii-gold-edition",
    "title": "Kingdom Come: Deliverance II Royal Edition",
    "url": "https://www.dekudeals.com/items/kingdom-come-deliverance-ii-gold-edition",
@@ -4676,48 +4715,9 @@
      "url": "https://www.target.com/p/-/A-1014334840"
     }
    ],
-   "offers_checked": "2026-12-23T20:39:11+00:00",
+   "offers_checked": "2026-12-24T02:53:06+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Deep Silver",
-   "digital": null,
-   "game_key": true,
-   "nintendo": false
-  },
-  {
-   "id": "deku-lords-of-the-fallen-ii",
-   "title": "Lords of the Fallen II",
-   "url": "https://www.dekudeals.com/items/lords-of-the-fallen-ii",
-   "image": "https://cdn.dekudeals.com/images/a739690edafe413dd2dd32dc665c802507182ea8/w540.jpg",
-   "price": null,
-   "old_price": null,
-   "release": "2027",
-   "release_date": null,
-   "collector": false,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 59.99,
-     "url": "https://www.amazon.com/dp/B0HVLXXRH8"
-    },
-    {
-     "store": "Best Buy",
-     "price": 59.99,
-     "url": "https://www.bestbuy.com/site/6699460.p?skuId=6699460"
-    },
-    {
-     "store": "GameStop",
-     "price": 59.99,
-     "url": "https://www.gamestop.com/products/lords-of-the-fallen-ii/455415.html"
-    },
-    {
-     "store": "Walmart",
-     "price": 59.99,
-     "url": "https://www.walmart.com/ip/21694110618"
-    }
-   ],
-   "offers_checked": "2026-12-23T20:39:11+00:00",
-   "first_seen": "2026-12-11T16:29:49+00:00",
-   "publisher": "CI Games",
    "digital": null,
    "game_key": true,
    "nintendo": false
@@ -4733,7 +4733,7 @@
    "release_date": null,
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-23T20:39:11+00:00",
+   "offers_checked": "2026-12-24T02:53:06+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "D3PUBLISHER",
    "digital": null,
@@ -4741,10 +4741,33 @@
    "nintendo": false
   },
   {
-   "id": "deku-spooky-spirit-shooting-gallery",
-   "title": "Spooky Spirit Shooting Gallery",
-   "url": "https://www.dekudeals.com/items/spooky-spirit-shooting-gallery",
-   "image": "https://cdn.dekudeals.com/images/3f171825f976d8e4b2c76c83374597e36e0a7d3a/w540.jpg",
+   "id": "deku-tomb-raider-legacy-of-atlantis-collectors-edition",
+   "title": "Tomb Raider: Legacy of Atlantis Collector's Edition",
+   "url": "https://www.dekudeals.com/items/tomb-raider-legacy-of-atlantis-collectors-edition",
+   "image": "https://cdn.dekudeals.com/images/8b5b5a33b47d1ffce0b5fc462d611cbafa3cb474/w540.jpg",
+   "price": null,
+   "old_price": null,
+   "release": null,
+   "release_date": null,
+   "collector": true,
+   "offers": [
+    {
+     "store": "GameStop",
+     "price": 199.99,
+     "url": "https://www.gamestop.com/products/tomb-raider-legacy-of-atlantis-collectors-edition/447337.html"
+    }
+   ],
+   "offers_checked": "2026-12-23T21:41:13+00:00",
+   "first_seen": "2026-11-13T14:38:54+00:00",
+   "digital": null,
+   "game_key": true,
+   "nintendo": false
+  },
+  {
+   "id": "deku-spongebob-squarepants-battle-for-bikini-bottom-rehydrated",
+   "title": "SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated",
+   "url": "https://www.dekudeals.com/items/spongebob-squarepants-battle-for-bikini-bottom-rehydrated",
+   "image": "https://cdn.dekudeals.com/images/9cb83628fab3c17e27cf37652a7e13741bd0946f/w540.jpg",
    "price": null,
    "old_price": null,
    "release": null,
@@ -4752,26 +4775,31 @@
    "collector": false,
    "offers": [
     {
-     "store": "Amazon",
-     "price": 24.99,
-     "url": "https://www.amazon.com/dp/B0BW2J7N63"
+     "store": "Walmart",
+     "price": 17.97,
+     "url": "https://www.walmart.com/ip/434965274"
+    },
+    {
+     "store": "Best Buy",
+     "price": 18.49,
+     "url": "https://www.bestbuy.com/site/6362921.p?skuId=6362921"
     }
    ],
    "offers_checked": "2026-12-23T21:41:13+00:00",
-   "first_seen": "2026-11-13T14:38:54+00:00",
-   "publisher": "Aksys Games",
+   "first_seen": "2026-12-23T09:19:55+00:00",
+   "publisher": "THQ Nordic",
    "digital": {
-    "price": 15.99,
-    "url": "https://www.nintendo.com/us/store/products/spooky-spirit-shooting-gallery-switch/"
+    "price": 29.99,
+    "url": "https://www.nintendo.com/us/store/products/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-switch/"
    },
    "game_key": true,
    "nintendo": false
   },
   {
-   "id": "deku-kitaria-fables-2",
-   "title": "Kitaria Fables 2",
-   "url": "https://www.dekudeals.com/items/kitaria-fables-2",
-   "image": "https://cdn.dekudeals.com/images/02cee851c77105d0d3213cbb9506fa5551f1d016/w540.jpg",
+   "id": "deku-wo-long-2-wings-of-ember",
+   "title": "Wo Long 2: Wings of Ember",
+   "url": "https://www.dekudeals.com/items/wo-long-2-wings-of-ember",
+   "image": "https://cdn.dekudeals.com/images/a641f7cb6247b71b17dee878da593ab14812fad7/w540.jpg",
    "price": null,
    "old_price": null,
    "release": null,
@@ -4780,33 +4808,33 @@
    "offers": [
     {
      "store": "Amazon",
-     "price": 39.99,
-     "url": "https://www.amazon.com/dp/B0HN7ML57N"
+     "price": 69.99,
+     "url": "https://www.amazon.com/dp/B0HPMNB1GH"
     },
     {
      "store": "Best Buy",
-     "price": 39.99,
-     "url": "https://www.bestbuy.com/site/6695424.p?skuId=6695424"
+     "price": 69.99,
+     "url": "https://www.bestbuy.com/site/6696810.p?skuId=6696810"
     },
     {
      "store": "GameStop",
-     "price": 39.99,
-     "url": "https://www.gamestop.com/products/kitaria-fables-2/453279.html"
+     "price": 69.99,
+     "url": "https://www.gamestop.com/products/wo-long-2-wings-of-ember/454340.html"
     },
     {
      "store": "Target",
-     "price": 39.99,
-     "url": "https://www.target.com/p/-/A-1014719540"
+     "price": 69.99,
+     "url": "https://www.target.com/p/-/A-1015451231"
     },
     {
      "store": "Walmart",
-     "price": 39.99,
-     "url": "https://www.walmart.com/ip/21226954933"
+     "price": 69.99,
+     "url": "https://www.walmart.com/ip/21250172833"
     }
    ],
-   "offers_checked": "2026-12-23T22:43:01+00:00",
+   "offers_checked": "2026-12-24T02:53:06+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
-   "publisher": "PQUBE",
+   "publisher": "KOEI TECMO America",
    "digital": null,
    "game_key": true,
    "nintendo": false
@@ -4873,6 +4901,353 @@
    "nintendo": false
   },
   {
+   "id": "deku-weiss-schwarz-online",
+   "title": "Weiß Schwarz Online",
+   "url": "https://www.dekudeals.com/items/weiss-schwarz-online",
+   "image": "https://cdn.dekudeals.com/images/54f9560716c23497496d2cd0104dafef4ea83b12/w540.jpg",
+   "price": null,
+   "old_price": null,
+   "release": null,
+   "release_date": null,
+   "collector": false,
+   "offers": [],
+   "offers_checked": "2026-12-24T02:53:06+00:00",
+   "first_seen": "2026-11-13T14:38:54+00:00",
+   "publisher": "Bushiroad",
+   "digital": null,
+   "game_key": true,
+   "nintendo": false
+  },
+  {
+   "id": "deku-007-first-light",
+   "title": "007 First Light",
+   "url": "https://www.dekudeals.com/items/007-first-light",
+   "image": "https://cdn.dekudeals.com/images/371ee19c170d6c9d728054cfdb3e527c8e0b4716/w540.jpg",
+   "price": null,
+   "old_price": null,
+   "release": null,
+   "release_date": null,
+   "collector": false,
+   "offers": [
+    {
+     "store": "Walmart",
+     "price": 69.0,
+     "url": "https://www.walmart.com/ip/17760412859"
+    },
+    {
+     "store": "Amazon",
+     "price": 69.99,
+     "url": "https://www.amazon.com/dp/B0FBHCYKXX"
+    },
+    {
+     "store": "Best Buy",
+     "price": 69.99,
+     "url": "https://www.bestbuy.com/site/6638494.p?skuId=6638494"
+    },
+    {
+     "store": "GameStop",
+     "price": 69.99,
+     "url": "https://www.gamestop.com/products/007-first-light/432061.html"
+    },
+    {
+     "store": "Target",
+     "price": 69.99,
+     "url": "https://www.target.com/p/-/A-94948520"
+    }
+   ],
+   "offers_checked": "2026-12-24T02:53:06+00:00",
+   "first_seen": "2026-11-13T14:38:54+00:00",
+   "publisher": "IO Interactive",
+   "digital": null,
+   "game_key": true,
+   "nintendo": false
+  },
+  {
+   "id": "deku-shrek-2-remastered-collectors-edition",
+   "title": "Shrek 2 Remastered: Collector's Edition",
+   "url": "https://www.dekudeals.com/items/shrek-2-remastered-collectors-edition",
+   "image": "https://cdn.dekudeals.com/images/23fcfba2809e9b8003b58df30710924b616e6cb5/w540.jpg",
+   "price": null,
+   "old_price": null,
+   "release": null,
+   "release_date": null,
+   "collector": true,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 189.99,
+     "url": "https://www.amazon.com/dp/B0HXCC511G"
+    }
+   ],
+   "offers_checked": "2026-12-24T02:53:06+00:00",
+   "first_seen": "2026-12-23T02:05:11+00:00",
+   "digital": null,
+   "game_key": true,
+   "nintendo": false
+  },
+  {
+   "id": "deku-yeah-you-want-those-games-right-so-here-you-go-now-lets-see-you-clear-them-1-2-extreme-bundle",
+   "title": "YEAH! YOU WANT \"THOSE GAMES,\" RIGHT? SO HERE YOU GO! NOW, LET'S SEE YOU CLEAR THEM! 1+2+Extreme Bundle",
+   "url": "https://www.dekudeals.com/items/yeah-you-want-those-games-right-so-here-you-go-now-lets-see-you-clear-them-1-2-extreme-bundle",
+   "image": "https://cdn.dekudeals.com/images/145e0f532d05ae35791f2f9e9e47264fee2dcf54/w540.jpg",
+   "price": null,
+   "old_price": null,
+   "release": null,
+   "release_date": null,
+   "collector": false,
+   "offers": [],
+   "offers_checked": "2026-12-24T02:53:06+00:00",
+   "first_seen": "2026-11-13T14:38:54+00:00",
+   "publisher": "D3PUBLISHER",
+   "digital": null,
+   "game_key": true,
+   "nintendo": false
+  },
+  {
+   "id": "deku-danganronpa-2x2-psycho-tropical-vacation-package-edition",
+   "title": "Danganronpa 2x2 Psycho Tropical Vacation Package Edition",
+   "url": "https://www.dekudeals.com/items/danganronpa-2x2-psycho-tropical-vacation-package-edition",
+   "image": "https://cdn.dekudeals.com/images/a47f2fa490cb26b3d66084fac6a42709eece879a/w540.jpg",
+   "price": null,
+   "old_price": null,
+   "release": null,
+   "release_date": null,
+   "collector": false,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 139.99,
+     "url": "https://www.amazon.com/dp/B0GMRNV7WK"
+    },
+    {
+     "store": "Best Buy",
+     "price": 139.99,
+     "url": "https://www.bestbuy.com/site/6672424.p?skuId=6672424"
+    },
+    {
+     "store": "GameStop",
+     "price": 139.99,
+     "url": "https://www.gamestop.com/products/danganronpa-2x2-psycho-tropical-vacation-package-edition/442631.html"
+    },
+    {
+     "store": "Target",
+     "price": 139.99,
+     "url": "https://www.target.com/p/-/A-95279524"
+    },
+    {
+     "store": "Walmart",
+     "price": 139.99,
+     "url": "https://www.walmart.com/ip/19534412741"
+    }
+   ],
+   "offers_checked": "2026-12-24T02:53:06+00:00",
+   "first_seen": "2026-11-13T14:38:54+00:00",
+   "digital": null,
+   "game_key": true,
+   "nintendo": false
+  },
+  {
+   "id": "deku-biohazard-re2-z-version-deluxe-edition",
+   "title": "BIOHAZARD RE:2 Z Version Deluxe Edition",
+   "url": "https://www.dekudeals.com/items/biohazard-re2-z-version-deluxe-edition",
+   "image": "https://cdn.dekudeals.com/images/b331278616a79136f7cff0a630f889ccd3c1e18b/w540.jpg",
+   "price": null,
+   "old_price": null,
+   "release": null,
+   "release_date": null,
+   "collector": false,
+   "offers": [],
+   "offers_checked": "2026-12-24T02:53:06+00:00",
+   "first_seen": "2026-11-13T14:38:54+00:00",
+   "publisher": "株式会社カプコン",
+   "digital": null,
+   "game_key": true,
+   "nintendo": false
+  },
+  {
+   "id": "deku-dragon-quest-vii-reimagined-collectors-edition",
+   "title": "Dragon Quest VII Reimagined Collector's Edition",
+   "url": "https://www.dekudeals.com/items/dragon-quest-vii-reimagined-collectors-edition",
+   "image": "https://cdn.dekudeals.com/images/97b5f3d680240ae6932671a84e513e14e73b1e22/w540.jpg",
+   "price": null,
+   "old_price": null,
+   "release": null,
+   "release_date": null,
+   "collector": true,
+   "offers": [],
+   "offers_checked": "2026-12-24T02:53:06+00:00",
+   "first_seen": "2026-11-13T14:38:54+00:00",
+   "digital": null,
+   "game_key": true,
+   "nintendo": false
+  },
+  {
+   "id": "deku-spooky-spirit-shooting-gallery",
+   "title": "Spooky Spirit Shooting Gallery",
+   "url": "https://www.dekudeals.com/items/spooky-spirit-shooting-gallery",
+   "image": "https://cdn.dekudeals.com/images/3f171825f976d8e4b2c76c83374597e36e0a7d3a/w540.jpg",
+   "price": null,
+   "old_price": null,
+   "release": null,
+   "release_date": null,
+   "collector": false,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 24.99,
+     "url": "https://www.amazon.com/dp/B0BW2J7N63"
+    }
+   ],
+   "offers_checked": "2026-12-23T21:41:13+00:00",
+   "first_seen": "2026-11-13T14:38:54+00:00",
+   "publisher": "Aksys Games",
+   "digital": {
+    "price": 15.99,
+    "url": "https://www.nintendo.com/us/store/products/spooky-spirit-shooting-gallery-switch/"
+   },
+   "game_key": true,
+   "nintendo": false
+  },
+  {
+   "id": "deku-atelier-karia",
+   "title": "Atelier Karia: The Night Kingdom & the Guide of Memories",
+   "url": "https://www.dekudeals.com/items/atelier-karia",
+   "image": "https://cdn.dekudeals.com/images/613e4d61007462434573ced8eceacd454c275841/w540.jpg",
+   "price": null,
+   "old_price": null,
+   "release": null,
+   "release_date": null,
+   "collector": false,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 69.99,
+     "url": "https://www.amazon.com/dp/B0HJXVKDK4"
+    },
+    {
+     "store": "Best Buy",
+     "price": 69.99,
+     "url": "https://www.bestbuy.com/site/6692670.p?skuId=6692670"
+    },
+    {
+     "store": "GameStop",
+     "price": 69.99,
+     "url": "https://www.gamestop.com/products/atelier-karia-the-night-kingdom-and-the-guide-of-memories/451993.html"
+    },
+    {
+     "store": "Target",
+     "price": 69.99,
+     "url": "https://www.target.com/p/-/A-1014049415"
+    },
+    {
+     "store": "Walmart",
+     "price": 69.99,
+     "url": "https://www.walmart.com/ip/21043860036"
+    }
+   ],
+   "offers_checked": "2026-12-24T02:53:06+00:00",
+   "first_seen": "2026-11-13T14:38:54+00:00",
+   "publisher": "KOEI TECMO America",
+   "digital": null,
+   "game_key": true,
+   "nintendo": false
+  },
+  {
+   "id": "deku-baptiste",
+   "title": "Baptiste",
+   "url": "https://www.dekudeals.com/items/baptiste",
+   "image": "https://cdn.dekudeals.com/images/2422546dd8e3bf7e0e9208331523bcb05a7fbd82/w540.jpg",
+   "price": null,
+   "old_price": null,
+   "release": null,
+   "release_date": null,
+   "collector": false,
+   "offers": [],
+   "offers_checked": "2026-12-24T02:53:06+00:00",
+   "first_seen": "2026-12-09T19:48:48+00:00",
+   "publisher": "Firenut Consulting",
+   "digital": null,
+   "game_key": true,
+   "nintendo": false
+  },
+  {
+   "id": "deku-007-first-light-legacy-edition",
+   "title": "007 First Light Legacy Edition",
+   "url": "https://www.dekudeals.com/items/007-first-light-legacy-edition",
+   "image": "https://cdn.dekudeals.com/images/22f466d8ea1b9d21784b0f88a356eb4b82bc7b4d/w540.jpg",
+   "price": null,
+   "old_price": null,
+   "release": null,
+   "release_date": null,
+   "collector": false,
+   "offers": [
+    {
+     "store": "Woot",
+     "price": 57.99,
+     "url": "https://www.woot.com/offers/1846cd46-5528-4a38-8b04-ae34d3952cae"
+    },
+    {
+     "store": "Amazon",
+     "price": 147.65,
+     "url": "https://www.amazon.com/dp/B0FN6JHTPM"
+    },
+    {
+     "store": "GameStop",
+     "price": 299.99,
+     "url": "https://www.gamestop.com/products/007-first-light-legacy-edition/432065.html"
+    }
+   ],
+   "offers_checked": "2026-12-24T02:53:06+00:00",
+   "first_seen": "2026-11-13T14:38:54+00:00",
+   "digital": null,
+   "game_key": true,
+   "nintendo": false
+  },
+  {
+   "id": "deku-kitaria-fables-2",
+   "title": "Kitaria Fables 2",
+   "url": "https://www.dekudeals.com/items/kitaria-fables-2",
+   "image": "https://cdn.dekudeals.com/images/02cee851c77105d0d3213cbb9506fa5551f1d016/w540.jpg",
+   "price": null,
+   "old_price": null,
+   "release": null,
+   "release_date": null,
+   "collector": false,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 39.99,
+     "url": "https://www.amazon.com/dp/B0HN7ML57N"
+    },
+    {
+     "store": "Best Buy",
+     "price": 39.99,
+     "url": "https://www.bestbuy.com/site/6695424.p?skuId=6695424"
+    },
+    {
+     "store": "GameStop",
+     "price": 39.99,
+     "url": "https://www.gamestop.com/products/kitaria-fables-2/453279.html"
+    },
+    {
+     "store": "Target",
+     "price": 39.99,
+     "url": "https://www.target.com/p/-/A-1014719540"
+    },
+    {
+     "store": "Walmart",
+     "price": 39.99,
+     "url": "https://www.walmart.com/ip/21226954933"
+    }
+   ],
+   "offers_checked": "2026-12-23T22:43:01+00:00",
+   "first_seen": "2026-11-13T14:38:54+00:00",
+   "publisher": "PQUBE",
+   "digital": null,
+   "game_key": true,
+   "nintendo": false
+  },
+  {
    "id": "deku-tropico-7",
    "title": "Tropico 7",
    "url": "https://www.dekudeals.com/items/tropico-7",
@@ -4883,53 +5258,9 @@
    "release_date": null,
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-23T20:39:11+00:00",
+   "offers_checked": "2026-12-24T02:53:06+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Kalypso Media",
-   "digital": null,
-   "game_key": true,
-   "nintendo": false
-  },
-  {
-   "id": "deku-wo-long-2-wings-of-ember",
-   "title": "Wo Long 2: Wings of Ember",
-   "url": "https://www.dekudeals.com/items/wo-long-2-wings-of-ember",
-   "image": "https://cdn.dekudeals.com/images/a641f7cb6247b71b17dee878da593ab14812fad7/w540.jpg",
-   "price": null,
-   "old_price": null,
-   "release": null,
-   "release_date": null,
-   "collector": false,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 69.99,
-     "url": "https://www.amazon.com/dp/B0HPMNB1GH"
-    },
-    {
-     "store": "Best Buy",
-     "price": 69.99,
-     "url": "https://www.bestbuy.com/site/6696810.p?skuId=6696810"
-    },
-    {
-     "store": "GameStop",
-     "price": 69.99,
-     "url": "https://www.gamestop.com/products/wo-long-2-wings-of-ember/454340.html"
-    },
-    {
-     "store": "Target",
-     "price": 69.99,
-     "url": "https://www.target.com/p/-/A-1015451231"
-    },
-    {
-     "store": "Walmart",
-     "price": 69.99,
-     "url": "https://www.walmart.com/ip/21250172833"
-    }
-   ],
-   "offers_checked": "2026-12-23T20:39:11+00:00",
-   "first_seen": "2026-11-13T14:38:54+00:00",
-   "publisher": "KOEI TECMO America",
    "digital": null,
    "game_key": true,
    "nintendo": false
@@ -4971,7 +5302,7 @@
      "url": "https://www.walmart.com/ip/21275204926"
     }
    ],
-   "offers_checked": "2026-12-23T20:39:11+00:00",
+   "offers_checked": "2026-12-24T02:53:06+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "KOEI TECMO America",
    "digital": null,
@@ -4989,7 +5320,7 @@
    "release_date": null,
    "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-23T20:39:11+00:00",
+   "offers_checked": "2026-12-24T02:53:06+00:00",
    "first_seen": "2026-12-09T18:47:25+00:00",
    "publisher": "KOEI TECMO GAMES",
    "digital": null,
@@ -5046,7 +5377,7 @@
      "url": "https://www.walmart.com/ip/20399806019"
     }
    ],
-   "offers_checked": "2026-12-23T20:39:11+00:00",
+   "offers_checked": "2026-12-24T02:53:06+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "MAX ENT GAMES",
    "digital": null,
@@ -5054,18 +5385,99 @@
    "nintendo": false
   },
   {
-   "id": "deku-dragon-quest-vii-reimagined-collectors-edition",
-   "title": "Dragon Quest VII Reimagined Collector's Edition",
-   "url": "https://www.dekudeals.com/items/dragon-quest-vii-reimagined-collectors-edition",
-   "image": "https://cdn.dekudeals.com/images/97b5f3d680240ae6932671a84e513e14e73b1e22/w540.jpg",
+   "id": "deku-supermarket-simulator-supermarket-super-bundle",
+   "title": "Supermarket Simulator – Supermarket Super Bundle",
+   "url": "https://www.dekudeals.com/items/supermarket-simulator-supermarket-super-bundle",
+   "image": "https://cdn.dekudeals.com/images/daef2ea3dd7be97d87429e376e4ab62f1de880bf/w540.jpg",
    "price": null,
    "old_price": null,
    "release": null,
    "release_date": null,
-   "collector": true,
+   "collector": false,
    "offers": [],
-   "offers_checked": "2026-12-23T20:39:11+00:00",
+   "offers_checked": "2026-12-24T02:53:06+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
+   "publisher": "Nokta Games",
+   "digital": null,
+   "game_key": true,
+   "nintendo": false
+  },
+  {
+   "id": "deku-lets-sing-abba-2027",
+   "title": "Let's Sing ABBA 2027",
+   "url": "https://www.dekudeals.com/items/lets-sing-abba-2027",
+   "image": "https://cdn.dekudeals.com/images/2586512463bb50bba6138cf1767d2cfe778c61ff/w540.jpg",
+   "price": null,
+   "old_price": null,
+   "release": null,
+   "release_date": null,
+   "collector": false,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 60.86,
+     "url": "https://www.amazon.com/dp/B0HF5D2S1J"
+    }
+   ],
+   "offers_checked": "2026-12-24T02:53:06+00:00",
+   "first_seen": "2026-11-13T14:38:54+00:00",
+   "digital": null,
+   "game_key": true,
+   "nintendo": false
+  },
+  {
+   "id": "deku-monster-jam-mania",
+   "title": "Monster Jam Mania",
+   "url": "https://www.dekudeals.com/items/monster-jam-mania",
+   "image": "https://cdn.dekudeals.com/images/f2665c4bac3bec1289de225332d2adfdee954435/w540.jpg",
+   "price": null,
+   "old_price": null,
+   "release": null,
+   "release_date": null,
+   "collector": false,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 49.99,
+     "url": "https://www.amazon.com/dp/B0HWBV7RZN"
+    },
+    {
+     "store": "Best Buy",
+     "price": 49.99,
+     "url": "https://www.bestbuy.com/site/6700172.p?skuId=6700172"
+    },
+    {
+     "store": "GameStop",
+     "price": 49.99,
+     "url": "https://www.gamestop.com/products/monster-jam-mania/455503.html"
+    },
+    {
+     "store": "Target",
+     "price": 49.99,
+     "url": "https://www.target.com/p/-/A-1016607478"
+    }
+   ],
+   "offers_checked": "2026-12-24T01:48:40+00:00",
+   "first_seen": "2026-12-15T19:03:14+00:00",
+   "publisher": "Milestone",
+   "digital": null,
+   "game_key": true,
+   "nintendo": false
+  },
+  {
+   "id": "deku-next-the-portopia-serial-murder-case",
+   "title": "Portopia Serial Murder Case",
+   "url": "https://www.dekudeals.com/items/next-the-portopia-serial-murder-case",
+   "image": "https://cdn.dekudeals.com/images/2d3e56497ccb7dc57a09965bb226c605406a0629/w540.jpg",
+   "price": null,
+   "old_price": null,
+   "release": null,
+   "release_date": null,
+   "collector": false,
+   "offers": [],
+   "offers_checked": "2026-12-24T02:53:06+00:00",
+   "first_seen": "2026-11-13T14:38:54+00:00",
+   "publisher": "G-MODE",
    "digital": null,
    "game_key": true,
    "nintendo": false
@@ -5115,198 +5527,6 @@
    "nintendo": false
   },
   {
-   "id": "deku-next-the-portopia-serial-murder-case",
-   "title": "Portopia Serial Murder Case",
-   "url": "https://www.dekudeals.com/items/next-the-portopia-serial-murder-case",
-   "image": "https://cdn.dekudeals.com/images/2d3e56497ccb7dc57a09965bb226c605406a0629/w540.jpg",
-   "price": null,
-   "old_price": null,
-   "release": null,
-   "release_date": null,
-   "collector": false,
-   "offers": [],
-   "offers_checked": "2026-12-23T20:39:11+00:00",
-   "first_seen": "2026-11-13T14:38:54+00:00",
-   "publisher": "G-MODE",
-   "digital": null,
-   "game_key": true,
-   "nintendo": false
-  },
-  {
-   "id": "deku-danganronpa-2x2-psycho-tropical-vacation-package-edition",
-   "title": "Danganronpa 2x2 Psycho Tropical Vacation Package Edition",
-   "url": "https://www.dekudeals.com/items/danganronpa-2x2-psycho-tropical-vacation-package-edition",
-   "image": "https://cdn.dekudeals.com/images/a47f2fa490cb26b3d66084fac6a42709eece879a/w540.jpg",
-   "price": null,
-   "old_price": null,
-   "release": null,
-   "release_date": null,
-   "collector": false,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 139.99,
-     "url": "https://www.amazon.com/dp/B0GMRNV7WK"
-    },
-    {
-     "store": "Best Buy",
-     "price": 139.99,
-     "url": "https://www.bestbuy.com/site/6672424.p?skuId=6672424"
-    },
-    {
-     "store": "GameStop",
-     "price": 139.99,
-     "url": "https://www.gamestop.com/products/danganronpa-2x2-psycho-tropical-vacation-package-edition/442631.html"
-    },
-    {
-     "store": "Target",
-     "price": 139.99,
-     "url": "https://www.target.com/p/-/A-95279524"
-    },
-    {
-     "store": "Walmart",
-     "price": 139.99,
-     "url": "https://www.walmart.com/ip/19534412741"
-    }
-   ],
-   "offers_checked": "2026-12-23T20:39:11+00:00",
-   "first_seen": "2026-11-13T14:38:54+00:00",
-   "digital": null,
-   "game_key": true,
-   "nintendo": false
-  },
-  {
-   "id": "deku-007-first-light-legacy-edition",
-   "title": "007 First Light Legacy Edition",
-   "url": "https://www.dekudeals.com/items/007-first-light-legacy-edition",
-   "image": "https://cdn.dekudeals.com/images/22f466d8ea1b9d21784b0f88a356eb4b82bc7b4d/w540.jpg",
-   "price": null,
-   "old_price": null,
-   "release": null,
-   "release_date": null,
-   "collector": false,
-   "offers": [
-    {
-     "store": "Woot",
-     "price": 57.99,
-     "url": "https://www.woot.com/offers/1846cd46-5528-4a38-8b04-ae34d3952cae"
-    },
-    {
-     "store": "Amazon",
-     "price": 147.65,
-     "url": "https://www.amazon.com/dp/B0FN6JHTPM"
-    },
-    {
-     "store": "GameStop",
-     "price": 299.99,
-     "url": "https://www.gamestop.com/products/007-first-light-legacy-edition/432065.html"
-    }
-   ],
-   "offers_checked": "2026-12-23T20:39:11+00:00",
-   "first_seen": "2026-11-13T14:38:54+00:00",
-   "digital": null,
-   "game_key": true,
-   "nintendo": false
-  },
-  {
-   "id": "deku-monster-jam-mania",
-   "title": "Monster Jam Mania",
-   "url": "https://www.dekudeals.com/items/monster-jam-mania",
-   "image": "https://cdn.dekudeals.com/images/f2665c4bac3bec1289de225332d2adfdee954435/w540.jpg",
-   "price": null,
-   "old_price": null,
-   "release": null,
-   "release_date": null,
-   "collector": false,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 49.99,
-     "url": "https://www.amazon.com/dp/B0HWBV7RZN"
-    },
-    {
-     "store": "Best Buy",
-     "price": 49.99,
-     "url": "https://www.bestbuy.com/site/6700172.p?skuId=6700172"
-    },
-    {
-     "store": "GameStop",
-     "price": 49.99,
-     "url": "https://www.gamestop.com/products/monster-jam-mania/455503.html"
-    },
-    {
-     "store": "Target",
-     "price": 49.99,
-     "url": "https://www.target.com/p/-/A-1016607478"
-    }
-   ],
-   "offers_checked": "2026-12-24T01:48:40+00:00",
-   "first_seen": "2026-12-15T19:03:14+00:00",
-   "publisher": "Milestone",
-   "digital": null,
-   "game_key": true,
-   "nintendo": false
-  },
-  {
-   "id": "deku-shrek-2-remastered-collectors-edition",
-   "title": "Shrek 2 Remastered: Collector's Edition",
-   "url": "https://www.dekudeals.com/items/shrek-2-remastered-collectors-edition",
-   "image": "https://cdn.dekudeals.com/images/23fcfba2809e9b8003b58df30710924b616e6cb5/w540.jpg",
-   "price": null,
-   "old_price": null,
-   "release": null,
-   "release_date": null,
-   "collector": true,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 189.99,
-     "url": "https://www.amazon.com/dp/B0HXCC511G"
-    }
-   ],
-   "offers_checked": "2026-12-23T20:39:11+00:00",
-   "first_seen": "2026-12-23T02:05:11+00:00",
-   "digital": null,
-   "game_key": true,
-   "nintendo": false
-  },
-  {
-   "id": "deku-yeah-you-want-those-games-right-so-here-you-go-now-lets-see-you-clear-them-1-2-extreme-bundle",
-   "title": "YEAH! YOU WANT \"THOSE GAMES,\" RIGHT? SO HERE YOU GO! NOW, LET'S SEE YOU CLEAR THEM! 1+2+Extreme Bundle",
-   "url": "https://www.dekudeals.com/items/yeah-you-want-those-games-right-so-here-you-go-now-lets-see-you-clear-them-1-2-extreme-bundle",
-   "image": "https://cdn.dekudeals.com/images/145e0f532d05ae35791f2f9e9e47264fee2dcf54/w540.jpg",
-   "price": null,
-   "old_price": null,
-   "release": null,
-   "release_date": null,
-   "collector": false,
-   "offers": [],
-   "offers_checked": "2026-12-23T20:39:11+00:00",
-   "first_seen": "2026-11-13T14:38:54+00:00",
-   "publisher": "D3PUBLISHER",
-   "digital": null,
-   "game_key": true,
-   "nintendo": false
-  },
-  {
-   "id": "deku-biohazard-re2-z-version-deluxe-edition",
-   "title": "BIOHAZARD RE:2 Z Version Deluxe Edition",
-   "url": "https://www.dekudeals.com/items/biohazard-re2-z-version-deluxe-edition",
-   "image": "https://cdn.dekudeals.com/images/b331278616a79136f7cff0a630f889ccd3c1e18b/w540.jpg",
-   "price": null,
-   "old_price": null,
-   "release": null,
-   "release_date": null,
-   "collector": false,
-   "offers": [],
-   "offers_checked": "2026-12-23T20:39:11+00:00",
-   "first_seen": "2026-11-13T14:38:54+00:00",
-   "publisher": "株式会社カプコン",
-   "digital": null,
-   "game_key": true,
-   "nintendo": false
-  },
-  {
    "id": "deku-raidou-remastered-the-mystery-of-the-soulless-army-collectors-edition",
    "title": "RAIDOU Remastered: The Mystery of the Soulless Army Collector's Edition",
    "url": "https://www.dekudeals.com/items/raidou-remastered-the-mystery-of-the-soulless-army-collectors-edition",
@@ -5323,213 +5543,43 @@
      "url": "https://www.amazon.com/dp/B0H8XCJLH2"
     }
    ],
-   "offers_checked": "2026-12-23T20:39:11+00:00",
+   "offers_checked": "2026-12-24T02:53:06+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "digital": null,
    "game_key": true,
    "nintendo": false
   },
   {
-   "id": "deku-supermarket-simulator-supermarket-super-bundle",
-   "title": "Supermarket Simulator – Supermarket Super Bundle",
-   "url": "https://www.dekudeals.com/items/supermarket-simulator-supermarket-super-bundle",
-   "image": "https://cdn.dekudeals.com/images/daef2ea3dd7be97d87429e376e4ab62f1de880bf/w540.jpg",
-   "price": null,
-   "old_price": null,
-   "release": null,
-   "release_date": null,
-   "collector": false,
-   "offers": [],
-   "offers_checked": "2026-12-23T20:39:11+00:00",
-   "first_seen": "2026-11-13T14:38:54+00:00",
-   "publisher": "Nokta Games",
-   "digital": null,
-   "game_key": true,
-   "nintendo": false
-  },
-  {
-   "id": "deku-007-first-light",
-   "title": "007 First Light",
-   "url": "https://www.dekudeals.com/items/007-first-light",
-   "image": "https://cdn.dekudeals.com/images/371ee19c170d6c9d728054cfdb3e527c8e0b4716/w540.jpg",
+   "id": "deku-spongebob-squarepants-cosmic-shake",
+   "title": "SpongeBob SquarePants: The Cosmic Shake",
+   "url": "https://www.dekudeals.com/items/spongebob-squarepants-cosmic-shake",
+   "image": "https://cdn.dekudeals.com/images/0f88c5e2947b291a7906e198a2721b11dc63e533/w540.jpg",
    "price": null,
    "old_price": null,
    "release": null,
    "release_date": null,
    "collector": false,
    "offers": [
-    {
-     "store": "Walmart",
-     "price": 69.0,
-     "url": "https://www.walmart.com/ip/17760412859"
-    },
-    {
-     "store": "Amazon",
-     "price": 69.99,
-     "url": "https://www.amazon.com/dp/B0FBHCYKXX"
-    },
-    {
-     "store": "Best Buy",
-     "price": 69.99,
-     "url": "https://www.bestbuy.com/site/6638494.p?skuId=6638494"
-    },
-    {
-     "store": "GameStop",
-     "price": 69.99,
-     "url": "https://www.gamestop.com/products/007-first-light/432061.html"
-    },
     {
      "store": "Target",
-     "price": 69.99,
-     "url": "https://www.target.com/p/-/A-94948520"
-    }
-   ],
-   "offers_checked": "2026-12-23T20:39:11+00:00",
-   "first_seen": "2026-11-13T14:38:54+00:00",
-   "publisher": "IO Interactive",
-   "digital": null,
-   "game_key": true,
-   "nintendo": false
-  },
-  {
-   "id": "deku-weiss-schwarz-online",
-   "title": "Weiß Schwarz Online",
-   "url": "https://www.dekudeals.com/items/weiss-schwarz-online",
-   "image": "https://cdn.dekudeals.com/images/54f9560716c23497496d2cd0104dafef4ea83b12/w540.jpg",
-   "price": null,
-   "old_price": null,
-   "release": null,
-   "release_date": null,
-   "collector": false,
-   "offers": [],
-   "offers_checked": "2026-12-23T20:39:11+00:00",
-   "first_seen": "2026-11-13T14:38:54+00:00",
-   "publisher": "Bushiroad",
-   "digital": null,
-   "game_key": true,
-   "nintendo": false
-  },
-  {
-   "id": "deku-lets-sing-abba-2027",
-   "title": "Let's Sing ABBA 2027",
-   "url": "https://www.dekudeals.com/items/lets-sing-abba-2027",
-   "image": "https://cdn.dekudeals.com/images/2586512463bb50bba6138cf1767d2cfe778c61ff/w540.jpg",
-   "price": null,
-   "old_price": null,
-   "release": null,
-   "release_date": null,
-   "collector": false,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 60.86,
-     "url": "https://www.amazon.com/dp/B0HF5D2S1J"
-    }
-   ],
-   "offers_checked": "2026-12-23T20:39:11+00:00",
-   "first_seen": "2026-11-13T14:38:54+00:00",
-   "digital": null,
-   "game_key": true,
-   "nintendo": false
-  },
-  {
-   "id": "deku-tomb-raider-legacy-of-atlantis-collectors-edition",
-   "title": "Tomb Raider: Legacy of Atlantis Collector's Edition",
-   "url": "https://www.dekudeals.com/items/tomb-raider-legacy-of-atlantis-collectors-edition",
-   "image": "https://cdn.dekudeals.com/images/8b5b5a33b47d1ffce0b5fc462d611cbafa3cb474/w540.jpg",
-   "price": null,
-   "old_price": null,
-   "release": null,
-   "release_date": null,
-   "collector": true,
-   "offers": [
-    {
-     "store": "GameStop",
-     "price": 199.99,
-     "url": "https://www.gamestop.com/products/tomb-raider-legacy-of-atlantis-collectors-edition/447337.html"
-    }
-   ],
-   "offers_checked": "2026-12-23T21:41:13+00:00",
-   "first_seen": "2026-11-13T14:38:54+00:00",
-   "digital": null,
-   "game_key": true,
-   "nintendo": false
-  },
-  {
-   "id": "deku-spongebob-squarepants-battle-for-bikini-bottom-rehydrated",
-   "title": "SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated",
-   "url": "https://www.dekudeals.com/items/spongebob-squarepants-battle-for-bikini-bottom-rehydrated",
-   "image": "https://cdn.dekudeals.com/images/9cb83628fab3c17e27cf37652a7e13741bd0946f/w540.jpg",
-   "price": null,
-   "old_price": null,
-   "release": null,
-   "release_date": null,
-   "collector": false,
-   "offers": [
-    {
-     "store": "Walmart",
-     "price": 17.97,
-     "url": "https://www.walmart.com/ip/434965274"
+     "price": 17.99,
+     "url": "https://www.target.com/p/-/A-91304229"
     },
     {
-     "store": "Best Buy",
-     "price": 18.49,
-     "url": "https://www.bestbuy.com/site/6362921.p?skuId=6362921"
+     "store": "Amazon",
+     "price": 39.99,
+     "url": "https://www.amazon.com/dp/B0HXJWJ6VD"
     }
    ],
-   "offers_checked": "2026-12-23T21:41:13+00:00",
-   "first_seen": "2026-12-23T09:19:55+00:00",
-   "publisher": "THQ Nordic",
+   "first_seen": "2026-12-24T02:52:50+00:00",
+   "game_key": true,
+   "nintendo": false,
    "digital": {
-    "price": 29.99,
-    "url": "https://www.nintendo.com/us/store/products/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-switch/"
+    "price": 39.88,
+    "url": "https://www.target.com/p/-/A-88579642"
    },
-   "game_key": true,
-   "nintendo": false
-  },
-  {
-   "id": "deku-atelier-karia",
-   "title": "Atelier Karia: The Night Kingdom & the Guide of Memories",
-   "url": "https://www.dekudeals.com/items/atelier-karia",
-   "image": "https://cdn.dekudeals.com/images/613e4d61007462434573ced8eceacd454c275841/w540.jpg",
-   "price": null,
-   "old_price": null,
-   "release": null,
-   "release_date": null,
-   "collector": false,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 69.99,
-     "url": "https://www.amazon.com/dp/B0HJXVKDK4"
-    },
-    {
-     "store": "Best Buy",
-     "price": 69.99,
-     "url": "https://www.bestbuy.com/site/6692670.p?skuId=6692670"
-    },
-    {
-     "store": "GameStop",
-     "price": 69.99,
-     "url": "https://www.gamestop.com/products/atelier-karia-the-night-kingdom-and-the-guide-of-memories/451993.html"
-    },
-    {
-     "store": "Target",
-     "price": 69.99,
-     "url": "https://www.target.com/p/-/A-1014049415"
-    },
-    {
-     "store": "Walmart",
-     "price": 69.99,
-     "url": "https://www.walmart.com/ip/21043860036"
-    }
-   ],
-   "offers_checked": "2026-12-23T20:39:11+00:00",
-   "first_seen": "2026-11-13T14:38:54+00:00",
-   "publisher": "KOEI TECMO America",
-   "digital": null,
-   "game_key": true,
-   "nintendo": false
+   "publisher": "THQ Nordic",
+   "offers_checked": "2026-12-24T02:53:06+00:00"
   },
   {
    "id": "deku-nobunagas-ambition-hishou",
@@ -5545,24 +5595,6 @@
    "offers_checked": "2026-12-23T21:41:13+00:00",
    "first_seen": "2026-12-07T19:06:39+00:00",
    "publisher": "KOEI TECMO GAMES",
-   "digital": null,
-   "game_key": true,
-   "nintendo": false
-  },
-  {
-   "id": "deku-baptiste",
-   "title": "Baptiste",
-   "url": "https://www.dekudeals.com/items/baptiste",
-   "image": "https://cdn.dekudeals.com/images/2422546dd8e3bf7e0e9208331523bcb05a7fbd82/w540.jpg",
-   "price": null,
-   "old_price": null,
-   "release": null,
-   "release_date": null,
-   "collector": false,
-   "offers": [],
-   "offers_checked": "2026-12-23T20:39:11+00:00",
-   "first_seen": "2026-12-09T19:48:48+00:00",
-   "publisher": "Firenut Consulting",
    "digital": null,
    "game_key": true,
    "nintendo": false
@@ -5691,29 +5723,6 @@
    "nintendo": false
   },
   {
-   "id": "deku-mega-man-dual-override-amiibo-bundle",
-   "title": "Mega Man: Dual Override Amiibo Bundle",
-   "url": "https://www.dekudeals.com/items/mega-man-dual-override-amiibo-bundle",
-   "image": "https://cdn.dekudeals.com/images/fac1df6dc094499208eac89972c781ef87479049/w540.jpg",
-   "price": null,
-   "old_price": null,
-   "release": "April 23, 2027",
-   "release_date": "2027-04-23",
-   "collector": true,
-   "offers": [
-    {
-     "store": "GameStop",
-     "price": 99.99,
-     "url": "https://www.gamestop.com/products/mega-man-dual-override-amiibo-bundle/455547.html"
-    }
-   ],
-   "offers_checked": "2026-12-23T23:44:40+00:00",
-   "first_seen": "2026-12-19T02:07:58+00:00",
-   "digital": null,
-   "game_key": true,
-   "nintendo": false
-  },
-  {
    "id": "deku-mega-man-dual-override",
    "title": "Mega Man: Dual Override",
    "url": "https://www.dekudeals.com/items/mega-man-dual-override",
@@ -5778,34 +5787,24 @@
    "nintendo": false
   },
   {
-   "id": "deku-injustice-3-collectors-edition",
-   "title": "Injustice 3 Collector's Edition",
-   "url": "https://www.dekudeals.com/items/injustice-3-collectors-edition",
-   "image": "https://cdn.dekudeals.com/images/851cbdecea3bf163098f7d588e11a8bfae3f02e9/w540.jpg",
+   "id": "deku-mega-man-dual-override-amiibo-bundle",
+   "title": "Mega Man: Dual Override Amiibo Bundle",
+   "url": "https://www.dekudeals.com/items/mega-man-dual-override-amiibo-bundle",
+   "image": "https://cdn.dekudeals.com/images/fac1df6dc094499208eac89972c781ef87479049/w540.jpg",
    "price": null,
    "old_price": null,
-   "release": "April 22, 2027",
-   "release_date": "2027-04-22",
+   "release": "April 23, 2027",
+   "release_date": "2027-04-23",
    "collector": true,
    "offers": [
     {
-     "store": "Target",
-     "price": 299.99,
-     "url": "https://www.target.com/p/-/A-1016607472"
-    },
-    {
-     "store": "Walmart",
-     "price": 299.99,
-     "url": "https://www.walmart.com/ip/21746074916"
-    },
-    {
-     "store": "Best Buy",
-     "price": 299.99,
-     "url": "https://www.bestbuy.com/site/6699509.p?skuId=6699509"
+     "store": "GameStop",
+     "price": 99.99,
+     "url": "https://www.gamestop.com/products/mega-man-dual-override-amiibo-bundle/455547.html"
     }
    ],
-   "offers_checked": "2026-12-24T01:48:40+00:00",
-   "first_seen": "2026-12-12T02:46:39+00:00",
+   "offers_checked": "2026-12-23T23:44:40+00:00",
+   "first_seen": "2026-12-19T02:07:58+00:00",
    "digital": null,
    "game_key": true,
    "nintendo": false
@@ -5858,44 +5857,34 @@
    "nintendo": false
   },
   {
-   "id": "deku-final-fantasy-vii-revelation-deluxe-edition",
-   "title": "Final Fantasy VII: Revelation Deluxe Edition",
-   "url": "https://www.dekudeals.com/items/final-fantasy-vii-revelation-deluxe-edition",
-   "image": "https://cdn.dekudeals.com/images/b2517c3b5bc72b4f18893f514ace13cad1f43cf9/w540.jpg",
+   "id": "deku-injustice-3-collectors-edition",
+   "title": "Injustice 3 Collector's Edition",
+   "url": "https://www.dekudeals.com/items/injustice-3-collectors-edition",
+   "image": "https://cdn.dekudeals.com/images/851cbdecea3bf163098f7d588e11a8bfae3f02e9/w540.jpg",
    "price": null,
    "old_price": null,
-   "release": "April 8, 2027",
-   "release_date": "2027-04-08",
-   "collector": false,
+   "release": "April 22, 2027",
+   "release_date": "2027-04-22",
+   "collector": true,
    "offers": [
     {
-     "store": "Amazon",
-     "price": 99.99,
-     "url": "https://www.amazon.com/dp/B0HHQ6YWPC"
-    },
-    {
-     "store": "Best Buy",
-     "price": 99.99,
-     "url": "https://www.bestbuy.com/site/6691183.p?skuId=6691183"
-    },
-    {
-     "store": "GameStop",
-     "price": 99.99,
-     "url": "https://www.gamestop.com/products/final-fantasy-vii-revelation-deluxe-edition/451558.html"
-    },
-    {
      "store": "Target",
-     "price": 99.99,
-     "url": "https://www.target.com/p/-/A-1013467624"
+     "price": 299.99,
+     "url": "https://www.target.com/p/-/A-1016607472"
     },
     {
      "store": "Walmart",
-     "price": 99.99,
-     "url": "https://www.walmart.com/ip/20934158284"
+     "price": 299.99,
+     "url": "https://www.walmart.com/ip/21746074916"
+    },
+    {
+     "store": "Best Buy",
+     "price": 299.99,
+     "url": "https://www.bestbuy.com/site/6699509.p?skuId=6699509"
     }
    ],
-   "offers_checked": "2026-12-23T21:41:13+00:00",
-   "first_seen": "2026-11-13T14:38:54+00:00",
+   "offers_checked": "2026-12-24T01:48:40+00:00",
+   "first_seen": "2026-12-12T02:46:39+00:00",
    "digital": null,
    "game_key": true,
    "nintendo": false
@@ -5944,6 +5933,49 @@
     "price": 69.99,
     "url": "https://www.nintendo.com/us/store/products/final-fantasy-vii-revelation-switch-2/"
    },
+   "game_key": true,
+   "nintendo": false
+  },
+  {
+   "id": "deku-final-fantasy-vii-revelation-deluxe-edition",
+   "title": "Final Fantasy VII: Revelation Deluxe Edition",
+   "url": "https://www.dekudeals.com/items/final-fantasy-vii-revelation-deluxe-edition",
+   "image": "https://cdn.dekudeals.com/images/b2517c3b5bc72b4f18893f514ace13cad1f43cf9/w540.jpg",
+   "price": null,
+   "old_price": null,
+   "release": "April 8, 2027",
+   "release_date": "2027-04-08",
+   "collector": false,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 99.99,
+     "url": "https://www.amazon.com/dp/B0HHQ6YWPC"
+    },
+    {
+     "store": "Best Buy",
+     "price": 99.99,
+     "url": "https://www.bestbuy.com/site/6691183.p?skuId=6691183"
+    },
+    {
+     "store": "GameStop",
+     "price": 99.99,
+     "url": "https://www.gamestop.com/products/final-fantasy-vii-revelation-deluxe-edition/451558.html"
+    },
+    {
+     "store": "Target",
+     "price": 99.99,
+     "url": "https://www.target.com/p/-/A-1013467624"
+    },
+    {
+     "store": "Walmart",
+     "price": 99.99,
+     "url": "https://www.walmart.com/ip/20934158284"
+    }
+   ],
+   "offers_checked": "2026-12-23T21:41:13+00:00",
+   "first_seen": "2026-11-13T14:38:54+00:00",
+   "digital": null,
    "game_key": true,
    "nintendo": false
   },
@@ -6133,6 +6165,29 @@
    "nintendo": false
   },
   {
+   "id": "deku-the-duskbloods-collectors-edition",
+   "title": "The Duskbloods Collector's Edition",
+   "url": "https://www.dekudeals.com/items/the-duskbloods-collectors-edition",
+   "image": "https://cdn.dekudeals.com/images/158e28f2edce4c3d1eaaf7875983a342332a74fb/w540.jpg",
+   "price": null,
+   "old_price": null,
+   "release": "March 18, 2027",
+   "release_date": "2027-03-18",
+   "collector": true,
+   "offers": [
+    {
+     "store": "Nintendo",
+     "price": 189.99,
+     "url": "https://www.nintendo.com/us/store/products/the-duskbloods-collectors-edition-128779/"
+    }
+   ],
+   "offers_checked": "2026-12-23T21:41:13+00:00",
+   "first_seen": "2026-12-11T17:30:25+00:00",
+   "digital": null,
+   "game_key": true,
+   "nintendo": false
+  },
+  {
    "id": "deku-the-duskbloods",
    "title": "The Duskbloods",
    "url": "https://www.dekudeals.com/items/the-duskbloods",
@@ -6183,29 +6238,6 @@
    },
    "game_key": true,
    "nintendo": true
-  },
-  {
-   "id": "deku-the-duskbloods-collectors-edition",
-   "title": "The Duskbloods Collector's Edition",
-   "url": "https://www.dekudeals.com/items/the-duskbloods-collectors-edition",
-   "image": "https://cdn.dekudeals.com/images/158e28f2edce4c3d1eaaf7875983a342332a74fb/w540.jpg",
-   "price": null,
-   "old_price": null,
-   "release": "March 18, 2027",
-   "release_date": "2027-03-18",
-   "collector": true,
-   "offers": [
-    {
-     "store": "Nintendo",
-     "price": 189.99,
-     "url": "https://www.nintendo.com/us/store/products/the-duskbloods-collectors-edition-128779/"
-    }
-   ],
-   "offers_checked": "2026-12-23T21:41:13+00:00",
-   "first_seen": "2026-12-11T17:30:25+00:00",
-   "digital": null,
-   "game_key": true,
-   "nintendo": false
   },
   {
    "id": "deku-nickelodeon-cozy-adventures-cozier-edition",
@@ -6262,7 +6294,7 @@
      "url": "https://www.amazon.com/dp/B0HWFZB8K7"
     }
    ],
-   "offers_checked": "2026-12-23T20:39:11+00:00",
+   "offers_checked": "2026-12-24T02:53:06+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "Daybreak Games",
    "digital": null,
@@ -6397,48 +6429,6 @@
    "nintendo": false
   },
   {
-   "id": "deku-ys-viii-lacrimosa-of-dana",
-   "title": "Ys VIII: Lacrimosa of DANA",
-   "url": "https://www.dekudeals.com/items/ys-viii-lacrimosa-of-dana",
-   "image": "https://cdn.dekudeals.com/images/dec30b100a1e662200746cdd3c4a5d526058ec4c/w540.jpg",
-   "price": null,
-   "old_price": null,
-   "release": "February 25, 2027",
-   "release_date": "2027-02-25",
-   "collector": false,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 49.99,
-     "url": "https://www.amazon.com/dp/B0HQ844L38"
-    },
-    {
-     "store": "Best Buy",
-     "price": 49.99,
-     "url": "https://www.bestbuy.com/site/6696852.p?skuId=6696852"
-    },
-    {
-     "store": "Walmart",
-     "price": 49.99,
-     "url": "https://www.walmart.com/ip/21330318716"
-    },
-    {
-     "store": "GameStop",
-     "price": 69.99,
-     "url": "https://www.gamestop.com/products/ys-viii-lacrimosa-of-dana/454366.html"
-    }
-   ],
-   "offers_checked": "2026-12-23T22:43:01+00:00",
-   "first_seen": "2026-11-13T14:38:54+00:00",
-   "publisher": "NIS America",
-   "digital": {
-    "price": 39.99,
-    "url": "https://www.nintendo.com/us/store/products/ys-viii-lacrimosa-of-dana-switch/"
-   },
-   "game_key": true,
-   "nintendo": false
-  },
-  {
    "id": "deku-hyrule-warriors-age-of-calamity-definitive-edition",
    "title": "Hyrule Warriors: Age of Calamity – Definitive Edition",
    "url": "https://www.dekudeals.com/items/hyrule-warriors-age-of-calamity-definitive-edition",
@@ -6489,6 +6479,48 @@
    },
    "game_key": true,
    "nintendo": true
+  },
+  {
+   "id": "deku-ys-viii-lacrimosa-of-dana",
+   "title": "Ys VIII: Lacrimosa of DANA",
+   "url": "https://www.dekudeals.com/items/ys-viii-lacrimosa-of-dana",
+   "image": "https://cdn.dekudeals.com/images/dec30b100a1e662200746cdd3c4a5d526058ec4c/w540.jpg",
+   "price": null,
+   "old_price": null,
+   "release": "February 25, 2027",
+   "release_date": "2027-02-25",
+   "collector": false,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 49.99,
+     "url": "https://www.amazon.com/dp/B0HQ844L38"
+    },
+    {
+     "store": "Best Buy",
+     "price": 49.99,
+     "url": "https://www.bestbuy.com/site/6696852.p?skuId=6696852"
+    },
+    {
+     "store": "Walmart",
+     "price": 49.99,
+     "url": "https://www.walmart.com/ip/21330318716"
+    },
+    {
+     "store": "GameStop",
+     "price": 69.99,
+     "url": "https://www.gamestop.com/products/ys-viii-lacrimosa-of-dana/454366.html"
+    }
+   ],
+   "offers_checked": "2026-12-23T22:43:01+00:00",
+   "first_seen": "2026-11-13T14:38:54+00:00",
+   "publisher": "NIS America",
+   "digital": {
+    "price": 39.99,
+    "url": "https://www.nintendo.com/us/store/products/ys-viii-lacrimosa-of-dana-switch/"
+   },
+   "game_key": true,
+   "nintendo": false
   },
   {
    "id": "deku-storybook-series-the-liar-princess-the-cruel-king",
@@ -7269,44 +7301,6 @@
    "nintendo": false
   },
   {
-   "id": "deku-picross-s-climax",
-   "title": "PICROSS S CLIMAX",
-   "url": "https://www.dekudeals.com/items/picross-s-climax",
-   "image": "https://cdn.dekudeals.com/images/4b6d1d018942710d0dabc0eb43f262b985b788f2/w540.jpg",
-   "price": null,
-   "old_price": null,
-   "release": "December 10, 2026",
-   "release_date": "2026-12-10",
-   "collector": false,
-   "offers": [],
-   "offers_checked": "2026-12-23T23:44:40+00:00",
-   "first_seen": "2026-11-27T17:54:08+00:00",
-   "publisher": "JUPITER",
-   "digital": {
-    "price": 24.99,
-    "url": "https://www.nintendo.com/us/store/products/picross-s-climax-switch-2/"
-   },
-   "game_key": true,
-   "nintendo": false
-  },
-  {
-   "id": "deku-world-table-games-and-games-collection-60-plus",
-   "title": "World Table Games & Games Collection 60+",
-   "url": "https://www.dekudeals.com/items/world-table-games-and-games-collection-60-plus",
-   "image": "https://cdn.dekudeals.com/images/a462ee106d9ded1ec555da0cdc0baa8fb2384dda/w540.jpg",
-   "price": null,
-   "old_price": null,
-   "release": "December 10, 2026",
-   "release_date": "2026-12-10",
-   "collector": false,
-   "offers": [],
-   "offers_checked": "2026-12-23T23:44:40+00:00",
-   "first_seen": "2026-12-11T22:36:11+00:00",
-   "digital": null,
-   "game_key": true,
-   "nintendo": false
-  },
-  {
    "id": "deku-attack-on-titan-3",
    "title": "Attack on Titan 3",
    "url": "https://www.dekudeals.com/items/attack-on-titan-3",
@@ -7334,6 +7328,44 @@
    "digital": {
     "price": 69.99,
     "url": "https://www.nintendo.com/us/store/products/attack-on-titan-3-switch-2/"
+   },
+   "game_key": true,
+   "nintendo": false
+  },
+  {
+   "id": "deku-world-table-games-and-games-collection-60-plus",
+   "title": "World Table Games & Games Collection 60+",
+   "url": "https://www.dekudeals.com/items/world-table-games-and-games-collection-60-plus",
+   "image": "https://cdn.dekudeals.com/images/a462ee106d9ded1ec555da0cdc0baa8fb2384dda/w540.jpg",
+   "price": null,
+   "old_price": null,
+   "release": "December 10, 2026",
+   "release_date": "2026-12-10",
+   "collector": false,
+   "offers": [],
+   "offers_checked": "2026-12-23T23:44:40+00:00",
+   "first_seen": "2026-12-11T22:36:11+00:00",
+   "digital": null,
+   "game_key": true,
+   "nintendo": false
+  },
+  {
+   "id": "deku-picross-s-climax",
+   "title": "PICROSS S CLIMAX",
+   "url": "https://www.dekudeals.com/items/picross-s-climax",
+   "image": "https://cdn.dekudeals.com/images/4b6d1d018942710d0dabc0eb43f262b985b788f2/w540.jpg",
+   "price": null,
+   "old_price": null,
+   "release": "December 10, 2026",
+   "release_date": "2026-12-10",
+   "collector": false,
+   "offers": [],
+   "offers_checked": "2026-12-23T23:44:40+00:00",
+   "first_seen": "2026-11-27T17:54:08+00:00",
+   "publisher": "JUPITER",
+   "digital": {
+    "price": 24.99,
+    "url": "https://www.nintendo.com/us/store/products/picross-s-climax-switch-2/"
    },
    "game_key": true,
    "nintendo": false
@@ -7554,48 +7586,6 @@
    "nintendo": false
   },
   {
-   "id": "deku-dragon-quest-monsters-the-withered-world",
-   "title": "DRAGON QUEST MONSTERS: The Withered World",
-   "url": "https://www.dekudeals.com/items/dragon-quest-monsters-the-withered-world",
-   "image": "https://cdn.dekudeals.com/images/b2cf3d643c74d19706adc256c032f1f3501fd684/w540.jpg",
-   "price": null,
-   "old_price": null,
-   "release": "December 3, 2026",
-   "release_date": "2026-12-03",
-   "collector": false,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 59.99,
-     "url": "https://www.amazon.com/dp/B0H4P1R8VB"
-    },
-    {
-     "store": "Best Buy",
-     "price": 59.99,
-     "url": "https://www.bestbuy.com/site/6683581.p?skuId=6683581"
-    },
-    {
-     "store": "GameStop",
-     "price": 59.99,
-     "url": "https://www.gamestop.com/products/dragon-quest-monsters-the-withered-world/447653.html"
-    },
-    {
-     "store": "Target",
-     "price": 59.99,
-     "url": "https://www.target.com/p/-/A-1012070914"
-    }
-   ],
-   "offers_checked": "2026-12-23T23:44:40+00:00",
-   "first_seen": "2026-11-13T14:38:54+00:00",
-   "publisher": "SQUARE ENIX",
-   "digital": {
-    "price": 59.99,
-    "url": "https://www.nintendo.com/us/store/products/dragon-quest-monsters-the-withered-world-switch-2/"
-   },
-   "game_key": true,
-   "nintendo": false
-  },
-  {
    "id": "deku-rayman-legends-retold",
    "title": "Rayman Legends Retold",
    "url": "https://www.dekudeals.com/items/rayman-legends-retold",
@@ -7638,22 +7628,43 @@
    "nintendo": false
   },
   {
-   "id": "deku-dragon-quest-monsters-the-withered-world-digital-deluxe-edition",
-   "title": "DRAGON QUEST MONSTERS: The Withered World DELUXE EDITION",
-   "url": "https://www.dekudeals.com/items/dragon-quest-monsters-the-withered-world-digital-deluxe-edition",
-   "image": "https://cdn.dekudeals.com/images/a99d282d9ded84e11f65c63228accb920aec8088/w540.jpg",
+   "id": "deku-dragon-quest-monsters-the-withered-world",
+   "title": "DRAGON QUEST MONSTERS: The Withered World",
+   "url": "https://www.dekudeals.com/items/dragon-quest-monsters-the-withered-world",
+   "image": "https://cdn.dekudeals.com/images/b2cf3d643c74d19706adc256c032f1f3501fd684/w540.jpg",
    "price": null,
    "old_price": null,
-   "release": "December 1, 2026",
-   "release_date": "2026-12-01",
+   "release": "December 3, 2026",
+   "release_date": "2026-12-03",
    "collector": false,
-   "offers": [],
-   "offers_checked": "2026-12-24T00:46:13+00:00",
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 59.99,
+     "url": "https://www.amazon.com/dp/B0H4P1R8VB"
+    },
+    {
+     "store": "Best Buy",
+     "price": 59.99,
+     "url": "https://www.bestbuy.com/site/6683581.p?skuId=6683581"
+    },
+    {
+     "store": "GameStop",
+     "price": 59.99,
+     "url": "https://www.gamestop.com/products/dragon-quest-monsters-the-withered-world/447653.html"
+    },
+    {
+     "store": "Target",
+     "price": 59.99,
+     "url": "https://www.target.com/p/-/A-1012070914"
+    }
+   ],
+   "offers_checked": "2026-12-23T23:44:40+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "publisher": "SQUARE ENIX",
    "digital": {
-    "price": 94.99,
-    "url": "https://www.nintendo.com/us/store/products/dragon-quest-monsters-the-withered-world-digital-deluxe-edition-switch-2/"
+    "price": 59.99,
+    "url": "https://www.nintendo.com/us/store/products/dragon-quest-monsters-the-withered-world-switch-2/"
    },
    "game_key": true,
    "nintendo": false
@@ -7691,6 +7702,27 @@
    "nintendo": false
   },
   {
+   "id": "deku-dragon-quest-monsters-the-withered-world-digital-deluxe-edition",
+   "title": "DRAGON QUEST MONSTERS: The Withered World DELUXE EDITION",
+   "url": "https://www.dekudeals.com/items/dragon-quest-monsters-the-withered-world-digital-deluxe-edition",
+   "image": "https://cdn.dekudeals.com/images/a99d282d9ded84e11f65c63228accb920aec8088/w540.jpg",
+   "price": null,
+   "old_price": null,
+   "release": "December 1, 2026",
+   "release_date": "2026-12-01",
+   "collector": false,
+   "offers": [],
+   "offers_checked": "2026-12-24T00:46:13+00:00",
+   "first_seen": "2026-11-13T14:38:54+00:00",
+   "publisher": "SQUARE ENIX",
+   "digital": {
+    "price": 94.99,
+    "url": "https://www.nintendo.com/us/store/products/dragon-quest-monsters-the-withered-world-digital-deluxe-edition-switch-2/"
+   },
+   "game_key": true,
+   "nintendo": false
+  },
+  {
    "id": "deku-sai-kyo-oh-zukan-classic-battle-kings",
    "title": "Sai-Kyo-Oh! Zukan: Classic Battle Kings",
    "url": "https://www.dekudeals.com/items/sai-kyo-oh-zukan-classic-battle-kings",
@@ -7704,27 +7736,6 @@
    "offers_checked": "2026-12-24T00:46:13+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
    "digital": null,
-   "game_key": true,
-   "nintendo": false
-  },
-  {
-   "id": "deku-ssb2",
-   "title": "Daisenryaku SSB 2",
-   "url": "https://www.dekudeals.com/items/ssb2",
-   "image": "https://cdn.dekudeals.com/images/219c99df5d78ef3dc0372d50bfd3e6fe2dc800b0/w540.jpg",
-   "price": null,
-   "old_price": null,
-   "release": "November 25, 2026",
-   "release_date": "2026-11-25",
-   "collector": false,
-   "offers": [],
-   "offers_checked": "2026-12-24T00:46:13+00:00",
-   "first_seen": "2026-11-25T17:30:44+00:00",
-   "publisher": "Systemsoft beta",
-   "digital": {
-    "price": 59.99,
-    "url": "https://www.nintendo.com/us/store/products/daisenryaku-ssb-2-switch-2/"
-   },
    "game_key": true,
    "nintendo": false
   },
@@ -7751,6 +7762,27 @@
    "digital": {
     "price": 37.49,
     "url": "https://www.nintendo.com/us/store/products/supermarket-simulator-fully-stocked-edition-switch-2/"
+   },
+   "game_key": true,
+   "nintendo": false
+  },
+  {
+   "id": "deku-ssb2",
+   "title": "Daisenryaku SSB 2",
+   "url": "https://www.dekudeals.com/items/ssb2",
+   "image": "https://cdn.dekudeals.com/images/219c99df5d78ef3dc0372d50bfd3e6fe2dc800b0/w540.jpg",
+   "price": null,
+   "old_price": null,
+   "release": "November 25, 2026",
+   "release_date": "2026-11-25",
+   "collector": false,
+   "offers": [],
+   "offers_checked": "2026-12-24T00:46:13+00:00",
+   "first_seen": "2026-11-25T17:30:44+00:00",
+   "publisher": "Systemsoft beta",
+   "digital": {
+    "price": 59.99,
+    "url": "https://www.nintendo.com/us/store/products/daisenryaku-ssb-2-switch-2/"
    },
    "game_key": true,
    "nintendo": false
@@ -7883,27 +7915,6 @@
    "nintendo": true
   },
   {
-   "id": "deku-moomin-midsummer-madness",
-   "title": "Moomin: Midsummer Madness",
-   "url": "https://www.dekudeals.com/items/moomin-midsummer-madness",
-   "image": "https://cdn.dekudeals.com/images/5a2a1b2c9c1afe9f4e7faf1cd2280ef543003d2b/w540.jpg",
-   "price": null,
-   "old_price": null,
-   "release": "November 12, 2026",
-   "release_date": "2026-11-12",
-   "collector": false,
-   "offers": [],
-   "offers_checked": "2026-12-24T00:46:13+00:00",
-   "first_seen": "2026-11-13T14:38:54+00:00",
-   "publisher": "Shochiku",
-   "digital": {
-    "price": 19.99,
-    "url": "https://www.nintendo.com/us/store/products/moomin-midsummer-madness-switch-2/"
-   },
-   "game_key": true,
-   "nintendo": false
-  },
-  {
    "id": "deku-metaphor-refantazio",
    "title": "Metaphor: ReFantazio",
    "url": "https://www.dekudeals.com/items/metaphor-refantazio",
@@ -7941,30 +7952,23 @@
    "nintendo": false
   },
   {
-   "id": "deku-metaphor-refantazio-steelbook-edition",
-   "title": "Metaphor ReFantazio SteelBook Edition",
-   "url": "https://www.dekudeals.com/items/metaphor-refantazio-steelbook-edition",
-   "image": "https://cdn.dekudeals.com/images/90f9d726827c81c9377c53874570953d80e1e360/w540.jpg",
+   "id": "deku-moomin-midsummer-madness",
+   "title": "Moomin: Midsummer Madness",
+   "url": "https://www.dekudeals.com/items/moomin-midsummer-madness",
+   "image": "https://cdn.dekudeals.com/images/5a2a1b2c9c1afe9f4e7faf1cd2280ef543003d2b/w540.jpg",
    "price": null,
    "old_price": null,
    "release": "November 12, 2026",
    "release_date": "2026-11-12",
-   "collector": true,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 39.99,
-     "url": "https://www.amazon.com/dp/B0HHGDQ83K"
-    },
-    {
-     "store": "Best Buy",
-     "price": 39.99,
-     "url": "https://www.bestbuy.com/site/6691304.p?skuId=6691304"
-    }
-   ],
+   "collector": false,
+   "offers": [],
    "offers_checked": "2026-12-24T00:46:13+00:00",
    "first_seen": "2026-11-13T14:38:54+00:00",
-   "digital": null,
+   "publisher": "Shochiku",
+   "digital": {
+    "price": 19.99,
+    "url": "https://www.nintendo.com/us/store/products/moomin-midsummer-madness-switch-2/"
+   },
    "game_key": true,
    "nintendo": false
   },
@@ -8002,6 +8006,34 @@
     "price": 19.99,
     "url": "https://www.nintendo.com/us/store/products/adorable-adventures-switch-2/"
    },
+   "game_key": true,
+   "nintendo": false
+  },
+  {
+   "id": "deku-metaphor-refantazio-steelbook-edition",
+   "title": "Metaphor ReFantazio SteelBook Edition",
+   "url": "https://www.dekudeals.com/items/metaphor-refantazio-steelbook-edition",
+   "image": "https://cdn.dekudeals.com/images/90f9d726827c81c9377c53874570953d80e1e360/w540.jpg",
+   "price": null,
+   "old_price": null,
+   "release": "November 12, 2026",
+   "release_date": "2026-11-12",
+   "collector": true,
+   "offers": [
+    {
+     "store": "Amazon",
+     "price": 39.99,
+     "url": "https://www.amazon.com/dp/B0HHGDQ83K"
+    },
+    {
+     "store": "Best Buy",
+     "price": 39.99,
+     "url": "https://www.bestbuy.com/site/6691304.p?skuId=6691304"
+    }
+   ],
+   "offers_checked": "2026-12-24T00:46:13+00:00",
+   "first_seen": "2026-11-13T14:38:54+00:00",
+   "digital": null,
    "game_key": true,
    "nintendo": false
   },
@@ -8084,7 +8116,7 @@
    "title": "Stellar Blade Complete SteelBook Edition",
    "url": "https://www.dekudeals.com/items/stellar-blade-complete-edition-steelbook-edition",
    "image": "https://cdn.dekudeals.com/images/f60b5db9255d6fbc272a8cdc4ced5c211a979413/w540.jpg",
-   "price": 89.99,
+   "price": 89.9,
    "old_price": null,
    "release": "November 6, 2026",
    "release_date": "2026-11-06",
@@ -10992,6 +11024,126 @@
  ],
  "news": [
   {
+   "id": "b61b745b27e6",
+   "date_ok": false,
+   "seeded": true,
+   "title": "Nintendo Today! Ver. 5.0 Update",
+   "summary": "",
+   "lang": "en",
+   "source": "Nintendo",
+   "url": "https://www.youtube.com/watch?v=KkJ7-I_JqGc",
+   "image": "https://i.ytimg.com/vi/KkJ7-I_JqGc/hqdefault.jpg",
+   "posted": "2026-12-24T02:55:49+00:00"
+  },
+  {
+   "id": "e33d58b45454",
+   "date_ok": false,
+   "seeded": true,
+   "title": "Overwatch – Hudson Gameplay Trailer – Nintendo Switch 2",
+   "summary": "",
+   "lang": "en",
+   "source": "Nintendo",
+   "url": "https://www.youtube.com/watch?v=zGwI1e2INY8",
+   "image": "https://i.ytimg.com/vi/zGwI1e2INY8/hqdefault.jpg",
+   "posted": "2026-12-24T02:55:49+00:00"
+  },
+  {
+   "id": "5091ac2f09ec",
+   "date_ok": false,
+   "seeded": true,
+   "title": "Resident Evil Veronica – Wishlist Trailer – Nintendo Switch 2",
+   "summary": "",
+   "lang": "en",
+   "source": "Nintendo",
+   "url": "https://www.youtube.com/watch?v=K3OarrlPkSc",
+   "image": "https://i.ytimg.com/vi/K3OarrlPkSc/hqdefault.jpg",
+   "posted": "2026-12-24T02:55:49+00:00"
+  },
+  {
+   "id": "9a40728bb1ca",
+   "date_ok": false,
+   "seeded": true,
+   "title": "The Duskbloods – Nintendo Switch 2 – The Game Awards 2026 Trailer",
+   "summary": "",
+   "lang": "en",
+   "source": "Nintendo",
+   "url": "https://www.youtube.com/watch?v=zzhkM-s7Iuk",
+   "image": "https://i.ytimg.com/vi/zzhkM-s7Iuk/hqdefault.jpg",
+   "posted": "2026-12-24T02:55:49+00:00"
+  },
+  {
+   "id": "b4b14cd838df",
+   "date_ok": false,
+   "seeded": true,
+   "title": "Tomb Raider: Legacy of Atlantis – Story Trailer – Nintendo Switch 2",
+   "summary": "",
+   "lang": "en",
+   "source": "Nintendo",
+   "url": "https://www.youtube.com/watch?v=cIokFnwsrv4",
+   "image": "https://i.ytimg.com/vi/cIokFnwsrv4/hqdefault.jpg",
+   "posted": "2026-12-24T02:55:49+00:00"
+  },
+  {
+   "id": "465160facb68",
+   "date_ok": false,
+   "seeded": true,
+   "title": "Disney Dreamlight Valley – ʻOhana Holidays Update Trailer – Nintendo Switch 2",
+   "summary": "",
+   "lang": "en",
+   "source": "Nintendo",
+   "url": "https://www.youtube.com/watch?v=HP-hCIYw_9M",
+   "image": "https://i.ytimg.com/vi/HP-hCIYw_9M/hqdefault.jpg",
+   "posted": "2026-12-24T02:55:49+00:00"
+  },
+  {
+   "id": "23ebb255dbee",
+   "date_ok": false,
+   "seeded": true,
+   "title": "Pokémon Pokopia – Dazzling Decorations Launch Trailer – Nintendo Switch 2",
+   "summary": "",
+   "lang": "en",
+   "source": "Nintendo",
+   "url": "https://www.youtube.com/watch?v=3o6F8MXL_k8",
+   "image": "https://i.ytimg.com/vi/3o6F8MXL_k8/hqdefault.jpg",
+   "posted": "2026-12-24T02:55:49+00:00"
+  },
+  {
+   "id": "871bc885b623",
+   "date_ok": false,
+   "seeded": true,
+   "title": "Minecraft – The Deep Freeze Drop Trailer – Nintendo Switch 2",
+   "summary": "",
+   "lang": "en",
+   "source": "Nintendo",
+   "url": "https://www.youtube.com/watch?v=qcHgZdfqXD8",
+   "image": "https://i.ytimg.com/vi/qcHgZdfqXD8/hqdefault.jpg",
+   "posted": "2026-12-24T02:55:49+00:00"
+  },
+  {
+   "id": "0fdaf204d940",
+   "date_ok": false,
+   "seeded": true,
+   "title": "Tomodachi Life: Living the Dream – Season’s Greetings – Nintendo Switch",
+   "summary": "",
+   "lang": "en",
+   "source": "Nintendo",
+   "url": "https://www.youtube.com/watch?v=sy-9Lz1q420",
+   "image": "https://i.ytimg.com/vi/sy-9Lz1q420/hqdefault.jpg",
+   "posted": "2026-12-24T02:55:49+00:00"
+  },
+  {
+   "id": "3ef82321b504",
+   "date_ok": false,
+   "seeded": true,
+   "title": "Fortnite Infinite – Highlights Trailer – Nintendo Switch 2",
+   "summary": "",
+   "lang": "en",
+   "source": "Nintendo",
+   "url": "https://www.youtube.com/watch?v=cPGWzqtETfc",
+   "image": "https://i.ytimg.com/vi/cPGWzqtETfc/hqdefault.jpg",
+   "posted": "2026-12-24T02:55:49+00:00"
+  },
+  {
    "id": "a08bf3d650b4",
    "date_ok": false,
    "seeded": true,
@@ -11050,30 +11202,6 @@
    "url": "https://www.youtube.com/watch?v=syL_RDtkjzs",
    "image": "https://i.ytimg.com/vi/syL_RDtkjzs/hqdefault.jpg",
    "posted": "2026-12-24T02:32:01+00:00"
-  },
-  {
-   "id": "c2f8f2f1a651",
-   "date_ok": true,
-   "seeded": true,
-   "title": "Nothing beats an Isle Delfino holiday. 🏝️",
-   "summary": "Hit the beaches, go Blooper surfing, and more in Super Mario Sunshine on Nintendo GameCube – Nintendo Classics, available on Nintendo Switch 2 with your Nintendo Switch Online + Expansion Pack membership.​",
-   "lang": "en",
-   "source": "Nintendo",
-   "url": "https://www.youtube.com/shorts/eaSj3UVdtMk",
-   "image": "https://i.ytimg.com/vi/eaSj3UVdtMk/hqdefault.jpg",
-   "posted": "2026-12-23T23:00:26+00:00"
-  },
-  {
-   "id": "37265c7f5643",
-   "date_ok": true,
-   "seeded": true,
-   "title": "Tap to stop! Who'd you get? 🤔",
-   "summary": "Recruit a variety of allies in Fire Emblem: Fortune's Weave.​",
-   "lang": "en",
-   "source": "Nintendo",
-   "url": "https://www.youtube.com/shorts/IXpWWBLs2TI",
-   "image": "https://i.ytimg.com/vi/IXpWWBLs2TI/hqdefault.jpg",
-   "posted": "2026-12-23T20:00:22+00:00"
   },
   {
    "id": "aldia-70f4ca0d5f",
@@ -11219,8 +11347,8 @@
    "id": "11d276bfc426",
    "date_ok": true,
    "seeded": true,
-   "title": "STAR WARS: Knights of the Old Republic Remake – Announcement Trailer – Nintendo Switch 2",
-   "summary": "STAR WARS: Knights of the Old Republic Remake is coming to Nintendo Switch 2! Rediscover a deeply narrative-driven RPG in STAR WARS: Knights of the Old Republic Remake, created by Saber Interactive in collaboration with Lucasfilm Games. Rebuilt from the ground up, this remake brings one of the most beloved Star Wars adventures to the modern age. Four thousand years before the Galactic Empire, hundreds of Jedi Knights have fallen in battle against the ruthless Sith. You begin as a soldier of the Republic, drawn into a mystery at the heart of the Force. As the last hope of the Jedi Order, can you master the power of the Force to save the Republic, or will you fall to the lure of the dark…",
+   "title": "REANIMAL: Red Flags – Launch Trailer – Nintendo Switch 2",
+   "summary": "",
    "lang": "en",
    "source": "Nintendo",
    "url": "https://www.youtube.com/watch?v=DQkzaW_jhP0",
@@ -11228,59 +11356,11 @@
    "posted": "2026-12-23T01:00:01+00:00"
   },
   {
-   "id": "af225e7c5a94",
-   "date_ok": true,
-   "seeded": true,
-   "title": "REANIMAL: Red Flags – Launch Trailer – Nintendo Switch 2",
-   "summary": "The second chapter in the three-part REANIMAL Expanded World DLC campaign is available now! Continue the journey of The Prisoner and The Soldier as they awaken all-new horrors within the walls of an old office building.",
-   "lang": "en",
-   "source": "Nintendo",
-   "url": "https://www.youtube.com/watch?v=_pIeXLY1pTA",
-   "image": "https://i.ytimg.com/vi/_pIeXLY1pTA/hqdefault.jpg",
-   "posted": "2026-12-22T21:00:34+00:00"
-  },
-  {
-   "id": "24d39e55bda0",
-   "date_ok": true,
-   "seeded": true,
-   "title": "The Legend of Zelda (Movie) Direct 12.22.2026",
-   "summary": "Join us on Tuesday, Dec 22, at 6am PT for the Nintendo Direct featuring a first look at the world of The Legend of Zelda brought to life in a live-action film. Please note that no game information will be included in this presentation.",
-   "lang": "en",
-   "source": "Nintendo",
-   "url": "https://www.youtube.com/watch?v=vCSXGgZgC1g",
-   "image": "https://i.ytimg.com/vi/vCSXGgZgC1g/hqdefault.jpg",
-   "posted": "2026-12-22T14:09:30+00:00"
-  },
-  {
-   "id": "d5cbff77a328",
-   "date_ok": true,
-   "seeded": true,
-   "title": "Fortnite Reload – Doomsday Trailer – Nintendo Switch 2",
-   "summary": "Fight alongside the Avengers or Doctor Doom on the new Doomsday Island in Fortnite Reload! Wield Stormbreaker, Cyclops’ Visor and Gambit’s Cards, or capture Doctor Doom’s Cauldron on the map to Ultra Doom yourself. Drop into Doomsday Island and fight for your side at the returning Doom’s Castle, Doomstadt, the Raft, and the all-new X-Mansion POIs.",
-   "lang": "en",
-   "source": "Nintendo",
-   "url": "https://www.youtube.com/watch?v=yQp2XzK9eyk",
-   "image": "https://i.ytimg.com/vi/yQp2XzK9eyk/hqdefault.jpg",
-   "posted": "2026-12-21T17:00:14+00:00"
-  },
-  {
-   "id": "4ecee427f0fe",
-   "date_ok": true,
-   "seeded": true,
-   "title": "The Hebra region, the land of wild, snow-covered mountains. 🏔️",
-   "summary": "Journey throughout The Legend of Zelda: Tears of the Kingdom – Nintendo Switch 2 Edition.​",
-   "lang": "en",
-   "source": "Nintendo",
-   "url": "https://www.youtube.com/shorts/kK4wx2tossg",
-   "image": "https://i.ytimg.com/vi/kK4wx2tossg/hqdefault.jpg",
-   "posted": "2026-12-20T20:00:35+00:00"
-  },
-  {
    "id": "7560f69ee3af",
    "date_ok": true,
    "seeded": true,
-   "title": "Rocket League – Season 25 Gameplay Trailer – Nintendo Switch",
-   "summary": "Earn rewards with the Auto Tournament Refresh, see the first inductees into the Rocket League Hall of Fame, play new and returning limited-time events, and explore a new Rocket Pass!",
+   "title": "Injustice 3 – Pre-order Trailer – Nintendo Switch 2",
+   "summary": "",
    "lang": "en",
    "source": "Nintendo",
    "url": "https://www.youtube.com/watch?v=MDiWfsEztBk",
@@ -11288,35 +11368,11 @@
    "posted": "2026-12-19T01:00:10+00:00"
   },
   {
-   "id": "39fd7e693c54",
-   "date_ok": true,
-   "seeded": true,
-   "title": "Injustice 3 – Pre-order Trailer – Nintendo Switch 2",
-   "summary": "Still haunted by the loss of Lois Lane and the destruction of Metropolis, Superman seeks to eliminate all threats to peace through absolute control. His former ally and friend, Batman, rallies a fractured resistance determined to restore freedom to a world living under the shadow of the Regime. Choose from an expansive roster of DC Super Heroes and Super-Villains, featuring fan-favorites and new characters making their Injustice debut. Utilize the gear system to represent iconic looks across different DC eras to build your fighter, your way. The battle for justice begins now!",
-   "lang": "en",
-   "source": "Nintendo",
-   "url": "https://www.youtube.com/watch?v=9R32SLUqUyM",
-   "image": "https://i.ytimg.com/vi/9R32SLUqUyM/hqdefault.jpg",
-   "posted": "2026-12-18T17:00:26+00:00"
-  },
-  {
-   "id": "3d2f823a0e16",
-   "date_ok": true,
-   "seeded": true,
-   "title": "Adventure as the hero, Link, and his trusty fairy, Navi.",
-   "summary": "Discover a magical world filled with colorful characters in The Legend of Zelda: Ocarina of Time on Nintendo Switch 2.",
-   "lang": "en",
-   "source": "Nintendo",
-   "url": "https://www.youtube.com/shorts/Uw2Dcw76JQY",
-   "image": "https://i.ytimg.com/vi/Uw2Dcw76JQY/hqdefault.jpg",
-   "posted": "2026-12-17T23:00:27+00:00"
-  },
-  {
    "id": "10ccc3a6d284",
    "date_ok": true,
    "seeded": true,
-   "title": "Tiny Bookshop: Arts & Crafts Expansion – Launch Trailer – Nintendo Switch",
-   "summary": "Your tiny bookshop is going somewhere new! The Arts & Crafts Expansion for Tiny Bookshop includes two new places to sell books, 24 wagon parts, a stolen painting mystery, and a secret new pet.",
+   "title": "Yooka-Laylee and the Impossible Lair: Definitive Edition – Launch Trailer – Nintendo Switch 2",
+   "summary": "",
    "lang": "en",
    "source": "Nintendo",
    "url": "https://www.youtube.com/watch?v=Rna-aIqOpd4",
@@ -11324,40 +11380,16 @@
    "posted": "2026-12-17T20:00:18+00:00"
   },
   {
-   "id": "1e4683f0dbe5",
-   "date_ok": true,
-   "seeded": true,
-   "title": "Yooka-Laylee and the Impossible Lair: Definitive Edition – Launch Trailer – Nintendo Switch 2",
-   "summary": "Do you have what it takes to conquer the Impossible Lair? Run, jump, and roll your way through a challenging platforming adventure. Explore a puzzling 3D overworld and take on Capital B's ultimate test! Now enhanced for Nintendo Switch 2, enjoy higher resolutions, 120 fps, enhanced lighting and ambient occlusion, higher-fidelity textures and shadows, two orchestrated soundtracks, and Trowzer's Top Tonic Pack DLC.",
-   "lang": "en",
-   "source": "Nintendo",
-   "url": "https://www.youtube.com/watch?v=frr6b9WaZoM",
-   "image": "https://i.ytimg.com/vi/frr6b9WaZoM/hqdefault.jpg",
-   "posted": "2026-12-16T18:00:18+00:00"
-  },
-  {
    "id": "c83fa049e0ac",
    "date_ok": true,
    "seeded": true,
-   "title": "Hello! Pikmin – #04 Train – Nintendo",
-   "summary": "When push comes to shove... Watch Hello! Pikmin short movies and enjoy new Pikmin adventures.",
+   "title": "Dome Keeper – Launch Trailer – Nintendo Switch",
+   "summary": "",
    "lang": "en",
    "source": "Nintendo",
    "url": "https://www.youtube.com/watch?v=0wVjMaBoXkU",
    "image": "https://i.ytimg.com/vi/0wVjMaBoXkU/hqdefault.jpg",
    "posted": "2026-12-16T15:00:09+00:00"
-  },
-  {
-   "id": "a619cfc71579",
-   "date_ok": true,
-   "seeded": true,
-   "title": "We spin. We roll. We fly.",
-   "summary": "Explore and get silly together in Pokémon Pokopia with your Nintendo Switch Online membership.",
-   "lang": "en",
-   "source": "Nintendo",
-   "url": "https://www.youtube.com/shorts/dS_os36KwU0",
-   "image": "https://i.ytimg.com/vi/dS_os36KwU0/hqdefault.jpg",
-   "posted": "2026-12-16T00:00:25+00:00"
   },
   {
    "id": "54846ca198db",
@@ -11572,8 +11604,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20580393&pno=1392114&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=7c0a1ab4ff4411f1b7effe4df404e7f1&au=82ef763512b445cda175fc62f0d35508&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-24T02:48:23+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20580393&pno=1392114&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=65c64d62ff4511f19e5b0a9df3a7780a&au=c714f141f38340e3816d7827be8f7cf3&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-24T02:54:55+00:00",
    "real_price": 2.99,
    "real_old": 7.99
   },
@@ -11590,8 +11622,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20580393&pno=1392114&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=7d2f4aa4ff4411f1abd9deb32fd09f24&au=1394f01e921e411c97818b456d0fa627&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-24T02:48:25+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20580393&pno=1392114&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=66dde46cff4511f1901dd27aa840ca33&au=5ffe0402dcff4784bfa0bfb4d445e1db&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-24T02:54:57+00:00",
    "real_price": 2.99,
    "real_old": 7.99
   },
@@ -11737,7 +11769,7 @@
    "cat_label": "Hogar",
    "prio": 20,
    "refurb": false,
-   "checked_at": "2026-12-24T02:48:27+00:00",
+   "checked_at": "2026-12-24T02:54:59+00:00",
    "real_price": 4.99,
    "real_old": 9.99
   },
@@ -11846,8 +11878,8 @@
    "code": "4D4TVSES",
    "code_until": null,
    "promo": null,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20580438&tid=20580438&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=7f474850ff4411f1bff0c68f480036fa&au=8ffd374d2db542fcb8c8b81647b63281&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-24T02:48:28+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20580438&tid=20580438&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=68ff767aff4511f1a8d4d27aa840ca33&au=84460218637546c29de0a50ed2da6cf9&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-24T02:55:01+00:00",
    "real_price": 4.99,
    "real_old": 9.99
   },
@@ -11864,8 +11896,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20580393&pno=1392114&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=80a09cceff4411f19a34deb32fd09f24&au=5f6bac45983d466ead578289bf9ce0dc&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-24T02:48:31+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20580393&pno=1392114&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=6a6ee72aff4511f19d28d293f2daa8fd&au=ace08e16413d4dc1aba9630e8b9fb5ec&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-24T02:55:03+00:00",
    "real_price": 2.99,
    "real_old": 7.99
   },
@@ -12822,7 +12854,7 @@
    "cat_label": "Códigos de tienda",
    "prio": 16,
    "refurb": false,
-   "code": "GOSHOP40",
+   "code": null,
    "code_until": null,
    "promo": "40% Off",
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Kohl%27s&sdtid=20577321&pno=1391865&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=82211352fecd11f1bbbcaaa4598f038d&au=1cdb8f1cf8fc4b638262f00dc204bf5f&action_source=Deal+Details+-+Sticky+Bar+CTA",
@@ -14347,8 +14379,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20574411&tid=20574411&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=819cb252ff4411f19bfdbac73fc66ba3&au=a88a8c7b7fd24ef8bd58ef4a227db9e9&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-24T02:48:33+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20574411&tid=20574411&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=6b83b35cff4511f1b0f30aec869ed1c6&au=c45d644f19194f9480b0586816ac7c3b&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-24T02:55:05+00:00",
    "real_price": 3.62,
    "real_old": 11.58
   },
@@ -15996,8 +16028,8 @@
    "price": 2.99,
    "old_price": 7.99,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20580393&pno=1392114&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=7c0a1ab4ff4411f1b7effe4df404e7f1&au=82ef763512b445cda175fc62f0d35508&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20580393&pno=1392114&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=7c0a1ab4ff4411f1b7effe4df404e7f1&au=82ef763512b445cda175fc62f0d35508&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20580393&pno=1392114&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=65c64d62ff4511f19e5b0a9df3a7780a&au=c714f141f38340e3816d7827be8f7cf3&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20580393&pno=1392114&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=65c64d62ff4511f19e5b0a9df3a7780a&au=c714f141f38340e3816d7827be8f7cf3&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/2/6/0/8/8/1/4/300x300/23055261.thumb",
    "posted": "2026-12-23T23:31:59+00:00",
    "kind": "tech",
@@ -16013,7 +16045,7 @@
     {
      "store": "Amazon",
      "price": 2.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20580393&pno=1392114&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=7c0a1ab4ff4411f1b7effe4df404e7f1&au=82ef763512b445cda175fc62f0d35508&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20580393&pno=1392114&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=65c64d62ff4511f19e5b0a9df3a7780a&au=c714f141f38340e3816d7827be8f7cf3&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -16023,8 +16055,8 @@
    "price": 2.99,
    "old_price": 7.99,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20580393&pno=1392114&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=7d2f4aa4ff4411f1abd9deb32fd09f24&au=1394f01e921e411c97818b456d0fa627&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20580393&pno=1392114&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=7d2f4aa4ff4411f1abd9deb32fd09f24&au=1394f01e921e411c97818b456d0fa627&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20580393&pno=1392114&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=66dde46cff4511f1901dd27aa840ca33&au=5ffe0402dcff4784bfa0bfb4d445e1db&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20580393&pno=1392114&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=66dde46cff4511f1901dd27aa840ca33&au=5ffe0402dcff4784bfa0bfb4d445e1db&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/2/6/0/8/8/1/4/300x300/23055261.thumb",
    "posted": "2026-12-23T23:31:59+00:00",
    "kind": "tech",
@@ -16040,7 +16072,7 @@
     {
      "store": "Amazon",
      "price": 2.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20580393&pno=1392114&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=7d2f4aa4ff4411f1abd9deb32fd09f24&au=1394f01e921e411c97818b456d0fa627&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20580393&pno=1392114&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=66dde46cff4511f1901dd27aa840ca33&au=5ffe0402dcff4784bfa0bfb4d445e1db&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -16293,8 +16325,8 @@
    "price": 2.99,
    "old_price": 7.99,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20580393&pno=1392114&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=80a09cceff4411f19a34deb32fd09f24&au=5f6bac45983d466ead578289bf9ce0dc&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20580393&pno=1392114&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=80a09cceff4411f19a34deb32fd09f24&au=5f6bac45983d466ead578289bf9ce0dc&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20580393&pno=1392114&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=6a6ee72aff4511f19d28d293f2daa8fd&au=ace08e16413d4dc1aba9630e8b9fb5ec&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20580393&pno=1392114&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=6a6ee72aff4511f19d28d293f2daa8fd&au=ace08e16413d4dc1aba9630e8b9fb5ec&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/6/0/0/8/3/1/0/300x300/23053476.thumb",
    "posted": "2026-12-23T21:00:55+00:00",
    "kind": "tech",
@@ -16310,7 +16342,7 @@
     {
      "store": "Amazon",
      "price": 2.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20580393&pno=1392114&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=80a09cceff4411f19a34deb32fd09f24&au=5f6bac45983d466ead578289bf9ce0dc&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20580393&pno=1392114&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=6a6ee72aff4511f19d28d293f2daa8fd&au=ace08e16413d4dc1aba9630e8b9fb5ec&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -17026,7 +17058,7 @@
    "cat_label": "Códigos de tienda",
    "refurb": false,
    "glitch": false,
-   "code": "GOSHOP40",
+   "code": null,
    "code_until": null,
    "promo": "40% Off",
    "offers": []
@@ -18117,8 +18149,8 @@
    "price": 3.62,
    "old_price": 11.58,
    "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20574411&tid=20574411&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=819cb252ff4411f19bfdbac73fc66ba3&au=a88a8c7b7fd24ef8bd58ef4a227db9e9&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20574411&tid=20574411&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=819cb252ff4411f19bfdbac73fc66ba3&au=a88a8c7b7fd24ef8bd58ef4a227db9e9&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20574411&tid=20574411&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=6b83b35cff4511f1b0f30aec869ed1c6&au=c45d644f19194f9480b0586816ac7c3b&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20574411&tid=20574411&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=6b83b35cff4511f1b0f30aec869ed1c6&au=c45d644f19194f9480b0586816ac7c3b&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/1/4/6/1/3/1/300x300/23038941.thumb",
    "posted": "2026-12-22T17:31:29+00:00",
    "kind": "tech",
@@ -18134,7 +18166,7 @@
     {
      "store": "Amazon",
      "price": 3.62,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20574411&tid=20574411&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=819cb252ff4411f19bfdbac73fc66ba3&au=a88a8c7b7fd24ef8bd58ef4a227db9e9&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20574411&tid=20574411&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=6b83b35cff4511f1b0f30aec869ed1c6&au=c45d644f19194f9480b0586816ac7c3b&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -19024,5 +19056,5 @@
    ]
   }
  ],
- "updated": "2026-12-24T02:49:18+00:00"
+ "updated": "2026-12-24T02:55:58+00:00"
 }
