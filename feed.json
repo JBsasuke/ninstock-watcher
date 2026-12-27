@@ -224,13 +224,13 @@
    "posted": "2026-12-26T21:07:56+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-12-27T06:32:08+00:00",
-   "category_ok": true,
-   "real_price": 13.99,
-   "real_old": 34.99,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Nintendo&sdtid=20592348&tid=20592348&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=3d63072601bf11f29261e689867b8de9&au=8708411617af4322b291d878539e8722&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-12-27T06:32:08+00:00",
+   "real_price": 13.99,
+   "real_old": 34.99,
+   "category_ok": true
   },
   {
    "id": "4ee3dba1bd0a",
@@ -10594,6 +10594,9 @@
    "cat_label": "Televisores",
    "prio": 3,
    "refurb": false,
+   "code": "VIPDEC2026SAVE8",
+   "code_until": null,
+   "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Visit+eBay&sdtid=20570469&pno=1393665&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=ecd3e47a01b311f283e5da42d50923bc&au=80b9d7a5bc1e4367b90a0978c4096a8e&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-27T05:11:08+00:00",
    "expired": true,
@@ -10671,6 +10674,24 @@
    "checked_at": "2026-12-27T04:29:45+00:00",
    "real_price": 99.0,
    "real_old": 268.0
+  },
+  {
+   "id": "t2a7689cdf64",
+   "title": "Bonkers Toys LankyBox Sharky Jumbo Plush, 16-Inch Stuffed Animal $12",
+   "price": 56.0,
+   "old_price": null,
+   "store": "Walmart",
+   "url": "https://slickdeals.net/f/20593206-bonkers-toys-lankybox-sharky-jumbo-plush-16-inch-stuffed-animal-12?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/3/0/4/6/9/6/300x300/23086347.thumb",
+   "posted": "2026-12-27T03:07:47+00:00",
+   "cat": "home",
+   "cat_label": "Hogar",
+   "prio": 20,
+   "refurb": false,
+   "checked_at": "2026-12-27T06:38:04+00:00",
+   "real_price": 56.0,
+   "real_old": null,
+   "store_url": "https://www.walmart.com/ip/5072419756"
   },
   {
    "id": "t54aaf1e7eba",
@@ -11812,8 +11833,8 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20589909&pno=1393209&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-false&pv=5c97d09001bf11f2af8866a3e93e3448&au=e50e22d99898487cb72e9a5756930cca&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-27T06:33:02+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20589909&pno=1393209&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=12559c8201c011f2b19ab232fae526cd&au=f9bbf597e2e74fba83f3f72db1538661&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-27T06:38:05+00:00",
    "real_price": 2.99,
    "real_old": 11.99
   },
@@ -12732,8 +12753,8 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20589909&pno=1393209&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=5e1d9ae401bf11f28042ba7d9796c63d&au=1362ff3b29c74c15be3e147f0c24975e&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-27T06:33:03+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20589909&pno=1393209&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=13305fa201c011f2b95d6e9948a7dc74&au=617677e546fb44249f14deda428a9a69&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-27T06:38:07+00:00",
    "real_price": 2.99,
    "real_old": 11.99
   },
@@ -14901,24 +14922,6 @@
    "checked_at": "2026-12-25T10:54:02+00:00",
    "real_price": 549.0,
    "real_old": 999.0
-  },
-  {
-   "id": "t4b905fbccc0",
-   "title": "bObsweep Dustin Self-Emptying Robot Vacuum & Mop with Odor Control Dock, 1 Gal Capacity, Privacy First U.S. Software (Night, PET24-7-213) $139.99 + Free S&H",
-   "price": 139.99,
-   "old_price": 529.99,
-   "store": "Best Buy",
-   "url": "https://slickdeals.net/f/20586300-bobsweep-dustin-self-emptying-robot-vacuum-mop-with-odor-control-dock-1-gal-capacity-privacy-first-u-s-software-night-pet24-7-213-139-99-free-s-h?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/3/0/3/6/3/4/6/300x300/23070141.thumb",
-   "posted": "2026-12-25T06:00:14+00:00",
-   "cat": "home",
-   "cat_label": "Hogar",
-   "prio": 20,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20586300&tid=20586300&prop=diavail-true%7Cdincp-0%7Cdinpd-20%7Cdipgavail-true&pv=b837d91e004711f2b669aa51881ab95d&au=6ca3322fea1746eda597788f5e4710ee&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-25T09:44:04+00:00",
-   "real_price": 139.99,
-   "real_old": 529.99
   }
  ],
  "tech": [
@@ -15888,8 +15891,8 @@
    "price": 2.99,
    "old_price": 11.99,
    "store": "Best Buy",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20589909&pno=1393209&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-false&pv=5c97d09001bf11f2af8866a3e93e3448&au=e50e22d99898487cb72e9a5756930cca&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20589909&pno=1393209&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-false&pv=5c97d09001bf11f2af8866a3e93e3448&au=e50e22d99898487cb72e9a5756930cca&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20589909&pno=1393209&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=12559c8201c011f2b19ab232fae526cd&au=f9bbf597e2e74fba83f3f72db1538661&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20589909&pno=1393209&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=12559c8201c011f2b19ab232fae526cd&au=f9bbf597e2e74fba83f3f72db1538661&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/2/0/5/3/8/1/8/4/300x300/23079204.thumb",
    "posted": "2026-12-26T10:58:41+00:00",
    "kind": "tech",
@@ -15905,7 +15908,7 @@
     {
      "store": "Best Buy",
      "price": 2.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20589909&pno=1393209&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-false&pv=5c97d09001bf11f2af8866a3e93e3448&au=e50e22d99898487cb72e9a5756930cca&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20589909&pno=1393209&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=12559c8201c011f2b19ab232fae526cd&au=f9bbf597e2e74fba83f3f72db1538661&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18109,5 +18112,5 @@
    ]
   }
  ],
- "updated": "2026-12-27T06:33:48+00:00"
+ "updated": "2026-12-27T06:38:48+00:00"
 }
