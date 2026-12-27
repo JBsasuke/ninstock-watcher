@@ -290,7 +290,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20594460&tid=20594460&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=43cb5e7e020511f2ab386e2e90ae5d62&au=d33e9859fdda4ff4b068409e68ea72f4&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-27T14:53:24+00:00",
+   "checked_at": "2026-12-27T20:57:34+00:00",
    "real_price": 15.99,
    "real_old": 21.99,
    "category_ok": true
@@ -1014,10 +1014,11 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20588631&tid=20588631&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=54dd57ee00a211f29278da532928a815&au=c465601b9d4e49e3821cae82ad500d7b&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-27T14:53:25+00:00",
+   "checked_at": "2026-12-27T20:57:35+00:00",
    "real_price": 14.99,
    "real_old": 29.99,
-   "category_ok": true
+   "category_ok": true,
+   "expired": true
   },
   {
    "id": "8adf30f11229",
@@ -1586,7 +1587,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20584698&tid=20584698&prop=diavail-true%7Cdincp-0%7Cdinpd-17%7Cdipgavail-true&pv=2af4f290000a11f2a80232ed98261cb1&au=62ccd10000714eac93985dde502ccc65&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-27T14:53:27+00:00",
+   "checked_at": "2026-12-27T20:57:38+00:00",
    "real_price": 19.99,
    "real_old": 49.99,
    "category_ok": true
@@ -2413,7 +2414,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20582490&tid=20582490&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=0c2a0ba8ff7311f199a4d67119126ff1&au=c61b7c5066224d7a94f4b8d73571ef87&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-27T14:53:28+00:00",
+   "checked_at": "2026-12-27T20:57:39+00:00",
    "real_price": 39.99,
    "real_old": 79.99,
    "category_ok": true
@@ -2434,7 +2435,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20582490&tid=20582490&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-true&pv=c2907bcaff7311f1b7210273185d68a8&au=c6c8cd35b86949e698ebe35d60a80f7d&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-27T14:53:33+00:00",
+   "checked_at": "2026-12-27T20:57:45+00:00",
    "real_price": 39.99,
    "real_old": 79.99,
    "category_ok": true
@@ -3039,7 +3040,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20578632&tid=20578632&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=12313a50fedb11f1b7fca6fc036dae28&au=5f74c5d5948c49959743e97212165f82&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-27T14:53:30+00:00",
+   "checked_at": "2026-12-27T20:57:42+00:00",
    "real_price": 17.97,
    "real_old": 27.95,
    "category_ok": true
@@ -3060,7 +3061,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20578632&tid=20578632&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=134e01cafedb11f199965ab5d19e4477&au=328a20a4b9804026b4f31d0aef76d867&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-27T14:53:32+00:00",
+   "checked_at": "2026-12-27T20:57:43+00:00",
    "real_price": 17.97,
    "real_old": 27.95,
    "category_ok": true
@@ -3553,31 +3554,6 @@
    "kind": "game",
    "collector": false,
    "posted": "2026-12-26T14:01:29+00:00",
-   "digital": null,
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null
-  },
-  {
-   "id": "5ee2ac5b3ae6",
-   "title": "Monopoly Star Wars Heroes vs. Villains (Nintendo Switch Physical)",
-   "price": 14.99,
-   "old_price": 29.99,
-   "store": "Woot!",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20588631&tid=20588631&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=54dd57ee00a211f29278da532928a815&au=c465601b9d4e49e3821cae82ad500d7b&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20588631&tid=20588631&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=54dd57ee00a211f29278da532928a815&au=c465601b9d4e49e3821cae82ad500d7b&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "offers": [
-    {
-     "store": "Woot!",
-     "price": 14.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20588631&tid=20588631&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=54dd57ee00a211f29278da532928a815&au=c465601b9d4e49e3821cae82ad500d7b&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ],
-   "image": "https://static.slickdealscdn.com/attachment/1/3/0/6/8/2/0/7/300x300/23076192.thumb",
-   "kind": "game",
-   "collector": false,
-   "posted": "2026-12-25T19:10:40+00:00",
    "digital": null,
    "refurb": false,
    "glitch": false,
@@ -10531,10 +10507,10 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20594712&pno=1393914&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=88df3b7a023711f2aced3ac7a9526b59&au=ba53bf8a1cd54bb5a340a2807bf29d53&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-27T20:53:15+00:00",
    "real_price": 7.99,
-   "real_old": 39.99,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20594712&pno=1393914&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=88df3b7a023711f2aced3ac7a9526b59&au=ba53bf8a1cd54bb5a340a2807bf29d53&action_source=Deal+Details+-+Sticky+Bar+CTA"
+   "real_old": 39.99
   },
   {
    "id": "t3d4fe5bd87c",
@@ -10553,6 +10529,24 @@
    "checked_at": "2026-12-27T20:47:59+00:00",
    "real_price": 89.5,
    "real_old": 269.0
+  },
+  {
+   "id": "t514904e7ff5",
+   "title": "Phone Cases at Woot: Tech21, Samsung & Flaunt for iPhone Air, Galaxy S25/A36 $3.99",
+   "price": 3.99,
+   "old_price": 57.0,
+   "store": "Woot!",
+   "url": "https://slickdeals.net/f/20595939-phone-cases-at-woot-tech21-samsung-flaunt-for-iphone-air-galaxy-s25-a36-3-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23092041.thumb",
+   "posted": "2026-12-27T19:53:47+00:00",
+   "cat": "tablet",
+   "cat_label": "Tablets y teléfonos",
+   "prio": 5,
+   "refurb": false,
+   "checked_at": "2026-12-27T20:58:43+00:00",
+   "real_price": 3.99,
+   "real_old": 57.0,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20595939&tid=20595939&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=4c609b7a023811f2b3cf024c605aead9&au=f43a992ac1da46529fde386a685a8ced&action_source=Deal+Details+-+Sticky+Bar+CTA"
   },
   {
    "id": "te0c71c3387f",
@@ -13180,8 +13174,8 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20589909&pno=1393209&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=8a2055c8023711f2b733024c605aead9&au=f75d7b2f7b774a1c9c2b22834746e22f&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-27T20:53:17+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20589909&pno=1393209&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=4d8ff220023811f29239024c605aead9&au=bd5b2e20aa4d4d35a7f6e65faccfb168&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-27T20:58:45+00:00",
    "real_price": 2.99,
    "real_old": 11.99
   },
@@ -14154,8 +14148,8 @@
    "cat_label": "Redes y accesorios",
    "prio": 7,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20589909&pno=1393209&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=8b548702023711f2959ffe40c29bcf7a&au=93131c0d76da4459a48531005c71968e&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-27T20:53:19+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20589909&pno=1393209&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=4e99b14c023811f28b4d5227d804ec74&au=39254dd7ccb8474b931c1414a3e43e18&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-27T20:58:46+00:00",
    "real_price": 2.99,
    "real_old": 11.99
   },
@@ -14880,24 +14874,6 @@
    "checked_at": "2026-12-25T19:04:04+00:00",
    "real_price": 522.99,
    "real_old": 1249.99
-  },
-  {
-   "id": "t31fb2337058",
-   "title": "Acer Nitro 65 Desktop: Ryzen 7 8700F, 16GB DDR5, 1TB SSD, RX 9060 XT $1300 + Free S&H",
-   "price": 1299.99,
-   "old_price": 1699.99,
-   "store": "Best Buy",
-   "url": "https://slickdeals.net/f/20586414-acer-nitro-65-gaming-desktop-pc-ryzen-7-8700f-rx-9060-xt-16gb-16gb-ddr5-1tb-ssd-1299-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/23070354.thumb",
-   "posted": "2026-12-25T18:34:00+00:00",
-   "cat": "pc",
-   "cat_label": "Computadoras",
-   "prio": 1,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20586414&pno=1392939&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=2f35167c009211f2a4ba2eb2d86e8ec3&au=2a9a01569e6a48aa9c920bfd33044ea7&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-25T18:37:06+00:00",
-   "real_price": 1299.99,
-   "real_old": 1699.99
   }
  ],
  "tech": [
@@ -14925,6 +14901,33 @@
      "store": "Best Buy",
      "price": 7.99,
      "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20594712&pno=1393914&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=88df3b7a023711f2aced3ac7a9526b59&au=ba53bf8a1cd54bb5a340a2807bf29d53&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
+  {
+   "id": "t514904e7ff5",
+   "title": "Phone Cases",
+   "price": 3.99,
+   "old_price": 57.0,
+   "store": "Woot!",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20595939&tid=20595939&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=4c609b7a023811f2b3cf024c605aead9&au=f43a992ac1da46529fde386a685a8ced&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20595939&tid=20595939&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=4c609b7a023811f2b3cf024c605aead9&au=f43a992ac1da46529fde386a685a8ced&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23092041.thumb",
+   "posted": "2026-12-27T19:53:47+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "tablet",
+   "cat_label": "Tablets y teléfonos",
+   "refurb": false,
+   "glitch": true,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Woot!",
+     "price": 3.99,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20595939&tid=20595939&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=4c609b7a023811f2b3cf024c605aead9&au=f43a992ac1da46529fde386a685a8ced&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -16893,8 +16896,8 @@
    "price": 2.99,
    "old_price": 11.99,
    "store": "Best Buy",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20589909&pno=1393209&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=8a2055c8023711f2b733024c605aead9&au=f75d7b2f7b774a1c9c2b22834746e22f&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20589909&pno=1393209&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=8a2055c8023711f2b733024c605aead9&au=f75d7b2f7b774a1c9c2b22834746e22f&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20589909&pno=1393209&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=4d8ff220023811f29239024c605aead9&au=bd5b2e20aa4d4d35a7f6e65faccfb168&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20589909&pno=1393209&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=4d8ff220023811f29239024c605aead9&au=bd5b2e20aa4d4d35a7f6e65faccfb168&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/2/0/5/3/8/1/8/4/300x300/23079204.thumb",
    "posted": "2026-12-26T10:58:41+00:00",
    "kind": "tech",
@@ -16910,7 +16913,7 @@
     {
      "store": "Best Buy",
      "price": 2.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20589909&pno=1393209&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=8a2055c8023711f2b733024c605aead9&au=f75d7b2f7b774a1c9c2b22834746e22f&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20589909&pno=1393209&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=4d8ff220023811f29239024c605aead9&au=bd5b2e20aa4d4d35a7f6e65faccfb168&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18052,40 +18055,13 @@
    ]
   },
   {
-   "id": "tb3f1dda59b8",
-   "title": "48mm Amazfit T-Rex 3 Rugged GPS AMOLED Smartwatch (Onyx Black) + Free S&H",
-   "price": 194.93,
-   "old_price": 279.99,
-   "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20567823&pno=1392936&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=7d45251e008d11f28058b66f8f1b0a9b&au=2159d071459249e681c96501f52cc6cd&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20567823&pno=1392936&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=7d45251e008d11f28058b66f8f1b0a9b&au=2159d071459249e681c96501f52cc6cd&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/1/8/6/3/2/3/2/300x300/23075877.thumb",
-   "posted": "2026-12-25T18:01:22+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "tablet",
-   "cat_label": "Tablets y teléfonos",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 194.93,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20567823&pno=1392936&prop=diavail-true%7Cdincp-0%7Cdinpd-1%7Cdipgavail-true&pv=7d45251e008d11f28058b66f8f1b0a9b&au=2159d071459249e681c96501f52cc6cd&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
-  },
-  {
    "id": "t0aafebb2297",
    "title": "HP OmniBook X Flip 2-in-1 Laptop: Ryzen AI9 465, 16\" OLED Touch, 32GB, 512GB + Free S&H",
    "price": 1049.99,
    "old_price": 1849.99,
    "store": "Best Buy",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20586381&pno=1392900&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=8d746b74023711f2bc65faf6221a6174&au=fa2c0ec943f742018528b1fbe932beb2&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20586381&pno=1392900&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=8d746b74023711f2bc65faf6221a6174&au=fa2c0ec943f742018528b1fbe932beb2&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20586381&pno=1392900&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=523cfe26023811f2bc243ac7a9526b59&au=eea7141e0b314166a37649987da8167f&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20586381&pno=1392900&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=523cfe26023811f2bc243ac7a9526b59&au=eea7141e0b314166a37649987da8167f&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/23070255.thumb",
    "posted": "2026-12-25T16:26:10+00:00",
    "kind": "tech",
@@ -18101,10 +18077,10 @@
     {
      "store": "Best Buy",
      "price": 1049.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20586381&pno=1392900&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=8d746b74023711f2bc65faf6221a6174&au=fa2c0ec943f742018528b1fbe932beb2&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20586381&pno=1392900&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=523cfe26023811f2bc243ac7a9526b59&au=eea7141e0b314166a37649987da8167f&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   }
  ],
- "updated": "2026-12-27T20:54:02+00:00"
+ "updated": "2026-12-27T20:59:34+00:00"
 }
