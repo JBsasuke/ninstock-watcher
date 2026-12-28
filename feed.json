@@ -56,13 +56,13 @@
    "posted": "2026-12-28T14:16:38+00:00",
    "needs_cat": false,
    "refurb": false,
-   "checked_at": "2026-12-28T17:05:24+00:00",
-   "category_ok": true,
-   "real_price": 17.97,
-   "real_old": 74.0,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20599035&tid=20599035&prop=diavail-true%7Cdincp-0%7Cdinpd-16%7Cdipgavail-true&pv=dee35f9802e011f2bae81e4dec4ecf21&au=c3f7559ff492470eaadc3d626e30bd40&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
-   "link_v": 3
+   "link_v": 3,
+   "checked_at": "2026-12-28T17:05:24+00:00",
+   "real_price": 17.97,
+   "real_old": 74.0,
+   "category_ok": true
   },
   {
    "id": "9b9f38cc048f",
@@ -3119,7 +3119,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20581185&tid=20581185&prop=diavail-true%7Cdincp-0%7Cdinpd-8%7Cdipgavail-true&pv=fa37ceecff3311f1a9c232de45ed27ab&au=2bd6cbf5c5e34b1d88b28ac076939c84&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-28T15:06:18+00:00",
+   "checked_at": "2026-12-28T17:10:29+00:00",
    "real_price": 39.94,
    "real_old": 69.0,
    "category_ok": true
@@ -3142,7 +3142,7 @@
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Walmart&sdtid=20581185&tid=20581185&prop=diavail-true%7Cdincp-0%7Cdinpd-8%7Cdipgavail-true&pv=fb20928aff3311f192cb1e5afb7fb6ea&au=656ef4cbcb474ef58ac4b24ffa45438c&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "page_checked": true,
    "link_v": 3,
-   "checked_at": "2026-12-28T15:06:20+00:00",
+   "checked_at": "2026-12-28T17:10:30+00:00",
    "real_price": 39.94,
    "real_old": 69.0,
    "category_ok": true
@@ -10492,6 +10492,24 @@
  ],
  "raw_tech": [
   {
+   "id": "t28c5d4750fd",
+   "title": "[Open-Box Excellent] Shokz OpenRun Pro 2 Bone Conduction Open-Ear Bluetooth Sports Headphones $92 + Free Shipping",
+   "price": 92.0,
+   "old_price": 180.0,
+   "store": "Best Buy",
+   "url": "https://slickdeals.net/f/20599656-open-box-excellent-shokz-openrun-pro-2-bone-conduction-open-ear-bluetooth-sports-headphones-92-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/23102154.thumb",
+   "posted": "2026-12-28T16:21:59+00:00",
+   "cat": "audio",
+   "cat_label": "Audio",
+   "prio": 6,
+   "refurb": true,
+   "checked_at": "2026-12-28T17:11:24+00:00",
+   "real_price": 92.0,
+   "real_old": 180.0,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20599656&tid=20599656&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=b5e92a2202e111f290d54297f4b206a6&au=bcaf907d8403459eb2c3766a1096d617&action_source=Deal+Details+-+Sticky+Bar+CTA"
+  },
+  {
    "id": "tf9095b22f4b",
    "title": "25-Ct True Fresh Coffee Maker Cleaner & Descaler Tablets $10 w/ S&S",
    "price": 9.98,
@@ -10529,6 +10547,24 @@
    "checked_at": "2026-12-28T16:41:11+00:00",
    "real_price": 99.0,
    "real_old": 179.0
+  },
+  {
+   "id": "t561f2498204",
+   "title": "Milwaukee M18 18V Lithium-Ion Cordless Compact Heat Gun (Tool-Only) $99",
+   "price": 99.0,
+   "old_price": 159.0,
+   "store": "Home Depot",
+   "url": "https://slickdeals.net/f/20599392-milwaukee-m18-18v-lithium-ion-cordless-compact-heat-gun-tool-only-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "image": "https://static.slickdealscdn.com/attachment/3/4/5/6/0/3/7/8/300x300/23101227.thumb",
+   "posted": "2026-12-28T15:27:30+00:00",
+   "cat": "home",
+   "cat_label": "Hogar",
+   "prio": 20,
+   "refurb": false,
+   "checked_at": "2026-12-28T17:11:26+00:00",
+   "real_price": 99.0,
+   "real_old": 159.0,
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Home+Depot&sdtid=20599392&tid=20599392&prop=diavail-true%7Cdincp-0%7Cdinpd-4%7Cdipgavail-true&pv=b6ff82d002e111f29751de72af577949&au=5fd863d319ce4aed972b58dcce1f67b4&action_source=Deal+Details+-+Sticky+Bar+CTA"
   },
   {
    "id": "tfeb17d7309a",
@@ -10678,9 +10714,6 @@
    "cat_label": "Audio",
    "prio": 6,
    "refurb": false,
-   "code": "233GEFUY",
-   "code_until": null,
-   "promo": null,
    "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20557044&pno=1394307&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=690691b802cd11f2a9d36e72bac78a18&au=9787d5e859c348d69adfcb5f5b60c9a7&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "checked_at": "2026-12-28T14:46:05+00:00",
    "real_price": 19.99,
@@ -11674,8 +11707,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20595840&pno=1394064&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=002fbe7602e111f2a7b40ede0683cf1a&au=e38d983503b34893acc7e57ccb751230&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-28T17:06:20+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20595840&pno=1394064&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=b8082e1602e111f29b7c1e43b944281c&au=8a4a61500f324bc58b1c6b6a719d3db0&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-28T17:11:28+00:00",
    "real_price": 4.99,
    "real_old": 59.99
   },
@@ -12301,8 +12334,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20595939&tid=20595939&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=0140fee202e111f2bbdfd2f0773ebf96&au=8820b23e25b74ba9bf227e823d8d1ebd&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-28T17:06:21+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20595939&tid=20595939&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=b91ed3f402e111f2bcd83a4c12411207&au=f56f0a227cbb4dc08e95a00f80c8dac7&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-28T17:11:30+00:00",
    "real_price": 3.99,
    "real_old": 57.0
   },
@@ -12390,8 +12423,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20595840&pno=1394064&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=02304c7c02e111f2a345ceefdb0a1e72&au=27bfe741902e4d7dbe6364ca30271fa8&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-28T17:06:23+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20595840&pno=1394064&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=ba00049602e111f2a050ca86e766f332&au=940ab8fb8def498d8eee38d8e2c04b7b&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-28T17:11:32+00:00",
    "real_price": 4.99,
    "real_old": 59.99
   },
@@ -13063,8 +13096,8 @@
    "cat_label": "Tablets y teléfonos",
    "prio": 5,
    "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20594661&tid=20594661&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=034da99202e111f2b5a0a2245264a62b&au=fdaf57f946f0469d9d7162567a68bcfd&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-28T17:06:25+00:00",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20594661&tid=20594661&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=bb35357002e111f282c5b6a9855c4ab9&au=3c66713ce0d5431e974cbc066e97affe&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "checked_at": "2026-12-28T17:11:34+00:00",
    "real_price": 4.99,
    "real_old": 19.99
   },
@@ -14828,45 +14861,36 @@
    "checked_at": "2026-12-26T16:56:03+00:00",
    "real_price": 10.98,
    "real_old": 19.99
-  },
-  {
-   "id": "tcaa4abfff91",
-   "title": "Open Box: 16\" ASUS ZenBook A16 Laptop: 3K OLED 120Hz, Snapdragon X2E-94-100, 48GB from $1281 + Free S&H",
-   "price": 1280.99,
-   "old_price": 1599.99,
-   "store": "Best Buy",
-   "url": "https://slickdeals.net/f/20586432-open-boxes-asus-zenbook-a16-16-3k-oled-120hz-touch-snapdragon-x2-elite-extreme-x2e-94-100-48gb-lpddr5-9600-512gb-ssd-1280-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/23070429.thumb",
-   "posted": "2026-12-26T16:50:44+00:00",
-   "cat": "pc",
-   "cat_label": "Computadoras",
-   "prio": 1,
-   "refurb": true,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20586432&pno=1393371&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=3ccf7cd0014d11f2b6cf2eb73aff3c47&au=b5c7149f92b04aa4a68c222bbf9cfaf1&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-26T16:56:05+00:00",
-   "real_price": 1280.99,
-   "real_old": 1599.99
-  },
-  {
-   "id": "td9c28adb490",
-   "title": "Select Micro Center Stores: Apple Mac Studio Desktop: M5 Max, 48GB RAM, 1TB SSD $2800 + Free Pickup",
-   "price": 2799.99,
-   "old_price": 3399.99,
-   "store": "Micro Center",
-   "url": "https://slickdeals.net/f/20590635-select-micro-center-stores-apple-mac-studio-desktop-m5-max-48gb-ram-1tb-ssd-2800-free-pickup?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "image": "https://static.slickdealscdn.com/attachment/3/3/9/3/8/7/7/2/300x300/23081298.thumb",
-   "posted": "2026-12-26T16:35:57+00:00",
-   "cat": "pc",
-   "cat_label": "Computadoras",
-   "prio": 1,
-   "refurb": false,
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Micro+Center&sdtid=20590635&pno=1393362&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=122335dc014b11f29fe02eb73aff3c47&au=027b11dfa66e4affa16d8c240bcb6745&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "checked_at": "2026-12-26T16:40:34+00:00",
-   "real_price": 2799.99,
-   "real_old": 3399.99
   }
  ],
  "tech": [
+  {
+   "id": "t28c5d4750fd",
+   "title": "[Open-Box Excellent] Shokz OpenRun Pro 2 Bone Conduction Open-Ear Bluetooth Sports Headphones",
+   "price": 92.0,
+   "old_price": 180.0,
+   "store": "Best Buy",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20599656&tid=20599656&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=b5e92a2202e111f290d54297f4b206a6&au=bcaf907d8403459eb2c3766a1096d617&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20599656&tid=20599656&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=b5e92a2202e111f290d54297f4b206a6&au=bcaf907d8403459eb2c3766a1096d617&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/23102154.thumb",
+   "posted": "2026-12-28T16:21:59+00:00",
+   "kind": "tech",
+   "section": "tech",
+   "cat": "audio",
+   "cat_label": "Audio",
+   "refurb": true,
+   "glitch": false,
+   "code": null,
+   "code_until": null,
+   "promo": null,
+   "offers": [
+    {
+     "store": "Best Buy",
+     "price": 92.0,
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20599656&tid=20599656&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=b5e92a2202e111f290d54297f4b206a6&au=bcaf907d8403459eb2c3766a1096d617&action_source=Deal+Details+-+Sticky+Bar+CTA"
+    }
+   ]
+  },
   {
    "id": "tf9095b22f4b",
    "title": "25-Ct True Fresh Coffee Maker Cleaner & Descaler Tablets",
@@ -14937,7 +14961,7 @@
    "cat_label": "Audio",
    "refurb": false,
    "glitch": false,
-   "code": "233GEFUY",
+   "code": null,
    "code_until": null,
    "promo": null,
    "offers": [
@@ -15623,8 +15647,8 @@
    "price": 4.99,
    "old_price": 59.99,
    "store": "Woot!",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20595840&pno=1394064&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=002fbe7602e111f2a7b40ede0683cf1a&au=e38d983503b34893acc7e57ccb751230&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20595840&pno=1394064&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=002fbe7602e111f2a7b40ede0683cf1a&au=e38d983503b34893acc7e57ccb751230&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20595840&pno=1394064&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=b8082e1602e111f29b7c1e43b944281c&au=8a4a61500f324bc58b1c6b6a719d3db0&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20595840&pno=1394064&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=b8082e1602e111f29b7c1e43b944281c&au=8a4a61500f324bc58b1c6b6a719d3db0&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/8/8/1/8/1/300x300/23094324.thumb",
    "posted": "2026-12-28T01:05:02+00:00",
    "kind": "tech",
@@ -15640,7 +15664,7 @@
     {
      "store": "Woot!",
      "price": 4.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20595840&pno=1394064&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=002fbe7602e111f2a7b40ede0683cf1a&au=e38d983503b34893acc7e57ccb751230&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20595840&pno=1394064&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=b8082e1602e111f29b7c1e43b944281c&au=8a4a61500f324bc58b1c6b6a719d3db0&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -16055,8 +16079,8 @@
    "price": 3.99,
    "old_price": 57.0,
    "store": "Woot!",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20595939&tid=20595939&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=0140fee202e111f2bbdfd2f0773ebf96&au=8820b23e25b74ba9bf227e823d8d1ebd&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20595939&tid=20595939&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=0140fee202e111f2bbdfd2f0773ebf96&au=8820b23e25b74ba9bf227e823d8d1ebd&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20595939&tid=20595939&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=b91ed3f402e111f2bcd83a4c12411207&au=f56f0a227cbb4dc08e95a00f80c8dac7&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20595939&tid=20595939&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=b91ed3f402e111f2bcd83a4c12411207&au=f56f0a227cbb4dc08e95a00f80c8dac7&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23092041.thumb",
    "posted": "2026-12-27T19:53:47+00:00",
    "kind": "tech",
@@ -16072,7 +16096,7 @@
     {
      "store": "Woot!",
      "price": 3.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20595939&tid=20595939&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=0140fee202e111f2bbdfd2f0773ebf96&au=8820b23e25b74ba9bf227e823d8d1ebd&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Woot%21&sdtid=20595939&tid=20595939&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=b91ed3f402e111f2bcd83a4c12411207&au=f56f0a227cbb4dc08e95a00f80c8dac7&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -16676,8 +16700,8 @@
    "price": 4.99,
    "old_price": 19.99,
    "store": "Best Buy",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20594661&tid=20594661&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=034da99202e111f2b5a0a2245264a62b&au=fdaf57f946f0469d9d7162567a68bcfd&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20594661&tid=20594661&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=034da99202e111f2b5a0a2245264a62b&au=fdaf57f946f0469d9d7162567a68bcfd&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20594661&tid=20594661&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=bb35357002e111f282c5b6a9855c4ab9&au=3c66713ce0d5431e974cbc066e97affe&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20594661&tid=20594661&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=bb35357002e111f282c5b6a9855c4ab9&au=3c66713ce0d5431e974cbc066e97affe&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/1/3/8/5/0/5/5/300x300/23089833.thumb",
    "posted": "2026-12-27T11:39:19+00:00",
    "kind": "tech",
@@ -16693,7 +16717,7 @@
     {
      "store": "Best Buy",
      "price": 4.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20594661&tid=20594661&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=034da99202e111f2b5a0a2245264a62b&au=fdaf57f946f0469d9d7162567a68bcfd&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20594661&tid=20594661&prop=diavail-true%7Cdincp-0%7Cdinpd-2%7Cdipgavail-true&pv=bb35357002e111f282c5b6a9855c4ab9&au=3c66713ce0d5431e974cbc066e97affe&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -17966,8 +17990,8 @@
    "price": 599.99,
    "old_price": 929.99,
    "store": "Best Buy",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20590974&pno=1393317&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=0441fdda02e111f29c4d466d0a7a2b4c&au=7be383b380754731b457f88b51700044&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20590974&pno=1393317&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=0441fdda02e111f29c4d466d0a7a2b4c&au=7be383b380754731b457f88b51700044&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20590974&pno=1393317&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=bc61ad7a02e111f2b04532804e0d7745&au=1f13d64650c94d2a8ea48a8507ac2535&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20590974&pno=1393317&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=bc61ad7a02e111f2b04532804e0d7745&au=1f13d64650c94d2a8ea48a8507ac2535&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/2/1/9/3/4/6/6/300x300/23082027.thumb",
    "posted": "2026-12-26T14:33:00+00:00",
    "kind": "tech",
@@ -17983,7 +18007,7 @@
     {
      "store": "Best Buy",
      "price": 599.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20590974&pno=1393317&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=0441fdda02e111f29c4d466d0a7a2b4c&au=7be383b380754731b457f88b51700044&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20590974&pno=1393317&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=bc61ad7a02e111f2b04532804e0d7745&au=1f13d64650c94d2a8ea48a8507ac2535&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -17993,8 +18017,8 @@
    "price": 2.99,
    "old_price": 11.99,
    "store": "Best Buy",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20589909&pno=1393209&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=062731ec02e111f2ae8bb6a9855c4ab9&au=cbb203090443486d958e68d25bf83a42&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20589909&pno=1393209&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=062731ec02e111f2ae8bb6a9855c4ab9&au=cbb203090443486d958e68d25bf83a42&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20589909&pno=1393209&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=be85b39402e111f285321e43b944281c&au=d0ebb94843624601b9fadbcd83c4ab7f&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20589909&pno=1393209&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=be85b39402e111f285321e43b944281c&au=d0ebb94843624601b9fadbcd83c4ab7f&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/2/0/5/3/8/1/8/4/300x300/23079204.thumb",
    "posted": "2026-12-26T10:58:41+00:00",
    "kind": "tech",
@@ -18010,7 +18034,7 @@
     {
      "store": "Best Buy",
      "price": 2.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20589909&pno=1393209&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=062731ec02e111f2ae8bb6a9855c4ab9&au=cbb203090443486d958e68d25bf83a42&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20589909&pno=1393209&prop=diavail-true%7Cdincp-0%7Cdinpd-6%7Cdipgavail-true&pv=be85b39402e111f285321e43b944281c&au=d0ebb94843624601b9fadbcd83c4ab7f&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18020,8 +18044,8 @@
    "price": 19.99,
    "old_price": 185.38,
    "store": "AppleTV",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20586933&pno=1393245&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=07362a1602e111f2b22d3a4c12411207&au=af024d02437b4fc280bece1a6972e6f3&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20586933&pno=1393245&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=07362a1602e111f2b22d3a4c12411207&au=af024d02437b4fc280bece1a6972e6f3&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20586933&pno=1393245&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=bfbea18002e111f2b8f84297f4b206a6&au=0e21158387a74433be9772f569510bfe&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20586933&pno=1393245&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=bfbea18002e111f2b8f84297f4b206a6&au=0e21158387a74433be9772f569510bfe&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/8/6/6/3/0/300x300/23071650.thumb",
    "posted": "2026-12-26T08:52:52+00:00",
    "kind": "tech",
@@ -18037,7 +18061,7 @@
     {
      "store": "AppleTV",
      "price": 19.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20586933&pno=1393245&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=07362a1602e111f2b22d3a4c12411207&au=af024d02437b4fc280bece1a6972e6f3&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+AppleTV&sdtid=20586933&pno=1393245&prop=diavail-false%7Cdincp-0%7Cdinpd-0%7Cdipgavail-false&pv=bfbea18002e111f2b8f84297f4b206a6&au=0e21158387a74433be9772f569510bfe&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   },
@@ -18047,8 +18071,8 @@
    "price": 999.99,
    "old_price": 1849.99,
    "store": "Best Buy",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20589315&pno=1393224&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=09ea138a02e111f2891b1e4dec4ecf21&au=5e80f732426c48fcaa5c4a29e5fe0760&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20589315&pno=1393224&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=09ea138a02e111f2891b1e4dec4ecf21&au=5e80f732426c48fcaa5c4a29e5fe0760&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20589315&pno=1393224&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=c1e7eed002e111f2a841ceefdb0a1e72&au=b630672508e24e6e852e05d885994a55&action_source=Deal+Details+-+Sticky+Bar+CTA",
+   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20589315&pno=1393224&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=c1e7eed002e111f2a841ceefdb0a1e72&au=b630672508e24e6e852e05d885994a55&action_source=Deal+Details+-+Sticky+Bar+CTA",
    "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/23077803.thumb",
    "posted": "2026-12-26T06:28:39+00:00",
    "kind": "tech",
@@ -18064,37 +18088,10 @@
     {
      "store": "Best Buy",
      "price": 999.99,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20589315&pno=1393224&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=09ea138a02e111f2891b1e4dec4ecf21&au=5e80f732426c48fcaa5c4a29e5fe0760&action_source=Deal+Details+-+Sticky+Bar+CTA"
-    }
-   ]
-  },
-  {
-   "id": "t44b38cc6bd3",
-   "title": "27L The North Face Vault Everyday Laptop Backpack (Cedar) + Free S&H",
-   "price": 39.9,
-   "old_price": 70.0,
-   "store": "Amazon",
-   "store_url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20587572&pno=1393218&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=0b05aed202e111f2a10dca86e766f332&au=1bb4419facbd4f0ab4c710464e8a251e&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20587572&pno=1393218&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=0b05aed202e111f2a10dca86e766f332&au=1bb4419facbd4f0ab4c710464e8a251e&action_source=Deal+Details+-+Sticky+Bar+CTA",
-   "image": "https://static.slickdealscdn.com/attachment/3/5/9/4/0/2/8/300x300/23080560.thumb",
-   "posted": "2026-12-26T06:27:08+00:00",
-   "kind": "tech",
-   "section": "tech",
-   "cat": "pc",
-   "cat_label": "Computadoras",
-   "refurb": false,
-   "glitch": false,
-   "code": null,
-   "code_until": null,
-   "promo": null,
-   "offers": [
-    {
-     "store": "Amazon",
-     "price": 39.9,
-     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Amazon&sdtid=20587572&pno=1393218&prop=diavail-true%7Cdincp-0%7Cdinpd-5%7Cdipgavail-true&pv=0b05aed202e111f2a10dca86e766f332&au=1bb4419facbd4f0ab4c710464e8a251e&action_source=Deal+Details+-+Sticky+Bar+CTA"
+     "url": "https://slickdeals.net/click?trd=Get+Deal+at+Best+Buy&sdtid=20589315&pno=1393224&prop=diavail-true%7Cdincp-0%7Cdinpd-3%7Cdipgavail-true&pv=c1e7eed002e111f2a841ceefdb0a1e72&au=b630672508e24e6e852e05d885994a55&action_source=Deal+Details+-+Sticky+Bar+CTA"
     }
    ]
   }
  ],
- "updated": "2026-12-28T17:07:04+00:00"
+ "updated": "2026-12-28T17:12:10+00:00"
 }
