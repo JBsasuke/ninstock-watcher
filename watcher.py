@@ -66,6 +66,7 @@ BLOCK_HINTS = ["captcha", "robot check", "are you a human", "verify you are huma
 AMAZON_SELLER_ID = "ATVPDKIKX0DER"       # el vendedor «Amazon.com» en sus páginas
 AMAZON_SOLD_RE = re.compile(r"(ships from and sold by|sold by)\s+amazon(\.com)?\b", re.I)
 CONFIRM_STORES = {"amazon"}             # tiendas donde «disponible» se confirma con una segunda revisión antes de avisar
+DEBUG_AMAZON = None   # archivo con la última página de Amazon que dio «disponible» (lo pone main)
 SCHEMA_RE = re.compile(r"schema\.org/(InStock|OutOfStock|PreOrder|SoldOut|BackOrder|Discontinued|LimitedAvailability)", re.I)
 
 
@@ -119,9 +120,26 @@ def check_page(st):
         if 'id="outofstock"' in low or "currently unavailable" in low or "temporarily out of stock" in low:
             return SOLD_OUT, url, "Amazon: no disponible", image
         has_button = 'id="add-to-cart-button"' in raw or 'id="buy-now-button"' in raw
-        sold_by_amazon = AMAZON_SELLER_ID in raw or bool(AMAZON_SOLD_RE.search(re.sub(r"<[^>]+>", " ", raw)))
+        # El vendedor del recuadro de compra (no cualquier mención de Amazon en la página)
+        sold_by_amazon = bool(re.search(r'name="merchantID"[^>]*value="' + AMAZON_SELLER_ID + '"|value="' + AMAZON_SELLER_ID +
+                                        r'"[^>]*name="merchantID"', raw))
+        box = raw.find('id="tabular-buybox"')
+        if not sold_by_amazon and box >= 0:
+            sold_by_amazon = bool(AMAZON_SOLD_RE.search(re.sub(r"<[^>]+>", " ", raw[box:box + 8000])))
+        # Lo que dice Amazon debajo del precio: tiene que decir «In Stock» (o «Only N left»)
+        m = re.search(r'id="availability"[^>]*>(.*?)</div>', raw, re.S | re.I)
+        avail = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", m.group(1))).strip().lower() if m else ""
+        in_stock = "in stock" in avail or bool(re.search(r"only \d+ left", avail))
+        if has_button and sold_by_amazon and in_stock:
+            if DEBUG_AMAZON is not None:     # copia del recuadro de compra para revisar si alguna vez falla
+                try:
+                    i = max(raw.find('id="add-to-cart-button"'), 0)
+                    DEBUG_AMAZON.write_text(f"{url}\n{avail}\n\n" + raw[max(0, i - 15000):i + 15000], encoding="utf-8")
+                except OSError:
+                    pass
+            return AVAILABLE, url, f"Amazon lo vende y dice «{avail[:40]}»", image
         if has_button and sold_by_amazon:
-            return AVAILABLE, url, "Amazon lo vende (botón de compra de Amazon)", image
+            return UNKNOWN, url, f"Amazon: botón de compra pero no dice «In Stock» ({avail[:40] or 'sin texto'})", image
         if has_button:
             return SOLD_OUT, url, "solo otros vendedores (Amazon no lo tiene)", image
         return UNKNOWN, url, "Amazon: sin botón de compra en la página", image
@@ -490,6 +508,9 @@ def record_history(points, today):
         log(f"historial de precios: {written} juegos actualizados")
 
 
+_RESOLVED = {}
+
+
 def direct_link(item):
     """Link para el aviso: siempre a la tienda (el producto si se conoce; si no, la búsqueda en la tienda).
     Nunca la página de Deku Deals ni la de Slickdeals."""
@@ -497,7 +518,13 @@ def direct_link(item):
         if o.get("url") and "dekudeals.com" not in o["url"]:
             return o["url"]
     u = item.get("store_url") or ""
-    if u.startswith("http") and "dekudeals.com" not in u and not u.startswith("https://slickdeals.net/f/"):
+    # El botón «Get Deal» de Slickdeals pasa por su página: se sigue hasta la tienda para abrir el producto directo
+    if u.startswith("https://slickdeals.net/click"):
+        if u not in _RESOLVED:
+            _RESOLVED[u] = feeds.resolve_click(u)
+        # si no se pudo seguir, el mismo botón igual termina en el producto de la tienda
+        return _RESOLVED[u] or u
+    if u.startswith("http") and "dekudeals.com" not in u and "slickdeals.net" not in u:
         return u
     name = feeds.clean_name(item.get("title") or item.get("name") or "")
     store = item.get("store") if item.get("store") in feeds.STORE_SEARCH else "Amazon"
@@ -517,6 +544,8 @@ def write_feed(catalog, state):
     """Escribe feed.json solo si cambió. Devuelve True si cambió el estado (precios/avisos)."""
     old = load_json(FEED_FILE, {})
     feeds.DEBUG_DIR = BASE / "debug"
+    global DEBUG_AMAZON
+    DEBUG_AMAZON = BASE / "debug" / "amazon-disponible.txt"
     old_deals = old.get("deals", [])
     first_run = not old_deals or old.get("version", 0) < 4   # cambió el formato: no avisar de todo otra vez
     state_changed = False
